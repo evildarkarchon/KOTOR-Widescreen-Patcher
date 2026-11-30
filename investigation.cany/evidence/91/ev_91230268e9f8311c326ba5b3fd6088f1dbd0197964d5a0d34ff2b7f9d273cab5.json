@@ -1,0 +1,40 @@
+{
+  "id": "ev_91230268e9f8311c326ba5b3fd6088f1dbd0197964d5a0d34ff2b7f9d273cab5",
+  "subject": {
+    "kind": "pe",
+    "sha256": "9c10e0450a6eeca417e036e3cde7474fed1f0a92aab018446d156944dea91435",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_function_disassemble",
+  "params": {
+    "function": "0x40ba20"
+  },
+  "result": {
+    "assembly": "sub_40ba20:\n  0x40ba20  83ec10               sub esp, 0x10\n  0x40ba23  a1f4397a00           mov eax, [0x7a39f4]\n  0x40ba28  8b10                 mov edx, [eax]\n  0x40ba2a  53                   push ebx\n  0x40ba2b  55                   push ebp\n  0x40ba2c  56                   push esi\n  0x40ba2d  8b742420             mov esi, [esp+0x20]\n  0x40ba31  8916                 mov [esi], edx\n  0x40ba33  a1f4397a00           mov eax, [0x7a39f4]\n  0x40ba38  8b5004               mov edx, [eax+4]\n  0x40ba3b  57                   push edi\n  0x40ba3c  8b7c2428             mov edi, [esp+0x28]\n  0x40ba40  8917                 mov [edi], edx\n  0x40ba42  8d4104               lea eax, [ecx+4]\n  0x40ba45  8b18                 mov ebx, [eax]\n  0x40ba47  8b6804               mov ebp, [eax+4]\n  0x40ba4a  8b5008               mov edx, [eax+8]\n  0x40ba4d  8b400c               mov eax, [eax+0xc]\n  0x40ba50  8944241c             mov [esp+0x1c], eax\n  0x40ba54  f6414401             test byte ptr [ecx+0x44], 1\n  0x40ba58  895c2410             mov [esp+0x10], ebx\n  0x40ba5c  896c2414             mov [esp+0x14], ebp\n  0x40ba60  89542418             mov [esp+0x18], edx\n  0x40ba64  753c                 jne 0x40baa2\nloc_40ba66:\n  0x40ba66  a1d4d17800           mov eax, [0x78d1d4]\n  0x40ba6b  0580fdffff           add eax, 0xfffffd80\n  0x40ba70  99                   cdq\n  0x40ba71  2bc2                 sub eax, edx\n  0x40ba73  8b16                 mov edx, [esi]\n  0x40ba75  d1f8                 sar eax, 1\n  0x40ba77  f7d8                 neg eax\n  0x40ba79  03d0                 add edx, eax\n  0x40ba7b  8916                 mov [esi], edx\n  0x40ba7d  a1d8d17800           mov eax, [0x78d1d8]\n  0x40ba82  0520feffff           add eax, 0xfffffe20\n  0x40ba87  99                   cdq\n  0x40ba88  2bc2                 sub eax, edx\n  0x40ba8a  8b17                 mov edx, [edi]\n  0x40ba8c  d1f8                 sar eax, 1\n  0x40ba8e  f7d8                 neg eax\n  0x40ba90  03d0                 add edx, eax\n  0x40ba92  8917                 mov [edi], edx\n  0x40ba94  291e                 sub [esi], ebx\n  0x40ba96  292f                 sub [edi], ebp\n  0x40ba98  5f                   pop edi\n  0x40ba99  5e                   pop esi\n  0x40ba9a  5d                   pop ebp\n  0x40ba9b  5b                   pop ebx\n  0x40ba9c  83c410               add esp, 0x10\n  0x40ba9f  c20800               ret 8\nloc_40baa2:\n  0x40baa2  8d542410             lea edx, [esp+0x10]\n  0x40baa6  52                   push edx\n  0x40baa7  e854efffff           call 0x40aa00  ; sub_40aa00\n  0x40baac  8b0e                 mov ecx, [esi]\n  0x40baae  8b442410             mov eax, [esp+0x10]\n  0x40bab2  2bc8                 sub ecx, eax\n  0x40bab4  890e                 mov [esi], ecx\n  0x40bab6  8b07                 mov eax, [edi]\n  0x40bab8  8b4c2414             mov ecx, [esp+0x14]\n  0x40babc  2bc1                 sub eax, ecx\n  0x40babe  8907                 mov [edi], eax\n  0x40bac0  5f                   pop edi\n  0x40bac1  5e                   pop esi\n  0x40bac2  5d                   pop ebp\n  0x40bac3  5b                   pop ebx\n  0x40bac4  83c410               add esp, 0x10\n  0x40bac7  c20800               ret 8\n",
+    "entry": "0x40ba20",
+    "function": "sub_40ba20",
+    "instructions": 67
+  },
+  "summary": "67 instructions of sub_40ba20.",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [],
+  "coverage": {
+    "status": "complete",
+    "examined": 67,
+    "total": 67
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x40ba20"
+    }
+  ],
+  "links": []
+}

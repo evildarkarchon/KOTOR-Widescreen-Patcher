@@ -1,0 +1,54 @@
+{
+  "id": "ev_381d3b28d5d7d97a97baed811d8adcdc614868256ea7dbcaa5100c50174ab212",
+  "subject": {
+    "kind": "text",
+    "sha256": "bc17edf880948631b6b3001dd3a70a586385cb1ce2e53829d9746d56ad50f884",
+    "name": "nvidia-status.txt"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 5,
+    "offset": 0,
+    "path": "E:\\Craft Anything\\swkotor-2\\app\\research\\nvidia-status.txt"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 1447,
+    "lines": 5,
+    "more": true,
+    "offset": 0,
+    "path": "E:\\Craft Anything\\swkotor-2\\app\\research\\nvidia-status.txt",
+    "replaced_sequences": 0,
+    "text": "=== kotor-widescreen --nvidia-status (read-only), 2026-11-25 19:58\nprofile for swkotor.exe: true\nthreaded optimization: on\npresent method: not set (driver default: auto)\n\n",
+    "total_lines": 28
+  },
+  "summary": "nvidia-status.txt: lines 1–5 of 28 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 5,
+    "total": 28,
+    "next_offset": 5
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "E:\\Craft Anything\\swkotor-2\\app\\research\\nvidia-status.txt"
+    }
+  ],
+  "links": []
+}

@@ -1,0 +1,45 @@
+{
+  "id": "ev_ca75d85796fee042fa7acdce27d0e77df6928c215a211085ac87d90340e13db3",
+  "subject": {
+    "kind": "pe",
+    "sha256": "c15ad75714620106477695484a8364bb55ef794c54682e15f715533f4466472d",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_function_pseudocode",
+  "params": {
+    "function": "0x4211a0"
+  },
+  "result": {
+    "engine": "ghidra",
+    "entry": "0x4211a0",
+    "function": "FUN_004211a0",
+    "pseudo_code": "\r\nvoid FUN_004211a0(char *param_1,char param_2)\r\n\r\n{\r\n  char cVar1;\r\n  uint uVar2;\r\n  undefined4 *puVar3;\r\n  int iVar4;\r\n  uint uVar5;\r\n  uint uVar6;\r\n  char *pcVar7;\r\n  char *pcVar8;\r\n  undefined4 *puVar9;\r\n  bool bVar10;\r\n  undefined1 local_50 [8];\r\n  uint local_48;\r\n  undefined1 local_44 [4];\r\n  char local_40 [4];\r\n  undefined1 local_3c [60];\r\n  \r\n  if (param_1 != (char *)0x0) {\r\n    pcVar8 = \"<NULL\";\r\n    iVar4 = 5;\r\n    bVar10 = true;\r\n    pcVar7 = param_1;\r\n    do {\r\n      pcVar8 = pcVar8 + 1;\r\n      if (iVar4 == 0) break;\r\n      iVar4 = iVar4 + -1;\r\n      bVar10 = *pcVar7 == *pcVar8;\r\n      pcVar7 = pcVar7 + 1;\r\n    } while (bVar10);\r\n    if (!bVar10) {\r\n      pcVar8 = param_1;\r\n      do {\r\n        cVar1 = *pcVar8;\r\n        pcVar8[(int)(local_40 + -(int)param_1)] = cVar1;\r\n        pcVar8 = pcVar8 + 1;\r\n      } while (cVar1 != '\\0');\r\n      pcVar8 = local_40;\r\n      do {\r\n        cVar1 = *pcVar8;\r\n        pcVar8 = pcVar8 + 1;\r\n      } while (cVar1 != '\\0');\r\n      if (3 < (int)pcVar8 - (int)(local_40 + 1)) {\r\n        iVar4 = __stricmp(local_40 + ((int)pcVar8 - (int)(local_40 + 1)) + -4,\".tga\");\r\n        if (iVar4 == 0) goto LAB_00421248;\r\n      }\r\n      puVar9 = (undefined4 *)(local_44 + 3);\r\n      do {\r\n        puVar3 = puVar9;\r\n        puVar9 = (undefined4 *)((int)puVar3 + 1);\r\n      } while (*(char *)((int)puVar3 + 1) != '\\0');\r\n      *(undefined4 *)((int)puVar3 + 1) = DAT_0073ee24;\r\n      *(undefined1 *)((int)puVar3 + 5) = DAT_0073ee28;\r\n      goto LAB_00421248;\r\n    }\r\n  }\r\n  DAT_007a47b4 = DAT_007a47b4 + 1;\r\n  FUN_006fadb0(local_40,\"snap%d.tga\",DAT_007a47b4);\r\nLAB_00421248:\r\n  glGetIntegerv(0xba2,local_50);\r\n  uVar2 = local_48 & 0x80000003;\r\n  if ((int)uVar2 < 0) {\r\n    uVar2 = (uVar2 - 1 | 0xfffffffc) + 1;\r\n  }\r\n  uVar6 = local_48;\r\n  if (uVar2 != 0) {\r\n    uVar6 = (local_48 - uVar2) + 4;\r\n  }\r\n  if (param_2 != '\\0') {\r\n    puVar3 = operator_new((int)local_44 * uVar6 * 3);\r\n    uVar2 = (int)local_44 * uVar6 * 3;\r\n    puVar9 = puVar3;\r\n    for (uVar5 = uVar2 >> 2; uVar5 != 0; uVar5 = uVar5 - 1) {\r\n      *puVar9 = 0;\r\n      puVar9 = puVar9 + 1;\r\n    }\r\n    for (uVar2 = uVar2 & 3; uVar2 != 0; uVar2 = uVar2 - 1) {\r\n      *(undefined1 *)puVar9 = 0;\r\n      puVar9 = (undefined4 *)((int)puVar9 + 1);\r\n    }\r\n    glReadPixels(0,0,uVar6,local_44,DAT_0073f370,0x1401,puVar3);\r\n    FUN_0045d990(puVar3,uVar6,local_44,3);\r\n    FUN_0045f2a0(local_40,uVar6,local_44,3,puVar3);\r\n                    /* WARNING: Subroutine does not return */\r\n    _free(puVar3);\r\n  }\r\n  FUN_00420f20(param_1,uVar6,0,0);\r\n  return;\r\n}\r\n\r\n",
+    "signature": "void FUN_004211a0(char *param_1,char param_2);"
+  },
+  "summary": "Pseudo-C for FUN_004211a0 from the Deep engine (92 lines).",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "ghidra",
+    "engine_version": "12.1.4",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "deep_engine",
+      "message": "the pseudo-C comes from the external Deep engine (Ghidra), not the original source"
+    }
+  ],
+  "coverage": {
+    "status": "unknown"
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x4211a0"
+    }
+  ],
+  "links": [],
+  "carries_target_content": true
+}

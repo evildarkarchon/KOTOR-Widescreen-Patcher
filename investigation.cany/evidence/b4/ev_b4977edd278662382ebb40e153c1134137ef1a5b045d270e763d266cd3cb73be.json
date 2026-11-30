@@ -1,0 +1,56 @@
+{
+  "id": "ev_b4977edd278662382ebb40e153c1134137ef1a5b045d270e763d266cd3cb73be",
+  "subject": {
+    "kind": "pe",
+    "sha256": "c15ad75714620106477695484a8364bb55ef794c54682e15f715533f4466472d",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_function_callers_list",
+  "params": {
+    "function": "0x420f20"
+  },
+  "result": {
+    "address_taken": 0,
+    "callers": [
+      {
+        "caller": "0x401080",
+        "name": "sub_401080",
+        "site": "0x401093"
+      },
+      {
+        "caller": "0x4211a0",
+        "name": "sub_4211a0",
+        "site": "0x4212f3"
+      }
+    ],
+    "entry": "0x420f20",
+    "function": "sub_420f20"
+  },
+  "summary": "sub_420f20 is called from 2 places.",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "direct_calls_only",
+      "message": "callers that reach it through function pointers are not listed (see address_taken)"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 2,
+    "total": 2
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x420f20"
+    }
+  ],
+  "links": []
+}

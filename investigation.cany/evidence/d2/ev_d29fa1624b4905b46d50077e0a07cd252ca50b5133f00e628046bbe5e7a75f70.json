@@ -1,0 +1,45 @@
+{
+  "id": "ev_d29fa1624b4905b46d50077e0a07cd252ca50b5133f00e628046bbe5e7a75f70",
+  "subject": {
+    "kind": "pe",
+    "sha256": "c15ad75714620106477695484a8364bb55ef794c54682e15f715533f4466472d",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_function_pseudocode",
+  "params": {
+    "function": "0x5ed080"
+  },
+  "result": {
+    "engine": "ghidra",
+    "entry": "0x5ed080",
+    "function": "FUN_005ed080",
+    "pseudo_code": "\r\nvoid __fastcall FUN_005ed080(int param_1)\r\n\r\n{\r\n  BOOL BVar1;\r\n  int iVar2;\r\n  undefined4 *puVar3;\r\n  undefined4 *puVar4;\r\n  LARGE_INTEGER local_ac;\r\n  _SYSTEM_INFO local_a4;\r\n  undefined4 local_80 [32];\r\n  \r\n  puVar3 = local_80;\r\n  puVar4 = *(undefined4 **)(param_1 + 100);\r\n  for (iVar2 = 0x20; iVar2 != 0; iVar2 = iVar2 + -1) {\r\n    *puVar4 = *puVar3;\r\n    puVar3 = puVar3 + 1;\r\n    puVar4 = puVar4 + 1;\r\n  }\r\n  BVar1 = QueryPerformanceCounter(&local_ac);\r\n  if (BVar1 != 0) {\r\n    FUN_005ece20(&local_ac,8);\r\n  }\r\n  GetSystemInfo(&local_a4);\r\n  FUN_005ece20(&local_a4,0x24);\r\n  return;\r\n}\r\n\r\n",
+    "signature": "void __fastcall FUN_005ed080(int param_1);"
+  },
+  "summary": "Pseudo-C for FUN_005ed080 from the Deep engine (28 lines).",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "ghidra",
+    "engine_version": "12.1.4",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "deep_engine",
+      "message": "the pseudo-C comes from the external Deep engine (Ghidra), not the original source"
+    }
+  ],
+  "coverage": {
+    "status": "unknown"
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x5ed080"
+    }
+  ],
+  "links": [],
+  "carries_target_content": true
+}

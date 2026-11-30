@@ -1,0 +1,40 @@
+{
+  "id": "ev_6cd1e39ff68bd8783f97905ccedc6f3d95f47c38c01814a8a1d09f5abf0c62d6",
+  "subject": {
+    "kind": "pe",
+    "sha256": "9c10e0450a6eeca417e036e3cde7474fed1f0a92aab018446d156944dea91435",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_function_disassemble",
+  "params": {
+    "function": "0x5f0c60"
+  },
+  "result": {
+    "assembly": "sub_5f0c60:\n  0x5f0c60  8b442404             mov eax, [esp+4]\n  0x5f0c64  3d20030000           cmp eax, 0x320\n  0x5f0c69  7512                 jne 0x5f0c7d\nloc_5f0c6b:\n  0x5f0c6b  817c240858020000     cmp dword ptr [esp+8], 0x258\n  0x5f0c73  755b                 jne 0x5f0cd0\nloc_5f0c75:\n  0x5f0c75  b801000000           mov eax, 1\n  0x5f0c7a  c20800               ret 8\nloc_5f0c7d:\n  0x5f0c7d  3d00040000           cmp eax, 0x400\n  0x5f0c82  7512                 jne 0x5f0c96\nloc_5f0c84:\n  0x5f0c84  817c240800030000     cmp dword ptr [esp+8], 0x300\n  0x5f0c8c  7542                 jne 0x5f0cd0\nloc_5f0c8e:\n  0x5f0c8e  b801000000           mov eax, 1\n  0x5f0c93  c20800               ret 8\nloc_5f0c96:\n  0x5f0c96  3d00050000           cmp eax, 0x500\n  0x5f0c9b  751a                 jne 0x5f0cb7\nloc_5f0c9d:\n  0x5f0c9d  8b442408             mov eax, [esp+8]\n  0x5f0ca1  3dc0030000           cmp eax, 0x3c0\n  0x5f0ca6  7407                 je 0x5f0caf\nloc_5f0ca8:\n  0x5f0ca8  3d00040000           cmp eax, 0x400\n  0x5f0cad  7521                 jne 0x5f0cd0\nloc_5f0caf:\n  0x5f0caf  b801000000           mov eax, 1\n  0x5f0cb4  c20800               ret 8\nloc_5f0cb7:\n  0x5f0cb7  3d40060000           cmp eax, 0x640\n  0x5f0cbc  7512                 jne 0x5f0cd0\nloc_5f0cbe:\n  0x5f0cbe  817c2408b0040000     cmp dword ptr [esp+8], 0x4b0\n  0x5f0cc6  7508                 jne 0x5f0cd0\nloc_5f0cc8:\n  0x5f0cc8  b801000000           mov eax, 1\n  0x5f0ccd  c20800               ret 8\nloc_5f0cd0:\n  0x5f0cd0  33c0                 xor eax, eax\n  0x5f0cd2  c20800               ret 8\n",
+    "entry": "0x5f0c60",
+    "function": "sub_5f0c60",
+    "instructions": 30
+  },
+  "summary": "30 instructions of sub_5f0c60.",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [],
+  "coverage": {
+    "status": "complete",
+    "examined": 30,
+    "total": 30
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x5f0c60"
+    }
+  ],
+  "links": []
+}

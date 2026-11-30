@@ -1,0 +1,45 @@
+{
+  "id": "ev_17cef1727c42c1c88df3ae10665c4c5fe9b823f64b83f0222ee76a0cea8e4484",
+  "subject": {
+    "kind": "pe",
+    "sha256": "9c10e0450a6eeca417e036e3cde7474fed1f0a92aab018446d156944dea91435",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_function_pseudocode",
+  "params": {
+    "function": "0x40a3e0"
+  },
+  "result": {
+    "engine": "ghidra",
+    "entry": "0x40a3e0",
+    "function": "FUN_0040a3e0",
+    "pseudo_code": "\r\nundefined4 FUN_0040a3e0(undefined4 param_1,int param_2,int param_3)\r\n\r\n{\r\n  if (param_2 == 0x400) {\r\n    if (param_3 == 0x300) {\r\n      FUN_005e5a90(\"1024x768\");\r\n      return param_1;\r\n    }\r\n  }\r\n  else if (param_2 == 0x500) {\r\n    if (param_3 == 0x3c0) {\r\n      FUN_005e5a90(\"1280x960\");\r\n      return param_1;\r\n    }\r\n    if (param_3 == 0x400) {\r\n      FUN_005e5a90(\"1280x1024\");\r\n      return param_1;\r\n    }\r\n  }\r\n  else if ((param_2 == 0x640) && (param_3 == 0x4b0)) {\r\n    FUN_005e5a90(\"1600x1200\");\r\n    return param_1;\r\n  }\r\n  FUN_005e5a90(\"800x600\");\r\n  return param_1;\r\n}\r\n\r\n",
+    "signature": "undefined4 FUN_0040a3e0(undefined4 param_1,int param_2,int param_3);"
+  },
+  "summary": "Pseudo-C for FUN_0040a3e0 from the Deep engine (28 lines).",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "ghidra",
+    "engine_version": "12.1.4",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "deep_engine",
+      "message": "the pseudo-C comes from the external Deep engine (Ghidra), not the original source"
+    }
+  ],
+  "coverage": {
+    "status": "unknown"
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x40a3e0"
+    }
+  ],
+  "links": [],
+  "carries_target_content": true
+}

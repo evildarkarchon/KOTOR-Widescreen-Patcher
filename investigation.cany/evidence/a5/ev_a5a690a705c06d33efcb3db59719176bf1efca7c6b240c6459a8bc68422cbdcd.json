@@ -1,0 +1,45 @@
+{
+  "id": "ev_a5a690a705c06d33efcb3db59719176bf1efca7c6b240c6459a8bc68422cbdcd",
+  "subject": {
+    "kind": "pe",
+    "sha256": "c15ad75714620106477695484a8364bb55ef794c54682e15f715533f4466472d",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_function_pseudocode",
+  "params": {
+    "function": "0x403800"
+  },
+  "result": {
+    "engine": "ghidra",
+    "entry": "0x403800",
+    "function": "FUN_00403800",
+    "pseudo_code": "\r\nvoid FUN_00403800(int param_1,undefined4 param_2,uint param_3,HANDLE param_4,int param_5)\r\n\r\n{\r\n  HANDLE pvVar1;\r\n  undefined4 *hObject;\r\n  byte bVar2;\r\n  int iVar3;\r\n  HANDLE pvVar4;\r\n  HWND pHVar5;\r\n  undefined4 unaff_EBX;\r\n  undefined4 unaff_EDI;\r\n  uint uStack_b8;\r\n  HWND pHStack_b4;\r\n  int iStack_b0;\r\n  undefined4 uStack_ac;\r\n  undefined4 *puStack_a8;\r\n  undefined4 *puStack_a4;\r\n  undefined4 *puStack_a0;\r\n  undefined1 *puStack_9c;\r\n  void *pvStack_98;\r\n  undefined4 uStack_6c;\r\n  DWORD DStack_50;\r\n  undefined1 uStack_4c;\r\n  undefined4 uStack_2c;\r\n  undefined4 uStack_28;\r\n  undefined4 uStack_24;\r\n  undefined4 uStack_20;\r\n  undefined4 uStack_18;\r\n  void *local_14;\r\n  undefined1 *puStack_10;\r\n  uint uStack_c;\r\n  \r\n  uStack_c = 0xffffffff;\r\n  puStack_10 = &LAB_0071404b;\r\n  local_14 = ExceptionList;\r\n  if (DAT_007a39f8 == (int *)0x0) {\r\n    return;\r\n  }\r\n  ExceptionList = &local_14;\r\n  FUN_005ee170();\r\n  iVar3 = (**(code **)(*DAT_007a39f8 + 4))();\r\n  if ((iVar3 == 1) && (param_4 == (HANDLE)0x1)) {\r\n    pvVar4 = CreateEventA((LPSECURITY_ATTRIBUTES)0x0,0,0,(LPCSTR)0x0);\r\n    pvStack_98 = (void *)0x40388b;\r\n    pvVar4 = CreateThread((LPSECURITY_ATTRIBUTES)0x0,0x8000,(LPTHREAD_START_ROUTINE)&LAB_00401a30,\r\n                          pvVar4,0,&DStack_50);\r\n    SetThreadPriority(pvVar4,0xf);\r\n    GetTickCount();\r\n    pHVar5 = FindWindowA(\"Shell_TrayWnd\",(LPCSTR)0x0);\r\n    if (pHVar5 != (HWND)0x0) {\r\n      EnableWindow(pHVar5,0);\r\n      ShowWindow(pHVar5,0);\r\n    }\r\n  }\r\n  if (DAT_007a3a3c != 1) {\r\n    DAT_007a3a3c = 1;\r\n  }\r\n  uStack_2c = 0;\r\n  uStack_28 = 0;\r\n  uStack_24 = 0;\r\n  uStack_20 = 0;\r\n  glGetFloatv();\r\n  pHVar5 = DAT_007a39d8;\r\n  (**(code **)(*DAT_007a39f8 + 0x20))();\r\n  DAT_007a39d8 = (HWND)0x0;\r\n  FUN_005e6750();\r\n  uStack_18 = 0;\r\n  FUN_005b3190();\r\n  uStack_18._0_1_ = 1;\r\n  FUN_005e5a90();\r\n  uStack_18._0_1_ = 2;\r\n  FUN_005e5a90();\r\n  uStack_18._0_1_ = 3;\r\n  FUN_005e5a90();\r\n  uStack_18 = CONCAT31(uStack_18._1_3_,4);\r\n  pvStack_98 = (void *)0x40399e;\r\n  iVar3 = FUN_005e67c0();\r\n  uStack_28._0_1_ = 3;\r\n  pvStack_98 = (void *)0x4039ad;\r\n  FUN_005e5c20();\r\n  uStack_28._0_1_ = 2;\r\n  pvStack_98 = (void *)0x4039bb;\r\n  FUN_005e5c20();\r\n  uStack_28 = CONCAT31(uStack_28._1_3_,1);\r\n  pvStack_98 = (void *)0x4039c9;\r\n  FUN_005e5c20();\r\n  if (iVar3 != 0) {\r\n    pvStack_98 = (void *)0x4039d6;\r\n    iVar3 = FUN_005e5630();\r\n    if (iVar3 == 1) {\r\n      pvStack_98 = (void *)0x4039e0;\r\n      FUN_0044ef60();\r\n    }\r\n  }\r\n  pvStack_98 = (void *)0x4039e6;\r\n  GetTickCount();\r\n  if (DAT_007a39d8 != (HWND)0x0) {\r\n    pvStack_98 = (void *)0x0;\r\n    puStack_9c = (undefined1 *)0x0;\r\n    puStack_a0 = (undefined4 *)0x403a01;\r\n    FUN_005eda10();\r\n    if (DAT_007a39e4 != (undefined4 *)0x0) {\r\n      pvStack_98 = (void *)0x1;\r\n      puStack_9c = (undefined1 *)0x403a11;\r\n      (**(code **)*DAT_007a39e4)();\r\n    }\r\n    DAT_007a39e4 = (undefined4 *)0x0;\r\n  }\r\n  pvStack_98 = (void *)0x1;\r\n  puStack_9c = (undefined1 *)DAT_007a39c0;\r\n  puStack_a0 = (undefined4 *)0x403a28;\r\n  FUN_004036f0();\r\n  pvVar1 = param_4;\r\n  pvVar4 = DAT_0078d1dc;\r\n  if (param_4 != (HANDLE)0x0) {\r\n    pvStack_98 = (void *)0x1;\r\n    puStack_9c = &stack0xffffff8c;\r\n    puStack_a0 = &param_3;\r\n    puStack_a4 = &param_2;\r\n    puStack_a8 = &param_1;\r\n    uStack_ac = 0x403a5a;\r\n    (**(code **)(*DAT_007a39f8 + 0xc))();\r\n  }\r\n  puStack_9c = (undefined1 *)(param_3 & 0xff);\r\n  puStack_a0 = pvVar1;\r\n  puStack_a4 = pvVar4;\r\n  puStack_a8 = (undefined4 *)param_3;\r\n  uStack_ac = param_2;\r\n  iStack_b0 = param_1;\r\n  pHStack_b4 = DAT_007a39d8;\r\n  uStack_b8 = DAT_007a39d4;\r\n  pvStack_98 = puStack_9c;\r\n  (**(code **)(*DAT_007a39f8 + 8))();\r\n  FUN_005e5a90(\"Disable Write-Only VBO\");\r\n  uStack_4c = 5;\r\n  FUN_005e5a90(\"Graphics Options\");\r\n  uStack_4c = 6;\r\n  FUN_005e5a90(\".\\\\swkotor.ini\");\r\n  uStack_4c = 7;\r\n  iVar3 = FUN_005e67c0(&stack0xffffff80,&stack0xffffff90,&stack0xffffff88,&stack0xffffff78);\r\n  FUN_005e5c20();\r\n  FUN_005e5c20();\r\n  FUN_005e5c20();\r\n  if (iVar3 != 0) {\r\n    iVar3 = FUN_005e5630();\r\n    if (iVar3 == 1) {\r\n      FUN_0044ef70();\r\n    }\r\n    else {\r\n      FUN_0044ef80();\r\n    }\r\n  }\r\n  SetCapture(DAT_007a39d8);\r\n  if (pHVar5 != (HWND)0x0) {\r\n    DestroyWindow(pHVar5);\r\n  }\r\n  GetTickCount();\r\n  FUN_00401bb0();\r\n  if (DAT_007a3a2c != 0) {\r\n    DAT_007a3a2c = 0;\r\n  }\r\n  glClearColor(unaff_EDI,pvVar4,unaff_EBX,uStack_6c);\r\n  if (DAT_007a39e4 != (undefined4 *)0x0) {\r\n    bVar2 = FUN_005df6e0();\r\n    uStack_b8 = (uint)bVar2;\r\n    if (DAT_007a39e4 != (undefined4 *)0x0) {\r\n      (**(code **)*DAT_007a39e4)(1);\r\n    }\r\n  }\r\n  pvStack_98 = operator_new(8);\r\n  if (pvStack_98 == (void *)0x0) {\r\n    DAT_007a39e4 = (undefined4 *)0x0;\r\n  }\r\n  else {\r\n    DAT_007a39e4 = (undefined4 *)FUN_005df3f0();\r\n  }\r\n  if ((char)uStack_b8 != -1) {\r\n    FUN_005df5a0(uStack_b8);\r\n  }\r\n  FUN_00401d90();\r\n  iVar3 = FUN_005ed7c0();\r\n  if (iVar3 != 0) {\r\n    FUN_005ed870();\r\n  }\r\n  FUN_00401e00();\r\n  GetTickCount();\r\n  if ((DAT_007a39fc == 0) || (*(int *)(DAT_007a39fc + 4) == 0)) {\r\n    if (pHStack_b4 != (HWND)0x0) goto LAB_00403c34;\r\n  }\r\n  else {\r\n    if (pHStack_b4 != (HWND)0x0) goto LAB_00403c34;\r\n    if (param_5 == 1) {\r\n      FUN_005ed980();\r\n    }\r\n  }\r\n  DAT_007a3a3c = 0;\r\nLAB_00403c34:\r\n  if (iStack_b0 == 1) {\r\n    pHVar5 = FindWindowA(\"Shell_TrayWnd\",(LPCSTR)0x0);\r\n    if (pHVar5 != (HWND)0x0) {\r\n      EnableWindow(pHVar5,1);\r\n      ShowWindow(pHVar5,4);\r\n    }\r\n    hObject = puStack_a0;\r\n    SetEvent(puStack_a0);\r\n    GetTickCount();\r\n    do {\r\n      GetExitCodeThread(puStack_a4,(LPDWORD)&pHStack_b4);\r\n    } while (pHStack_b4 == (HWND)0x103);\r\n    GetTickCount();\r\n    CloseHandle(puStack_a4);\r\n    CloseHandle(hObject);\r\n    GetTickCount();\r\n  }\r\n  FUN_005ee180(0x40);\r\n  uStack_c = uStack_c & 0xffffff00;\r\n  FUN_005e5c20();\r\n  uStack_c = 0xffffffff;\r\n  FUN_005e67e0();\r\n  ExceptionList = local_14;\r\n  return;\r\n}\r\n\r\n",
+    "signature": "void FUN_00403800(int param_1,undefined4 param_2,uint param_3,HANDLE param_4,int param_5);"
+  },
+  "summary": "Pseudo-C for FUN_00403800 from the Deep engine (224 lines).",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "ghidra",
+    "engine_version": "12.1.4",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "deep_engine",
+      "message": "the pseudo-C comes from the external Deep engine (Ghidra), not the original source"
+    }
+  ],
+  "coverage": {
+    "status": "unknown"
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x403800"
+    }
+  ],
+  "links": [],
+  "carries_target_content": true
+}

@@ -1,0 +1,45 @@
+{
+  "id": "ev_bcab3524fd64bce5e1c183ea2dd1723c07a7e6bcd579ea52afbdb5cbe3d98e4f",
+  "subject": {
+    "kind": "pe",
+    "sha256": "9c10e0450a6eeca417e036e3cde7474fed1f0a92aab018446d156944dea91435",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_function_pseudocode",
+  "params": {
+    "function": "0x5f1830"
+  },
+  "result": {
+    "engine": "ghidra",
+    "entry": "0x5f1830",
+    "function": "FUN_005f1830",
+    "pseudo_code": "\r\nundefined4 __thiscall FUN_005f1830(int param_1,DWORD param_2,char param_3)\r\n\r\n{\r\n  DWORD DVar1;\r\n  DWORD DVar2;\r\n  BOOL BVar3;\r\n  HWND hWnd;\r\n  void *pvVar4;\r\n  undefined4 uVar5;\r\n  int iVar6;\r\n  DEVMODEA *pDVar7;\r\n  tagRECT *lpRect;\r\n  int local_cc;\r\n  tagRECT local_c8;\r\n  DEVMODEA local_b8;\r\n  void *local_14;\r\n  undefined1 *puStack_10;\r\n  undefined4 uStack_c;\r\n  \r\n  uStack_c = 0xffffffff;\r\n  puStack_10 = &LAB_007258fe;\r\n  local_14 = ExceptionList;\r\n  if (param_2 != *(DWORD *)(param_1 + 0x1a0)) {\r\n    pDVar7 = &local_b8;\r\n    for (iVar6 = 0x27; iVar6 != 0; iVar6 = iVar6 + -1) {\r\n      pDVar7->dmDeviceName[0] = '\\0';\r\n      pDVar7->dmDeviceName[1] = '\\0';\r\n      pDVar7->dmDeviceName[2] = '\\0';\r\n      pDVar7->dmDeviceName[3] = '\\0';\r\n      pDVar7 = (DEVMODEA *)(pDVar7->dmDeviceName + 4);\r\n    }\r\n    local_b8.dmSize = 0x9c;\r\n    ExceptionList = &local_14;\r\n    BVar3 = EnumDisplaySettingsA((LPCSTR)0x0,param_2,&local_b8);\r\n    if (BVar3 == 0) {\r\n      ExceptionList = local_14;\r\n      return 0;\r\n    }\r\n    DAT_0078d1e0 = (undefined1)local_b8.dmBitsPerPel;\r\n    DAT_0078d1d4 = local_b8.dmPelsWidth;\r\n    DAT_0078d1d8 = local_b8.dmPelsHeight;\r\n    if (param_3 == '\\x01') {\r\n      local_cc = 0;\r\n    }\r\n    else if (param_3 == '\\x02') {\r\n      local_cc = 1;\r\n    }\r\n    else {\r\n      local_cc = (**(code **)(*DAT_007a39f8 + 4))();\r\n    }\r\n    DVar2 = DAT_0078d1d8;\r\n    DVar1 = DAT_0078d1d4;\r\n    if (DAT_007a3a2c == 1) {\r\n      (**(code **)(*DAT_007a39f8 + 0x18))();\r\n    }\r\n    lpRect = &local_c8;\r\n    DAT_0078d1d4 = DVar1;\r\n    DAT_0078d1d8 = DVar2;\r\n    hWnd = GetDesktopWindow();\r\n    GetWindowRect(hWnd,lpRect);\r\n    if (DAT_007a3a30 == 0) {\r\n      local_cc = 1;\r\n    }\r\n    else if (local_cc == 0) {\r\n      if ((local_c8.bottom < 0x1e0) || (local_c8.right < 0x280)) {\r\n        local_cc = 1;\r\n      }\r\n      else if ((local_c8.bottom <= (int)DAT_0078d1d8) || (local_c8.right <= (int)DAT_0078d1d4)) {\r\n        local_cc = 1;\r\n      }\r\n    }\r\n    FUN_00403800(DAT_0078d1d4,DAT_0078d1d8,DAT_0078d1e0,local_cc,1);\r\n    *(DWORD *)(param_1 + 0x1a0) = param_2;\r\n    if (*(int *)(param_1 + 0x274) != 0) {\r\n      FUN_0040be70(DAT_0078d1d4,DAT_0078d1d8);\r\n      if ((*(int *)(param_1 + 0x280) != 0) &&\r\n         (iVar6 = FUN_0040bd70(*(int *)(param_1 + 0x280)), iVar6 != 0)) {\r\n        FUN_0067ace0(*(undefined4 *)(param_1 + 0x274));\r\n      }\r\n      if (*(undefined4 **)(param_1 + 0x278) != (undefined4 *)0x0) {\r\n        (**(code **)**(undefined4 **)(param_1 + 0x278))(1);\r\n        pvVar4 = operator_new(0x6b8);\r\n        uStack_c = 0;\r\n        if (pvVar4 == (void *)0x0) {\r\n          uVar5 = 0;\r\n        }\r\n        else {\r\n          uVar5 = FUN_0067a710(*(undefined4 *)(param_1 + 0x274));\r\n        }\r\n        uStack_c = 0xffffffff;\r\n        *(undefined4 *)(param_1 + 0x278) = uVar5;\r\n      }\r\n      if (*(int *)(param_1 + 0x40) != 0) {\r\n        FUN_0062f5f0();\r\n      }\r\n    }\r\n  }\r\n  ExceptionList = local_14;\r\n  return 1;\r\n}\r\n\r\n",
+    "signature": "undefined4 __thiscall FUN_005f1830(int param_1,DWORD param_2,char param_3);"
+  },
+  "summary": "Pseudo-C for FUN_005f1830 from the Deep engine (102 lines).",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "ghidra",
+    "engine_version": "12.1.4",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "deep_engine",
+      "message": "the pseudo-C comes from the external Deep engine (Ghidra), not the original source"
+    }
+  ],
+  "coverage": {
+    "status": "unknown"
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x5f1830"
+    }
+  ],
+  "links": [],
+  "carries_target_content": true
+}

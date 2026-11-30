@@ -1,0 +1,373 @@
+{
+  "id": "ev_27f8ef28d429d6b7211c5f6c81fbf6316f9a75d66892509be4c908f0c807747e",
+  "subject": {
+    "kind": "pe",
+    "sha256": "9c10e0450a6eeca417e036e3cde7474fed1f0a92aab018446d156944dea91435",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_strings_find",
+  "params": {
+    "case_sensitive": false,
+    "limit": 200,
+    "mode": "regex",
+    "offset": 0,
+    "pattern": "Width|Height|Resolution|RefreshRate|BitsPerPixel|Fullscreen|AllowWindow"
+  },
+  "result": {
+    "matches": [
+      {
+        "address": "0x73defc",
+        "references": [
+          {
+            "from": "0x409e39",
+            "function": "sub_409dc0"
+          },
+          {
+            "from": "0x5c063f",
+            "function": "sub_5c0270"
+          },
+          {
+            "from": "0x6381b2",
+            "function": "sub_638070"
+          },
+          {
+            "from": "0x6d134a",
+            "function": "sub_6d12b0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "HEIGHT"
+      },
+      {
+        "address": "0x73df04",
+        "references": [
+          {
+            "from": "0x409e1e",
+            "function": "sub_409dc0"
+          },
+          {
+            "from": "0x59489e",
+            "function": "sub_5947b0"
+          },
+          {
+            "from": "0x5c1163",
+            "function": "sub_5c1010"
+          }
+        ],
+        "section": ".rdata",
+        "text": "WIDTH"
+      },
+      {
+        "address": "0x73ee98",
+        "references": [
+          {
+            "from": "0x422294",
+            "function": "sub_422210"
+          }
+        ],
+        "section": ".rdata",
+        "text": "texturewidth"
+      },
+      {
+        "address": "0x73eea8",
+        "references": [
+          {
+            "from": "0x42226c",
+            "function": "sub_422210"
+          }
+        ],
+        "section": ".rdata",
+        "text": "baselineheight"
+      },
+      {
+        "address": "0x73eeb8",
+        "references": [
+          {
+            "from": "0x422244",
+            "function": "sub_422210"
+          }
+        ],
+        "section": ".rdata",
+        "text": "fontheight"
+      },
+      {
+        "address": "0x73f018",
+        "references": [
+          {
+            "from": "0x4226c5",
+            "function": "sub_422390"
+          }
+        ],
+        "section": ".rdata",
+        "text": "defaultheight"
+      },
+      {
+        "address": "0x73f028",
+        "references": [
+          {
+            "from": "0x42269a",
+            "function": "sub_422390"
+          }
+        ],
+        "section": ".rdata",
+        "text": "defaultwidth"
+      },
+      {
+        "address": "0x741d48",
+        "references": [],
+        "section": ".rdata",
+        "text": "waterheight"
+      },
+      {
+        "address": "0x741d54",
+        "references": [],
+        "section": ".rdata",
+        "text": "waterwidth"
+      },
+      {
+        "address": "0x741dbc",
+        "references": [],
+        "section": ".rdata",
+        "text": "arturoheight"
+      },
+      {
+        "address": "0x741dcc",
+        "references": [],
+        "section": ".rdata",
+        "text": "arturowidth"
+      },
+      {
+        "address": "0x7437c4",
+        "references": [],
+        "section": ".rdata",
+        "text": "m_fHeight"
+      },
+      {
+        "address": "0x747580",
+        "references": [
+          {
+            "from": "0x505feb",
+            "function": "sub_505eb0"
+          },
+          {
+            "from": "0x50635b",
+            "function": "sub_5062a0"
+          },
+          {
+            "from": "0x5f0db4",
+            "function": "sub_5f0ce0"
+          },
+          {
+            "from": "0x6df80a",
+            "function": "sub_6df690"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Height"
+      },
+      {
+        "address": "0x749a00",
+        "references": [
+          {
+            "from": "0x58e2e7",
+            "function": "sub_58da80"
+          },
+          {
+            "from": "0x58e912",
+            "function": "sub_58e660"
+          }
+        ],
+        "section": ".rdata",
+        "text": "HighlightHeight"
+      },
+      {
+        "address": "0x749ff8",
+        "references": [
+          {
+            "from": "0x594c67",
+            "function": "sub_594b00"
+          },
+          {
+            "from": "0x594e5b",
+            "function": "sub_594d80"
+          },
+          {
+            "from": "0x5f0d21",
+            "function": "sub_5f0ce0"
+          },
+          {
+            "from": "0x6df761",
+            "function": "sub_6df690"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Width"
+      },
+      {
+        "address": "0x74a508",
+        "references": [],
+        "section": ".rdata",
+        "text": "TarHeightOffset"
+      },
+      {
+        "address": "0x74a518",
+        "references": [],
+        "section": ".rdata",
+        "text": "CamHeightOffset"
+      },
+      {
+        "address": "0x74b6fc",
+        "references": [
+          {
+            "from": "0x5c0359",
+            "function": "sub_5c0270"
+          }
+        ],
+        "section": ".rdata",
+        "text": "CameraHeightOffset"
+      },
+      {
+        "address": "0x74e80c",
+        "references": [
+          {
+            "from": "0x5f0ef7",
+            "function": "sub_5f0ce0"
+          },
+          {
+            "from": "0x6df8b3",
+            "function": "sub_6df690"
+          }
+        ],
+        "section": ".rdata",
+        "text": "RefreshRate"
+      },
+      {
+        "address": "0x74ead0",
+        "references": [
+          {
+            "from": "0x5f8e44",
+            "function": "sub_5ed860"
+          },
+          {
+            "from": "0x5f8ef7",
+            "function": "sub_5ed860"
+          }
+        ],
+        "section": ".rdata",
+        "text": "FullScreen"
+      },
+      {
+        "address": "0x74ebd8",
+        "references": [
+          {
+            "from": "0x5f86a2",
+            "function": "sub_5ed860"
+          }
+        ],
+        "section": ".rdata",
+        "text": "AllowWindowedMode"
+      },
+      {
+        "address": "0x753950",
+        "references": [],
+        "section": ".rdata",
+        "text": "CanSeeHeight"
+      },
+      {
+        "address": "0x758318",
+        "references": [
+          {
+            "from": "0x6e07f4",
+            "function": "sub_6e0710"
+          }
+        ],
+        "section": ".rdata",
+        "text": "LB_RESOLUTIONS"
+      },
+      {
+        "address": "0x758328",
+        "references": [
+          {
+            "from": "0x6e07bb",
+            "function": "sub_6e0710"
+          }
+        ],
+        "section": ".rdata",
+        "text": "LBL_RESOLUTION"
+      },
+      {
+        "address": "0x758338",
+        "references": [
+          {
+            "from": "0x6e0799",
+            "function": "sub_6e0710"
+          }
+        ],
+        "section": ".rdata",
+        "text": "optresolution"
+      },
+      {
+        "address": "0x758698",
+        "references": [
+          {
+            "from": "0x6e30e0",
+            "function": "sub_6e2e70"
+          }
+        ],
+        "section": ".rdata",
+        "text": "BTN_RESOLUTIONRIGHT"
+      },
+      {
+        "address": "0x7586ac",
+        "references": [
+          {
+            "from": "0x6e30ab",
+            "function": "sub_6e2e70"
+          }
+        ],
+        "section": ".rdata",
+        "text": "BTN_RESOLUTIONLEFT"
+      },
+      {
+        "address": "0x7586c0",
+        "references": [
+          {
+            "from": "0x6e3076",
+            "function": "sub_6e2e70"
+          }
+        ],
+        "section": ".rdata",
+        "text": "BTN_RESOLUTION"
+      },
+      {
+        "address": "0x78c2b2",
+        "references": [],
+        "section": ".rdata",
+        "text": "glLineWidth"
+      }
+    ],
+    "total": 29
+  },
+  "summary": "29 strings match \"Width|Height|Resolution|RefreshRate|BitsPerPixel|Fullscreen|AllowWindow\".",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "data_sections_only",
+      "message": "only strings stored in the file are searched (absence is not proof)"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 29,
+    "total": 29
+  },
+  "locations": [],
+  "links": []
+}

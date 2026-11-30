@@ -1,0 +1,45 @@
+{
+  "id": "ev_0738fd83fe9d72bda93d3136b2d0e1fce65c990dec575167ed8e3d10af35476e",
+  "subject": {
+    "kind": "pe",
+    "sha256": "9c10e0450a6eeca417e036e3cde7474fed1f0a92aab018446d156944dea91435",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_function_pseudocode",
+  "params": {
+    "function": "0x4ba920"
+  },
+  "result": {
+    "engine": "ghidra",
+    "entry": "0x4ba920",
+    "function": "FUN_004ba920",
+    "pseudo_code": "\r\nundefined4 __thiscall FUN_004ba920(int param_1,undefined4 param_2)\r\n\r\n{\r\n  int iVar1;\r\n  void *pvVar2;\r\n  undefined4 *puVar3;\r\n  undefined4 uVar4;\r\n  undefined4 uStack_48;\r\n  undefined4 uStack_44;\r\n  undefined1 **ppuStack_40;\r\n  undefined4 uStack_3c;\r\n  undefined1 *apuStack_24 [6];\r\n  void *pvStack_c;\r\n  undefined1 *puStack_8;\r\n  undefined4 uStack_4;\r\n  \r\n  uStack_4 = 0xffffffff;\r\n  puStack_8 = &LAB_007192f3;\r\n  pvStack_c = ExceptionList;\r\n  if (*(int *)(param_1 + 0x100b4) != 1) {\r\n    uStack_3c = param_2;\r\n    ppuStack_40 = (undefined1 **)0x4ba963;\r\n    ExceptionList = &pvStack_c;\r\n    ppuStack_40 = (undefined1 **)FUN_005ee090();\r\n    uStack_44 = 0x4ba96b;\r\n    FUN_005edf00();\r\n    uStack_44 = 0;\r\n    uStack_48 = 0x4ba97b;\r\n    FUN_005ee040();\r\n    uStack_44 = 0;\r\n    uStack_48 = 0x4ba98b;\r\n    FUN_005edc80();\r\n    uStack_48 = 0;\r\n    FUN_005ed690();\r\n    FUN_0062ec60();\r\n    uStack_48 = 0x4ba9af;\r\n    FUN_005ed690();\r\n    uStack_48 = 0x4ba9b6;\r\n    FUN_006332b0();\r\n    uStack_48 = 0x4ba9c1;\r\n    FUN_005d5e70();\r\n    uStack_48 = 0x4ba9cf;\r\n    FUN_005edb20();\r\n    uStack_3c = 0x4ba9dd;\r\n    FUN_005e5a90();\r\n    uStack_4 = 0;\r\n    uStack_3c = 0x4ba9f5;\r\n    FUN_00408800();\r\n    uStack_4 = 0xffffffff;\r\n    FUN_005e5c20();\r\n    uStack_3c = 0x4baa0f;\r\n    FUN_00406d60();\r\n    uStack_3c = 0x7db;\r\n    ppuStack_40 = apuStack_24;\r\n    uStack_44 = 0x4baa27;\r\n    iVar1 = FUN_00408bc0();\r\n    if (iVar1 == 0) {\r\n      uStack_3c = 0x4baa35;\r\n      FUN_00406d60();\r\n      uStack_3c = 0xbba;\r\n      ppuStack_40 = apuStack_24;\r\n      uStack_44 = 0x4baa4b;\r\n      iVar1 = FUN_00408bc0();\r\n      if (iVar1 == 0) {\r\n        uStack_3c = 0x4baa5d;\r\n        FUN_005e5a90();\r\n        uStack_4 = 1;\r\n        uStack_3c = 0x4baa75;\r\n        FUN_004088d0();\r\n        uStack_4 = 0xffffffff;\r\n        FUN_005e5c20();\r\n        ExceptionList = pvStack_c;\r\n        return 0;\r\n      }\r\n    }\r\n    uStack_3c = 0x4baa97;\r\n    FUN_005e5a90();\r\n    uStack_4 = 2;\r\n    uStack_3c = 0x4baaaf;\r\n    FUN_004088d0();\r\n    uStack_4 = 0xffffffff;\r\n    FUN_005e5c20();\r\n    *(undefined4 *)(param_1 + 0x100b4) = 1;\r\n    *(undefined4 *)(param_1 + 0x1007c) = 1;\r\n    FUN_004b4f50();\r\n    iVar1 = FUN_004b2ba0();\r\n    if ((iVar1 != 0) && (iVar1 = FUN_004b2e70(), iVar1 != 0)) {\r\n      uStack_3c = 0x4baafe;\r\n      pvVar2 = operator_new(0x54);\r\n      uStack_4 = 3;\r\n      if (pvVar2 == (void *)0x0) {\r\n        puVar3 = (undefined4 *)0x0;\r\n      }\r\n      else {\r\n        apuStack_24[0] = (undefined1 *)&uStack_48;\r\n        FUN_00406d80(\"modulesave\");\r\n        puVar3 = (undefined4 *)FUN_00413cc0();\r\n      }\r\n      uStack_4 = 0xffffffff;\r\n      if ((puVar3 != (undefined4 *)0x0) && (iVar1 = FUN_004143b0(), iVar1 == 0)) {\r\n        uStack_3c = 0x4bab50;\r\n        (**(code **)*puVar3)();\r\n        puVar3 = (undefined4 *)0x0;\r\n      }\r\n      uStack_3c = param_2;\r\n      ppuStack_40 = (undefined1 **)0x4bab5b;\r\n      FUN_004b2380();\r\n      iVar1 = FUN_004b14f0();\r\n      if (iVar1 != 0) {\r\n        if (puVar3 != (undefined4 *)0x0) {\r\n          uStack_3c = param_2;\r\n          ppuStack_40 = (undefined1 **)0x4bab73;\r\n          iVar1 = FUN_004b5050();\r\n          if (iVar1 == 0) goto LAB_004bab80;\r\n        }\r\n        uStack_3c = param_2;\r\n        ppuStack_40 = (undefined1 **)0x4bab80;\r\n        FUN_004b8300();\r\n      }\r\nLAB_004bab80:\r\n      if (puVar3 != (undefined4 *)0x0) {\r\n        uStack_3c = 0x4bab8c;\r\n        (**(code **)*puVar3)();\r\n      }\r\n      uStack_3c = 0x4bab94;\r\n      uVar4 = FUN_004ba820();\r\n      ExceptionList = pvStack_c;\r\n      return uVar4;\r\n    }\r\n    *(undefined4 *)(param_1 + 0x1007c) = 0;\r\n  }\r\n  ExceptionList = pvStack_c;\r\n  return 0;\r\n}\r\n\r\n",
+    "signature": "undefined4 __thiscall FUN_004ba920(int param_1,undefined4 param_2);"
+  },
+  "summary": "Pseudo-C for FUN_004ba920 from the Deep engine (136 lines).",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "ghidra",
+    "engine_version": "12.1.4",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "deep_engine",
+      "message": "the pseudo-C comes from the external Deep engine (Ghidra), not the original source"
+    }
+  ],
+  "coverage": {
+    "status": "unknown"
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x4ba920"
+    }
+  ],
+  "links": [],
+  "carries_target_content": true
+}

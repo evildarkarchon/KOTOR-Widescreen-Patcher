@@ -1,0 +1,144 @@
+{
+  "id": "ev_23b5e8653d12d97f961e384f10a189573ecdcf1d36411147e3acaaf8d4063cff",
+  "subject": {
+    "kind": "pe",
+    "sha256": "c15ad75714620106477695484a8364bb55ef794c54682e15f715533f4466472d",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_strings_find",
+  "params": {
+    "case_sensitive": false,
+    "limit": 200,
+    "mode": "regex",
+    "offset": 0,
+    "pattern": "Keyboard Camera|DirectInput|Frame Rate|FPS|MaxFPS|Sleep"
+  },
+  "result": {
+    "matches": [
+      {
+        "address": "0x7423d4",
+        "references": [
+          {
+            "from": "0x4671ed",
+            "function": "sub_43fa10"
+          }
+        ],
+        "section": ".rdata",
+        "text": "fpsbezierkey"
+      },
+      {
+        "address": "0x7423e4",
+        "references": [
+          {
+            "from": "0x4671b4",
+            "function": "sub_43fa10"
+          }
+        ],
+        "section": ".rdata",
+        "text": "fpskey"
+      },
+      {
+        "address": "0x74e704",
+        "references": [
+          {
+            "from": "0x5ee5ad",
+            "function": "sub_5ee4a0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Fixed frame rate off."
+      },
+      {
+        "address": "0x74e71c",
+        "references": [
+          {
+            "from": "0x5ee52b",
+            "function": "sub_5ee4a0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Frame rate set."
+      },
+      {
+        "address": "0x74f8ac",
+        "references": [
+          {
+            "from": "0x61d063",
+            "function": "sub_5edf70"
+          },
+          {
+            "from": "0x61f40a",
+            "function": "sub_61dbe0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Keyboard Camera Deceleration"
+      },
+      {
+        "address": "0x74f8cc",
+        "references": [
+          {
+            "from": "0x61cfc5",
+            "function": "sub_5edf70"
+          },
+          {
+            "from": "0x61f35c",
+            "function": "sub_61dbe0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Keyboard Camera Acceleration"
+      },
+      {
+        "address": "0x74f8ec",
+        "references": [
+          {
+            "from": "0x61cf27",
+            "function": "sub_5edf70"
+          },
+          {
+            "from": "0x61f2ae",
+            "function": "sub_61dbe0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Keyboard Camera DPS"
+      },
+      {
+        "address": "0x78b290",
+        "references": [],
+        "section": ".rdata",
+        "text": "Sleep"
+      },
+      {
+        "address": "0x78bd04",
+        "references": [],
+        "section": ".rdata",
+        "text": "DirectInput8Create"
+      }
+    ],
+    "total": 9
+  },
+  "summary": "9 strings match \"Keyboard Camera|DirectInput|Frame Rate|FPS|MaxFPS|Sleep\".",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "data_sections_only",
+      "message": "only strings stored in the file are searched (absence is not proof)"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 9,
+    "total": 9
+  },
+  "locations": [],
+  "links": []
+}

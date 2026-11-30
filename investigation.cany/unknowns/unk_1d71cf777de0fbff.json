@@ -1,0 +1,13 @@
+{
+  "id": "unk_1d71cf777de0fbff",
+  "revision": 1,
+  "question": "How do the generated HUD, dialogue letterbox bars and the loading-screen picture look in the running game at 16:9?",
+  "severity": "medium",
+  "domain": "gui",
+  "status": "open",
+  "probes": [
+    "Apply the tool, start the game at 1920x1080 or 2560x1440, take screenshots of a level, a conversation and a load screen"
+  ],
+  "evidence_for": [],
+  "evidence_against": []
+}

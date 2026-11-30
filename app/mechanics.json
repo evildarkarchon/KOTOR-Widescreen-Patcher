@@ -1,0 +1,456 @@
+{
+  "version": 1,
+  "values": [
+    {
+      "name": "resolution whitelist function",
+      "group": "resolution",
+      "value": "0x5f0c60",
+      "source": "function 0x5f0c60"
+    },
+    {
+      "name": "whitelist patch file offset",
+      "group": "resolution",
+      "value": 2034784,
+      "unit": "bytes (0x1f0c60)",
+      "source": "function 0x5f0c60"
+    },
+    {
+      "name": "whitelist original bytes",
+      "group": "resolution",
+      "value": "8B 44 24 04 3D 20 03 00",
+      "source": "function 0x5f0c60"
+    },
+    {
+      "name": "whitelist patched bytes",
+      "group": "resolution",
+      "value": "B8 01 00 00 00 C2 08 00",
+      "source": "function 0x5f0c60"
+    },
+    {
+      "name": "allowed sizes before patch",
+      "group": "resolution",
+      "value": "800x600, 1024x768, 1280x960, 1280x1024, 1600x1200",
+      "source": "function 0x5f0c60"
+    },
+    {
+      "name": "fallback width",
+      "group": "resolution",
+      "value": 800,
+      "unit": "px",
+      "source": "function 0x5f0ce0"
+    },
+    {
+      "name": "fallback height",
+      "group": "resolution",
+      "value": 600,
+      "unit": "px",
+      "source": "function 0x5f0ce0"
+    },
+    {
+      "name": "ini file",
+      "group": "settings",
+      "value": ".\\swkotor.ini",
+      "source": "string 0x73d648"
+    },
+    {
+      "name": "ini section",
+      "group": "settings",
+      "value": "Graphics Options",
+      "source": "string 0x73d6ac"
+    },
+    {
+      "name": "minimum refresh rate",
+      "group": "settings",
+      "value": 60,
+      "unit": "Hz",
+      "source": "function 0x5f0ce0"
+    },
+    {
+      "name": "maximum refresh without AllowHighMonitorFrequency",
+      "group": "settings",
+      "value": 85,
+      "unit": "Hz",
+      "source": "function 0x5f0ce0 / float 0x752c90"
+    },
+    {
+      "name": "colour depth",
+      "group": "settings",
+      "value": 32,
+      "unit": "bits",
+      "source": "function 0x5f0ce0"
+    },
+    {
+      "name": "windowed mode needs AllowWindowedMode",
+      "group": "settings",
+      "value": true,
+      "source": "function 0x5ed860 @ 0x5f86a2, 0x5f1830"
+    },
+    {
+      "name": "3D aspect",
+      "group": "aspect",
+      "value": "viewport width / viewport height (Hor+)",
+      "source": "function 0x45c540"
+    },
+    {
+      "name": "field of view axis",
+      "group": "aspect",
+      "value": "vertical",
+      "source": "function 0x45c540"
+    },
+    {
+      "name": "menu box width",
+      "group": "gui",
+      "value": 640,
+      "unit": "px, centred",
+      "source": "function 0x40ba20"
+    },
+    {
+      "name": "menu box height",
+      "group": "gui",
+      "value": 480,
+      "unit": "px, centred",
+      "source": "function 0x40ba20"
+    },
+    {
+      "name": "HUD layout for other widths",
+      "group": "gui",
+      "value": "mipc28x6",
+      "source": "function 0x68c100"
+    },
+    {
+      "name": "tooltip layout for other widths",
+      "group": "gui",
+      "value": "tooltip6X4",
+      "source": "function 0x6277c0"
+    },
+    {
+      "name": "large font from width",
+      "group": "gui",
+      "value": 1280,
+      "unit": "px",
+      "source": "function 0x40b360 (unless font option byte [cfg+0x80] is 1 or 2)"
+    },
+    {
+      "name": "HUD placement for non-built-in sizes before patch",
+      "group": "gui",
+      "value": "800x600 layout pinned top-left (panel flag bit 1)",
+      "source": "function 0x68c100 @ 0x68c57d"
+    },
+    {
+      "name": "HUD controls following top-left",
+      "group": "gui",
+      "value": 29,
+      "unit": "controls",
+      "source": "mipc28x6 vs mipc216x12 (gui.bif)"
+    },
+    {
+      "name": "HUD controls following bottom-left",
+      "group": "gui",
+      "value": 38,
+      "unit": "controls",
+      "source": "mipc28x6 vs mipc216x12 (gui.bif)"
+    },
+    {
+      "name": "HUD controls following bottom-right",
+      "group": "gui",
+      "value": 19,
+      "unit": "controls",
+      "source": "mipc28x6 vs mipc216x12 (gui.bif)"
+    },
+    {
+      "name": "HUD controls following top-right",
+      "group": "gui",
+      "value": 9,
+      "unit": "controls",
+      "source": "mipc28x6 vs mipc216x12 (gui.bif)"
+    },
+    {
+      "name": "HUD controls following bottom-centre",
+      "group": "gui",
+      "value": 10,
+      "unit": "controls",
+      "source": "mipc28x6 vs mipc216x12 (gui.bif)"
+    },
+    {
+      "name": "HUD controls stretching",
+      "group": "gui",
+      "value": 3,
+      "unit": "controls",
+      "source": "mipc28x6 vs mipc216x12 (gui.bif)"
+    },
+    {
+      "name": "HUD routing patch sites",
+      "group": "gui",
+      "value": "0x68c4de (34 bytes), 0x68c529 (16 bytes)",
+      "source": "function 0x68c100"
+    },
+    {
+      "name": "tooltip routing patch",
+      "group": "gui",
+      "value": "0x62785f: 75 59 -> 75 3F",
+      "source": "function 0x6277c0"
+    },
+    {
+      "name": "1280x720 HUD before patch",
+      "group": "gui",
+      "value": "none loaded",
+      "source": "function 0x68c100 @ 0x68c537"
+    },
+    {
+      "name": "lowest refresh listed in Options",
+      "group": "settings",
+      "value": 60,
+      "unit": "Hz",
+      "source": "function 0x6e0710 (0x3b < dmDisplayFrequency)"
+    },
+    {
+      "name": "85 Hz itself allowed without AllowHighMonitorFrequency",
+      "group": "settings",
+      "value": true,
+      "source": "function 0x6e0710 / 0x5f0ce0 (0x55 < hz resets)"
+    },
+    {
+      "name": "windowed needs desktop larger than game in both directions",
+      "group": "settings",
+      "value": true,
+      "source": "function 0x5f1830"
+    },
+    {
+      "name": "windowed needs desktop at least",
+      "group": "settings",
+      "value": "640x480",
+      "source": "function 0x5f1830"
+    },
+    {
+      "name": "orthographic camera when FOV at most",
+      "group": "aspect",
+      "value": 0.0,
+      "unit": "degrees",
+      "source": "function 0x45c540 / float 0x73d700"
+    },
+    {
+      "name": "ortho half-height factor",
+      "group": "aspect",
+      "value": 0.01,
+      "unit": "x viewport height",
+      "source": "function 0x45c540 / float 0x73dfec"
+    },
+    {
+      "name": "HUD arrow area width",
+      "group": "gui",
+      "value": "screen width - 2 x LBL_ARROW_MARGIN.left",
+      "source": "function 0x68c100"
+    },
+    {
+      "name": "HUD root sized to screen from width",
+      "group": "gui",
+      "value": 1024,
+      "unit": "px",
+      "source": "function 0x68c100 (0x3ff < w)"
+    },
+    {
+      "name": "loading-screen art for other sizes",
+      "group": "gui",
+      "value": "800x600",
+      "source": "function 0x40a3e0"
+    },
+    {
+      "name": "screenshot file name",
+      "group": "screenshots",
+      "value": "KotOR%04i.tga",
+      "source": "function 0x621210 (action 0x50)"
+    },
+    {
+      "name": "screenshot width rounding",
+      "group": "screenshots",
+      "value": "up to a multiple of 4",
+      "source": "function 0x4211a0"
+    },
+    {
+      "name": "screenshot pixel format",
+      "group": "screenshots",
+      "value": "GL_RGB (0x1907), 3 bytes",
+      "source": "function 0x4211a0 / data 0x73f370"
+    },
+    {
+      "name": "screenshot buffers alive at once",
+      "group": "screenshots",
+      "value": 4,
+      "unit": "copies of w x h x 3",
+      "source": "functions 0x420f20, 0x45dad0, 0x45f2a0"
+    },
+    {
+      "name": "screenshot camera lookup null-checked",
+      "group": "screenshots",
+      "value": false,
+      "source": "function 0x420f20"
+    },
+    {
+      "name": "screenshot fopen result checked",
+      "group": "screenshots",
+      "value": false,
+      "source": "function 0x45f2a0 @ 0x45f301"
+    },
+    {
+      "name": "exe large address aware",
+      "group": "memory",
+      "value": false,
+      "source": "PE header Characteristics 0x010F at 0x926"
+    },
+    {
+      "name": "large address patch",
+      "group": "memory",
+      "value": "0x926: 0F 01 -> 2F 01 (optional)",
+      "source": "PE header"
+    },
+    {
+      "name": "HUD-in-screenshot setting",
+      "group": "screenshots",
+      "value": "[Game Options] GUIsInScreenShot",
+      "source": "function 0x61dbe0 @ 0x61f67f (link to [opts+0x5c] bit 0 inferred)"
+    },
+    {
+      "name": "keyboard cooperative level",
+      "group": "input",
+      "value": "6 (non-exclusive, foreground)",
+      "source": "function 0x5e3e80 (GUID_SysKeyboard at 0x74d694)"
+    },
+    {
+      "name": "input event buffer",
+      "group": "input",
+      "value": 256,
+      "unit": "events",
+      "source": "functions 0x5e3e80, 0x5e3fa0"
+    },
+    {
+      "name": "input uses screen size",
+      "group": "input",
+      "value": false,
+      "source": "functions 0x5e3e80, 0x5e3fa0"
+    },
+    {
+      "name": "timer unit",
+      "group": "timing",
+      "value": "microseconds",
+      "source": "function 0x5ec210"
+    },
+    {
+      "name": "default refresh chosen by the tool",
+      "group": "timing",
+      "value": 60,
+      "unit": "Hz",
+      "source": "person's report: crash stopped at 60 FPS cap"
+    },
+    {
+      "name": "V-Sync written",
+      "group": "timing",
+      "value": true,
+      "source": "function 0x5ed860 @ 0x5f9064 ([Graphics Options] V-Sync)"
+    },
+    {
+      "name": "mouse cooperative level",
+      "group": "input",
+      "value": "0xA (non-exclusive, background)",
+      "source": "function 0x5e3fa0 (GUID_SysMouse at 0x74d6a4)"
+    },
+    {
+      "name": "mouse look rule",
+      "group": "input",
+      "value": "Mouse Look option XOR Lookabout key held",
+      "source": "functions 0x6227e0, 0x61f880, 0x620530"
+    },
+    {
+      "name": "mouse look hold keys",
+      "group": "input",
+      "value": "Left Ctrl / Right Ctrl (keymap rows 219/220, actions 0xDB/0xDC)",
+      "source": "keymap.2da; function 0x621210"
+    },
+    {
+      "name": "mouse look option bit",
+      "group": "input",
+      "value": "0x2 of [opts+8]",
+      "source": "function 0x61dbe0 @ 0x61dd77"
+    },
+    {
+      "name": "mouse delta scale",
+      "group": "input",
+      "value": 100.0,
+      "unit": "counts per full axis",
+      "source": "function 0x5df620 / data 0x7a2278"
+    },
+    {
+      "name": "window rebuilt on every screen switch",
+      "group": "focus",
+      "value": true,
+      "source": "function 0x403800"
+    },
+    {
+      "name": "movie screen size",
+      "group": "focus",
+      "value": "640x480x32 (switch before, switch back after)",
+      "source": "functions 0x403cf0, 0x403de0"
+    },
+    {
+      "name": "queued input flushed on focus return",
+      "group": "focus",
+      "value": true,
+      "source": "functions 0x5e3c20, 0x5e3010, 0x5e3080"
+    },
+    {
+      "name": "held flags cleared on focus return (original)",
+      "group": "focus",
+      "value": false,
+      "source": "globals 0x8338f0/0x8338f4/0x8338f8"
+    },
+    {
+      "name": "release-held-keys patch",
+      "group": "focus",
+      "value": "0x5e3ca7 call -> 0x73cf00 cave (optional)",
+      "source": "function 0x5e3c20"
+    },
+    {
+      "name": "movies-keep-screen patch",
+      "group": "focus",
+      "value": "0x403d87 EB 1D, 0x403ea7 EB 1F (optional)",
+      "source": "functions 0x403cf0, 0x403de0"
+    },
+    {
+      "name": "crash module",
+      "group": "driver",
+      "value": "nvoglv32.dll 32.0.16.2101 (NVIDIA OpenGL)",
+      "source": "Windows Application log event 1000 (research/crash-events.txt)"
+    },
+    {
+      "name": "repeated crash offset",
+      "group": "driver",
+      "value": "0x0089cd2c",
+      "source": "Windows Application log event 1000"
+    },
+    {
+      "name": "threaded optimization in NVIDIA's KotOR profile",
+      "group": "driver",
+      "value": "on (1)",
+      "source": "NVAPI DRS setting 0x20C1221E, read --nvidia-status"
+    },
+    {
+      "name": "present method for swkotor.exe",
+      "group": "driver",
+      "value": "not set (auto)",
+      "source": "NVAPI DRS setting 0x20D690F8, read --nvidia-status"
+    },
+    {
+      "name": "old-game-safe threaded optimization",
+      "group": "driver",
+      "value": 2,
+      "unit": "off",
+      "source": "NVAPI DRS 0x20C1221E values"
+    },
+    {
+      "name": "old-game-safe present method",
+      "group": "driver",
+      "value": 0,
+      "unit": "prefer native",
+      "source": "NVAPI DRS 0x20D690F8 values"
+    }
+  ]
+}

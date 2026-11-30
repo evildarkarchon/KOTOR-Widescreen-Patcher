@@ -1,0 +1,45 @@
+{
+  "id": "ev_6128827c6a222f5faee9e910b5ff7d42bd615b46b2a9bde13c1534f2841065a7",
+  "subject": {
+    "kind": "pe",
+    "sha256": "c15ad75714620106477695484a8364bb55ef794c54682e15f715533f4466472d",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_function_pseudocode",
+  "params": {
+    "function": "0x5ed0e0"
+  },
+  "result": {
+    "engine": "ghidra",
+    "entry": "0x5ed0e0",
+    "function": "FUN_005ed0e0",
+    "pseudo_code": "\r\nundefined4 * __fastcall FUN_005ed0e0(undefined4 *param_1)\r\n\r\n{\r\n  undefined4 uVar1;\r\n  void *pvVar2;\r\n  undefined4 uVar3;\r\n  undefined4 *puVar4;\r\n  DWORD DVar5;\r\n  undefined1 *puStack_48;\r\n  undefined4 auStack_40 [2];\r\n  undefined1 local_38 [8];\r\n  LARGE_INTEGER local_30;\r\n  undefined1 auStack_28 [12];\r\n  void *pvStack_1c;\r\n  void *pvStack_14;\r\n  undefined1 *puStack_10;\r\n  undefined4 local_c;\r\n  \r\n  puStack_48 = &stack0xfffffffc;\r\n  local_c = 0xffffffff;\r\n  puStack_10 = &LAB_00725370;\r\n  pvStack_14 = ExceptionList;\r\n  ExceptionList = &pvStack_14;\r\n  FUN_005b3190();\r\n  local_c = 0;\r\n  param_1[0x18] = 0;\r\n  *param_1 = 0x1745d12d;\r\n  param_1[1] = 0x249248ed;\r\n  param_1[2] = 0x333332f9;\r\n  param_1[3] = 0x383ef9fa;\r\n  param_1[0xc] = 0x1f;\r\n  param_1[0xd] = 0x1d;\r\n  param_1[0xe] = 0x1c;\r\n  param_1[0xf] = 0x19;\r\n  param_1[0x10] = 6;\r\n  param_1[0x11] = 2;\r\n  param_1[0x12] = 0xd;\r\n  param_1[0x13] = 3;\r\n  param_1[0x14] = 0x14;\r\n  param_1[0x15] = 0xc;\r\n  param_1[0x16] = 7;\r\n  param_1[0x17] = 0xf;\r\n  *(undefined2 *)(param_1 + 0x1a) = 0;\r\n  pvVar2 = operator_new(0x80);\r\n  param_1[0x19] = pvVar2;\r\n  FUN_005ed080();\r\n  uVar3 = FUN_005ecea0(local_38,0x10);\r\n  pvStack_14._0_1_ = 1;\r\n  FUN_005e5c50(uVar3);\r\n  pvStack_14._0_1_ = 0;\r\n  FUN_005e5c20();\r\n  FUN_005e6270(auStack_40,0,4);\r\n  pvStack_14._0_1_ = 2;\r\n  puVar4 = (undefined4 *)FUN_005e5670();\r\n  uVar3 = *puVar4;\r\n  pvStack_14._0_1_ = 0;\r\n  FUN_005e5c20();\r\n  FUN_005e6270(auStack_40,4,4);\r\n  pvStack_14._0_1_ = 3;\r\n  puVar4 = (undefined4 *)FUN_005e5670();\r\n  uVar1 = *puVar4;\r\n  pvStack_14._0_1_ = 0;\r\n  FUN_005e5c20();\r\n  FUN_005e6270(&puStack_48,8,4);\r\n  pvStack_14._0_1_ = 4;\r\n  puVar4 = (undefined4 *)FUN_005e5670();\r\n  auStack_40[0] = *puVar4;\r\n  pvStack_14._0_1_ = 0;\r\n  FUN_005e5c20();\r\n  FUN_005e6270(auStack_28,0xc,4);\r\n  pvStack_14._0_1_ = 5;\r\n  puVar4 = (undefined4 *)FUN_005e5670();\r\n  puStack_48 = (undefined1 *)*puVar4;\r\n  pvStack_14 = (void *)((uint)pvStack_14._1_3_ << 8);\r\n  FUN_005e5c20();\r\n  FUN_005ecd40(uVar3,uVar1,auStack_40[0],puStack_48);\r\n  QueryPerformanceCounter(&local_30);\r\n  param_1[0x1b] = local_30.s.LowPart;\r\n  param_1[0x1c] = local_30.s.HighPart;\r\n  param_1[0x1d] = local_30.s.LowPart;\r\n  param_1[0x1e] = local_30.s.HighPart;\r\n  param_1[0x1f] = local_30.s.LowPart;\r\n  param_1[0x20] = local_30.s.HighPart;\r\n  param_1[0x21] = local_30.s.LowPart;\r\n  param_1[0x22] = local_30.s.HighPart;\r\n  DVar5 = GetTickCount();\r\n  param_1[0x23] = DVar5;\r\n  pvStack_14 = (void *)0xffffffff;\r\n  FUN_005e5c20();\r\n  ExceptionList = pvStack_1c;\r\n  return param_1;\r\n}\r\n\r\n",
+    "signature": "undefined4 * __fastcall FUN_005ed0e0(undefined4 *param_1);"
+  },
+  "summary": "Pseudo-C for FUN_005ed0e0 from the Deep engine (94 lines).",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "ghidra",
+    "engine_version": "12.1.4",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "deep_engine",
+      "message": "the pseudo-C comes from the external Deep engine (Ghidra), not the original source"
+    }
+  ],
+  "coverage": {
+    "status": "unknown"
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x5ed0e0"
+    }
+  ],
+  "links": [],
+  "carries_target_content": true
+}

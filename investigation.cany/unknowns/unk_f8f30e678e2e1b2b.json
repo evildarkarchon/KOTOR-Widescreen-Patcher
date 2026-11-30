@@ -1,0 +1,18 @@
+{
+  "id": "unk_f8f30e678e2e1b2b",
+  "revision": 3,
+  "question": "Which change (if any) breaks keyboard controls: HUD routing + generated HUD, tooltip routing, the 4 GB flag, the 2560x1440 size itself, or something outside the mod (overlay, frame limiter)?",
+  "severity": "high",
+  "domain": "input",
+  "status": "investigating",
+  "probes": [
+    "Switch on 'Release held keys when the game gets focus back' and play: does mouse look stay off and keys work?",
+    "Switch on 'Play movies without switching the screen' and check fewer focus changes / how movies look",
+    "If still stuck: switch off the made-to-fit HUD, then try 1920x1080"
+  ],
+  "evidence_for": [
+    "ev_c739026d4995efc93be5d7a721eab6d9916fac4551d49015bfd4819145bdff33",
+    "ev_04720a97d9d433bbec6373368ffbbeb8ca807b73754d604b6cca71f31155d16c"
+  ],
+  "evidence_against": []
+}

@@ -1,0 +1,56 @@
+{
+  "id": "ev_6295a48a536ca71abde6f42737fb03b0171c7f763f9ee13af81a25b85d922b19",
+  "subject": {
+    "kind": "pe",
+    "sha256": "9c10e0450a6eeca417e036e3cde7474fed1f0a92aab018446d156944dea91435",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_objdump_run",
+  "params": {
+    "limit": 2000,
+    "offset": 0,
+    "operation": "disassemble",
+    "path": null,
+    "start_address": "0x68c4d0",
+    "stop_address": "0x68c5a0"
+  },
+  "result": {
+    "arguments": [
+      "-d",
+      "--start-address=0x68c4d0",
+      "--stop-address=0x68c5a0",
+      "E:\\Games\\GOG\\Star Wars - KotOR\\swkotor.exe"
+    ],
+    "duration_ms": 30,
+    "exit_code": 0,
+    "limit": 2000,
+    "offset": 0,
+    "output": "\nE:\\Games\\GOG\\Star Wars - KotOR\\swkotor.exe:\tfile format coff-i386\n\nDisassembly of section .text:\n\n00401000 <.text>:\n  68c4d0: e8 fb e7 d8 ff               \tcalll\t0x41acd0 <.text+0x19cd0>\n  68c4d5: 8b 4d 08                     \tmovl\t0x8(%ebp), %ecx\n  68c4d8: 89 35 b4 3b 83 00            \tmovl\t%esi, 0x833bb4\n  68c4de: 0f bf 41 6c                  \tmovswl\t0x6c(%ecx), %eax\n  68c4e2: 3d 00 04 00 00               \tcmpl\t$0x400, %eax            # imm = 0x400\n  68c4e7: b3 29                        \tmovb\t$0x29, %bl\n  68c4e9: 88 9c 24 d4 01 00 00         \tmovb\t%bl, 0x1d4(%esp)\n  68c4f0: 74 71                        \tje\t0x68c563 <.text+0x28b563>\n  68c4f2: 3d 00 05 00 00               \tcmpl\t$0x500, %eax            # imm = 0x500\n  68c4f7: 74 30                        \tje\t0x68c529 <.text+0x28b529>\n  68c4f9: 3d 40 06 00 00               \tcmpl\t$0x640, %eax            # imm = 0x640\n  68c4fe: 74 15                        \tje\t0x68c515 <.text+0x28b515>\n  68c500: 68 80 41 75 00               \tpushl\t$0x754180               # imm = 0x754180\n  68c505: 8d 4c 24 14                  \tleal\t0x14(%esp), %ecx\n  68c509: e8 72 a8 d7 ff               \tcalll\t0x406d80 <.text+0x5d80>\n  68c50e: 8d 54 24 10                  \tleal\t0x10(%esp), %edx\n  68c512: 52                           \tpushl\t%edx\n  68c513: eb 61                        \tjmp\t0x68c576 <.text+0x28b576>\n  68c515: 68 74 41 75 00               \tpushl\t$0x754174               # imm = 0x754174\n  68c51a: 8d 4c 24 4c                  \tleal\t0x4c(%esp), %ecx\n  68c51e: e8 5d a8 d7 ff               \tcalll\t0x406d80 <.text+0x5d80>\n  68c523: 8d 44 24 48                  \tleal\t0x48(%esp), %eax\n  68c527: eb 4c                        \tjmp\t0x68c575 <.text+0x28b575>\n  68c529: 0f bf 41 6e                  \tmovswl\t0x6e(%ecx), %eax\n  68c52d: 2d c0 03 00 00               \tsubl\t$0x3c0, %eax            # imm = 0x3C0\n  68c532: 74 1a                        \tje\t0x68c54e <.text+0x28b54e>\n  68c534: 83 e8 40                     \tsubl\t$0x40, %eax\n  68c537: 75 44                        \tjne\t0x68c57d <.text+0x28b57d>\n  68c539: 68 68 41 75 00               \tpushl\t$0x754168               # imm = 0x754168\n  68c53e: 8d 4c 24 7c                  \tleal\t0x7c(%esp), %ecx\n  68c542: e8 39 a8 d7 ff               \tcalll\t0x406d80 <.text+0x5d80>\n  68c547: 8d 4c 24 78                  \tleal\t0x78(%esp), %ecx\n  68c54b: 51                           \tpushl\t%ecx\n  68c54c: eb 28                        \tjmp\t0x68c576 <.text+0x28b576>\n  68c54e: 68 5c 41 75 00               \tpushl\t$0x75415c               # imm = 0x75415C\n  68c553: 8d 4c 24 5c                  \tleal\t0x5c(%esp), %ecx\n  68c557: e8 24 a8 d7 ff               \tcalll\t0x406d80 <.text+0x5d80>\n  68c55c: 8d 54 24 58                  \tleal\t0x58(%esp), %edx\n  68c560: 52                           \tpushl\t%edx\n  68c561: eb 13                        \tjmp\t0x68c576 <.text+0x28b576>\n  68c563: 68 50 41 75 00               \tpushl\t$0x754150               # imm = 0x754150\n  68c568: 8d 4c 24 6c                  \tleal\t0x6c(%esp), %ecx\n  68c56c: e8 0f a8 d7 ff               \tcalll\t0x406d80 <.text+0x5d80>\n  68c571: 8d 44 24 68                  \tleal\t0x68(%esp), %eax\n  68c575: 50                           \tpushl\t%eax\n  68c576: 8b ce                        \tmovl\t%esi, %ecx\n  68c578: e8 03 e1 d7 ff               \tcalll\t0x40a680 <.text+0x9680>\n  68c57d: 83 4e 44 01                  \torl\t$0x1, 0x44(%esi)\n  68c581: 8d 86 2c 77 00 00            \tleal\t0x772c(%esi), %eax\n  68c587: c7 44 24 20 00 00 00 00      \tmovl\t$0x0, 0x20(%esp)\n  68c58f: 89 44 24 10                  \tmovl\t%eax, 0x10(%esp)\n  68c593: 8b 4c 24 20                  \tmovl\t0x20(%esp), %ecx\n  68c597: 6a 00                        \tpushl\t$0x0\n  68c599: 51                           \tpushl\t%ecx\n  68c59a: 8b 4c 24 18                  \tmovl\t0x18(%esp), %ecx\n  68c59e: 56                           \tpushl\t%esi\n  68c59f: e8 2c f4 ff ff               \tcalll\t0x68b9d0 <.text+0x28a9d0>",
+    "stderr": "",
+    "success": true,
+    "tool": "C:\\Program Files\\LLVM\\bin\\llvm-objdump.exe",
+    "total_lines": 63
+  },
+  "summary": "objdump disassemble: 63 lines of output.",
+  "confidence": "observed",
+  "authority": "outside-service",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "raw_tool_output",
+      "message": "This is the external tool's own text; its format can change between versions and is not checked by Craft Anything."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 63,
+    "total": 63
+  },
+  "locations": [],
+  "links": []
+}

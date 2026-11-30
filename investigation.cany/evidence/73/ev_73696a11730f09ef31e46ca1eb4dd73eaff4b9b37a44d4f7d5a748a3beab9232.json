@@ -1,0 +1,45 @@
+{
+  "id": "ev_73696a11730f09ef31e46ca1eb4dd73eaff4b9b37a44d4f7d5a748a3beab9232",
+  "subject": {
+    "kind": "pe",
+    "sha256": "c15ad75714620106477695484a8364bb55ef794c54682e15f715533f4466472d",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_function_pseudocode",
+  "params": {
+    "function": "0x403cf0"
+  },
+  "result": {
+    "engine": "ghidra",
+    "entry": "0x403cf0",
+    "function": "FUN_00403cf0",
+    "pseudo_code": "\r\nvoid FUN_00403cf0(void)\r\n\r\n{\r\n  int iVar1;\r\n  HANDLE pvVar2;\r\n  \r\n  DAT_007a3cb8 = DAT_007a3cb8 + 1;\r\n  DAT_0078d1f4 = DAT_0078d1d8;\r\n  DAT_0078d1f0 = DAT_0078d1d4;\r\n  DAT_0078d1f8 = DAT_0078d1e0;\r\n  iVar1 = (**(code **)(*DAT_007a39f8 + 4))();\r\n  if (iVar1 != 0) {\r\n    DAT_007a3cbc = 1;\r\n    iVar1 = *(int *)(*(int *)(DAT_007a39fc + 4) + 4);\r\n    if ((((DAT_007a3c54 == 0) || (*(int *)(iVar1 + 0x1f8) != 0)) || (*(int *)(iVar1 + 0x1fc) != 0))\r\n       && (((DAT_0078d1d4 != 0x280 || (DAT_0078d1d8 != 0x1e0)) || (DAT_0078d1e0 != ' ')))) {\r\n      FUN_0044f2f0(0);\r\n      FUN_00403800(0x280,0x1e0,0x20,1,0);\r\n    }\r\n    iVar1 = -2;\r\n    DAT_007a3c54 = 0;\r\n    pvVar2 = GetCurrentThread();\r\n    SetThreadPriority(pvVar2,iVar1);\r\n    return;\r\n  }\r\n  iVar1 = -2;\r\n  DAT_007a3cbc = 0;\r\n  pvVar2 = GetCurrentThread();\r\n  SetThreadPriority(pvVar2,iVar1);\r\n  return;\r\n}\r\n\r\n",
+    "signature": "void FUN_00403cf0(void);"
+  },
+  "summary": "Pseudo-C for FUN_00403cf0 from the Deep engine (33 lines).",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "ghidra",
+    "engine_version": "12.1.4",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "deep_engine",
+      "message": "the pseudo-C comes from the external Deep engine (Ghidra), not the original source"
+    }
+  ],
+  "coverage": {
+    "status": "unknown"
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x403cf0"
+    }
+  ],
+  "links": [],
+  "carries_target_content": true
+}

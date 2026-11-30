@@ -1,0 +1,51 @@
+{
+  "id": "ev_b03ab958b86a0012fc2781d25501895ba34fe7b6ae57ee40c46855a946345b00",
+  "subject": {
+    "kind": "pe",
+    "sha256": "9c10e0450a6eeca417e036e3cde7474fed1f0a92aab018446d156944dea91435",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_function_callers_list",
+  "params": {
+    "function": "0x45c300"
+  },
+  "result": {
+    "address_taken": 0,
+    "callers": [
+      {
+        "caller": "0x45c540",
+        "name": "sub_45c540",
+        "site": "0x45c70f"
+      }
+    ],
+    "entry": "0x45c300",
+    "function": "sub_45c300"
+  },
+  "summary": "sub_45c300 is called from 1 places.",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "direct_calls_only",
+      "message": "callers that reach it through function pointers are not listed (see address_taken)"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x45c300"
+    }
+  ],
+  "links": []
+}

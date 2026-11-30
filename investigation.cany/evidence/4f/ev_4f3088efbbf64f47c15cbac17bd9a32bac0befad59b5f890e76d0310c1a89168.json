@@ -1,0 +1,42 @@
+{
+  "id": "ev_4f3088efbbf64f47c15cbac17bd9a32bac0befad59b5f890e76d0310c1a89168",
+  "subject": {
+    "kind": "pe",
+    "sha256": "c15ad75714620106477695484a8364bb55ef794c54682e15f715533f4466472d",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_function_find",
+  "params": {
+    "address": "0x688c64"
+  },
+  "result": {
+    "address": "0x688c64",
+    "function": null,
+    "reason": "not inside any discovered function"
+  },
+  "summary": "0x688c64 isn't inside a known function.",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "not_found",
+      "message": "the address may be in code the engine didn't discover (absence is not proof)"
+    }
+  ],
+  "coverage": {
+    "status": "unknown"
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x688c64"
+    }
+  ],
+  "links": []
+}

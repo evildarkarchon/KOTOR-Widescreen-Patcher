@@ -1,0 +1,40 @@
+{
+  "id": "ev_46a8cf54255e17af7a97473a209716b0cabfa0ba4b0cd0e8acded6295fe37337",
+  "subject": {
+    "kind": "pe",
+    "sha256": "9c10e0450a6eeca417e036e3cde7474fed1f0a92aab018446d156944dea91435",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_function_disassemble",
+  "params": {
+    "function": "0x45c300"
+  },
+  "result": {
+    "assembly": "sub_45c300:\n  0x45c300  8b442420             mov eax, [esp+0x20]\n  0x45c304  8b4c241c             mov ecx, [esp+0x1c]\n  0x45c308  8b542418             mov edx, [esp+0x18]\n  0x45c30c  50                   push eax\n  0x45c30d  8b442418             mov eax, [esp+0x18]\n  0x45c311  51                   push ecx\n  0x45c312  8b4c2418             mov ecx, [esp+0x18]\n  0x45c316  52                   push edx\n  0x45c317  8b542418             mov edx, [esp+0x18]\n  0x45c31b  50                   push eax\n  0x45c31c  8b442418             mov eax, [esp+0x18]\n  0x45c320  51                   push ecx\n  0x45c321  8b4c2418             mov ecx, [esp+0x18]\n  0x45c325  52                   push edx\n  0x45c326  50                   push eax\n  0x45c327  51                   push ecx\n  0x45c328  e8f9fd2a00           call 0x70c126  ; gluPerspective@thunk\n  0x45c32d  c3                   ret\n",
+    "entry": "0x45c300",
+    "function": "sub_45c300",
+    "instructions": 18
+  },
+  "summary": "18 instructions of sub_45c300.",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [],
+  "coverage": {
+    "status": "complete",
+    "examined": 18,
+    "total": 18
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x45c300"
+    }
+  ],
+  "links": []
+}

@@ -1,0 +1,98 @@
+{
+  "id": "ev_a6e2f5cd7b19fa54c20f0d906b6fffdcfd82240e648b8cbbbe398b767bab8815",
+  "subject": {
+    "kind": "pe",
+    "sha256": "9c10e0450a6eeca417e036e3cde7474fed1f0a92aab018446d156944dea91435",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_functions_decompile",
+  "params": {
+    "addresses": [
+      "0x5ee2b0",
+      "0x5ee2c0",
+      "0x5f1830"
+    ]
+  },
+  "result": {
+    "failed": 0,
+    "items": [
+      {
+        "entry": "0x5ee2b0",
+        "input": "0x5ee2b0",
+        "limitations": [
+          "register_level",
+          "calling_convention_assumed",
+          "conditions_from_flags"
+        ],
+        "ok": true,
+        "pseudo_code": "void sub_5ee2b0()\n{\n    ecx = *(uint32_t*)(ecx + 4);\n    return sub_5f0c60(); /* tail call */\n}\n",
+        "signature": "void sub_5ee2b0()",
+        "structured": true
+      },
+      {
+        "entry": "0x5ee2c0",
+        "input": "0x5ee2c0",
+        "limitations": [
+          "register_level",
+          "calling_convention_assumed",
+          "conditions_from_flags"
+        ],
+        "ok": true,
+        "pseudo_code": "int32_t sub_5ee2c0()\n{\n    eax = *(uint32_t*)(ecx + 4);\n    eax = *(uint32_t*)(eax + 0x4c0);\n    return eax;\n}\n",
+        "signature": "int32_t sub_5ee2c0()",
+        "structured": true
+      },
+      {
+        "entry": "0x5f1830",
+        "input": "0x5f1830",
+        "limitations": [
+          "register_level",
+          "calling_convention_assumed",
+          "conditions_from_flags",
+          "unstructured_flow",
+          "inline_asm"
+        ],
+        "ok": true,
+        "pseudo_code": "int32_t sub_5f1830()\n{\n    esp &= -8;\n    eax = fs:[0];\n    fs:[0] = esp;\n    edx = arg_8;\n    ebx = ecx;\n    if (edx == *(uint32_t*)(ebx + 0x1a0)) {\n        ecx = stack_c4;\n        eax = 1;\n        fs:[0] = ecx;\n        return eax;\n    } else {\n        eax = 0;\n        ecx = 0x27;\n        edi = &stack_20;\n        __asm(\"rep stosd [edi]\");\n        eax = &stack_20;\n        stack_50 = 0x9c;\n        eax = EnumDisplaySettingsA(0, edx, eax);\n        if (eax != 0) {\n            al = stack_88;\n            ecx = stack_8c;\n            edx = stack_90;\n            *(uint8_t*)0x78d1e0 = al;\n            al = arg_c;\n            *(uint32_t*)0x78d1d4 = ecx;\n            *(uint32_t*)0x78d1d8 = edx;\n            if (al != 1) {\n                if (al != 2) {\n                    ecx = *(uint32_t*)0x7a39f8;\n                    edx = *(uint32_t*)(ecx);\n                    eax = (**(uint32_t*)(edx + 4))();\n                    stack_c = eax;\n                } else {\n                    stack_c = 1;\n                }\n            } else {\n                stack_c = 0;\n            }\n            esi = *(uint32_t*)0x78d1d4;\n            edi = *(uint32_t*)0x78d1d8;\n            if (*(uint32_t*)0x7a3a2c == 1) {\n                ecx = *(uint32_t*)0x7a39f8;\n                eax = *(uint32_t*)(ecx);\n                (**(uint32_t*)(eax + 0x18))();\n            }\n            ecx = &stack_10;\n            *(uint32_t*)0x78d1d4 = esi;\n            *(uint32_t*)0x78d1d8 = edi;\n            eax = GetDesktopWindow(ecx);\n            GetWindowRect(eax);\n            eax = *(uint32_t*)0x7a3a30;\n            ecx = *(uint32_t*)0x78d1d4;\n            esi = *(uint32_t*)0x78d1d8;\n            if (eax != 0) {\n                eax = stack_c;\n                if (eax != 0) {\nlabel_5f19a1:\n                    eax = stack_c;\nlabel_5f19a5:\n                    eax = 0;\n                    al = *(uint8_t*)0x78d1e0;\nlabel_5f19b0:\n                } else {\n                    eax = stack_1c;\n                    if (eax <= 0x1df) {\nlabel_5f196f:\n                        eax = *(uint32_t*)0x78d1d8;\n                        ecx = *(uint32_t*)0x78d1d4;\n                        edx = 0;\n                        dl = *(uint8_t*)0x78d1e0;\n                    } else {\n                        edx = stack_18;\n                        if (edx > 0x27f) {\n                            if (eax <= esi) {\nlabel_5f1992:\n                                edx = 0;\n                                dl = *(uint8_t*)0x78d1e0;\n                            } else {\n                                if (edx > ecx) {\n                                    goto label_5f19a1;\n                                } else {\n                                    goto label_5f1992;\n                                }\n                            }\n                            goto label_5f19b0;\n                        } else {\n                            goto label_5f196f;\n                        }\n                    }\n                }\n            } else {\n                eax = 1;\n                goto label_5f19a5;\n            }\n            sub_403800(ecx);\n            ecx = arg_8;\n            *(uint32_t*)(ebx + 0x1a0) = ecx;\n            ecx = *(uint32_t*)(ebx + 0x274);\n            if (ecx != 0) {\n                edx = *(uint32_t*)0x78d1d8;\n                eax = *(uint32_t*)0x78d1d4;\n                sub_40be70(eax, edx);\n                eax = *(uint32_t*)(ebx + 0x280);\n                if (eax != 0) {\n                    ecx = *(uint32_t*)(ebx + 0x274);\n                    eax = sub_40bd70(eax);\n                    if (eax != 0) {\n                        eax = *(uint32_t*)(ebx + 0x274);\n                        ecx = *(uint32_t*)(ebx + 0x280);\n                        sub_67ace0(eax);\n                    }\n                }\n                ecx = *(uint32_t*)(ebx + 0x278);\n                if (ecx != 0) {\n                    edx = *(uint32_t*)(ecx);\n                    (**(uint32_t*)(edx))(1);\n                    eax = sub_6fa7e6(0x6b8);\n                    stack_c = eax;\n                    stack_cc = 0;\n                    if (eax == 0) {\n                        eax = 0;\n                    } else {\n                        ecx = *(uint32_t*)(ebx + 0x274);\n                        ecx = eax;\n                        sub_67a710(ecx);\n                    }\n                    stack_cc = 0xffffffff;\n                    *(uint32_t*)(ebx + 0x278) = eax;\n                }\n                ebx = *(uint32_t*)(ebx + 0x40);\n                if (ebx != 0) {\n                    ecx = ebx;\n                    sub_62f5f0();\n                }\n            }\n            ecx = stack_c4;\n            eax = 1;\n            fs:[0] = ecx;\n            return eax;\n        } else {\n            ecx = stack_c4;\n            fs:[0] = ecx;\n            return eax;\n        }\n    }\n}\n",
+        "signature": "int32_t sub_5f1830()",
+        "structured": false
+      }
+    ],
+    "succeeded": 3
+  },
+  "summary": "Decompiled 3 of 3 functions.",
+  "confidence": "inferred",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "pseudo_code_inferred",
+      "message": "pseudo-C from the clean-room lifter is register-level and approximate"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 3,
+    "total": 3
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x5ee2b0"
+    },
+    {
+      "kind": "address",
+      "value": "0x5ee2c0"
+    },
+    {
+      "kind": "address",
+      "value": "0x5f1830"
+    }
+  ],
+  "links": []
+}

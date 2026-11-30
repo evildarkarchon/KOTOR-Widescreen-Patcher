@@ -1,0 +1,45 @@
+{
+  "id": "ev_f5519cfe932e6878d7ed86e10cc59be9d8bd7fea7bc1f9c38ffe7931490e5d2b",
+  "subject": {
+    "kind": "pe",
+    "sha256": "9c10e0450a6eeca417e036e3cde7474fed1f0a92aab018446d156944dea91435",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_function_pseudocode",
+  "params": {
+    "function": "0x6e0710"
+  },
+  "result": {
+    "engine": "ghidra",
+    "entry": "0x6e0710",
+    "function": "FUN_006e0710",
+    "pseudo_code": "\r\n/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */\r\n\r\nvoid __thiscall FUN_006e0710(undefined4 *param_1,undefined4 param_2)\r\n\r\n{\r\n  float fVar1;\r\n  int iVar2;\r\n  int *piVar3;\r\n  int iVar4;\r\n  DEVMODEA *pDVar5;\r\n  DWORD DStack_ec;\r\n  void *pvStack_e8;\r\n  int iStack_e4;\r\n  int iStack_e0;\r\n  void *pvStack_dc;\r\n  undefined1 local_d8 [12];\r\n  int *piStack_cc;\r\n  undefined1 auStack_c8 [12];\r\n  DEVMODEA local_bc;\r\n  void *pvStack_14;\r\n  undefined1 *puStack_10;\r\n  undefined4 local_c;\r\n  \r\n  local_c = 0xffffffff;\r\n  puStack_10 = &LAB_0073699a;\r\n  pvStack_14 = ExceptionList;\r\n  ExceptionList = &pvStack_14;\r\n  local_bc.dmDeviceName._0_4_ = param_1;\r\n  FUN_0040b570(param_2);\r\n  local_c = 0;\r\n  *param_1 = &PTR_FUN_00758348;\r\n  FUN_0041acd0();\r\n  local_c._0_1_ = 1;\r\n  FUN_0041be40();\r\n  local_c._0_1_ = 2;\r\n  FUN_0041c0f0();\r\n  local_c._0_1_ = 3;\r\n  FUN_0041c0f0();\r\n  local_c._0_1_ = 4;\r\n  FUN_00406d80(\"optresolution\");\r\n  FUN_0040a680(local_d8);\r\n  FUN_005e5a90(\"LBL_RESOLUTION\");\r\n  local_c._0_1_ = 5;\r\n  FUN_0040b930(param_1 + 0x19,local_d8,1);\r\n  local_c._0_1_ = 4;\r\n  FUN_005e5c20();\r\n  FUN_005e5a90(\"LB_RESOLUTIONS\");\r\n  local_c._0_1_ = 6;\r\n  FUN_0040b930(param_1 + 0x69,local_d8,1);\r\n  local_c._0_1_ = 4;\r\n  FUN_005e5c20();\r\n  FUN_005e5a90(\"BTN_OK\");\r\n  local_c._0_1_ = 7;\r\n  FUN_0040b930(param_1 + 0x121,local_d8,1);\r\n  local_c._0_1_ = 4;\r\n  FUN_005e5c20();\r\n  FUN_005e5a90(\"BTN_CANCEL\");\r\n  local_c._0_1_ = 8;\r\n  FUN_0040b930(param_1 + 0x192,local_d8,1);\r\n  local_c = CONCAT31(local_c._1_3_,4);\r\n  FUN_005e5c20();\r\n  FUN_0040b8f0();\r\n  FUN_0041ab20(0x27,param_1,FUN_006df690);\r\n  param_1[0x132] = param_1[0x132] & 0xfffffffb;\r\n  FUN_0041ab20(0x27,param_1,&LAB_00624bb0);\r\n  param_1[0x1a3] = param_1[0x1a3] & 0xfffffffb;\r\n  (**(code **)(param_1[0x69] + 0xa4))(1);\r\n  FUN_0040a630(param_1 + 0x69,0);\r\n  piStack_cc = (int *)0x0;\r\n  DStack_ec = 0;\r\n  iStack_e4 = 0;\r\n  iStack_e0 = 0;\r\n  pvStack_e8 = (void *)0x0;\r\n  puStack_10 = (undefined1 *)CONCAT31(puStack_10._1_3_,9);\r\n  FUN_005b3190();\r\n  pDVar5 = &local_bc;\r\n  for (iVar4 = 0x27; iVar4 != 0; iVar4 = iVar4 + -1) {\r\n    pDVar5->dmDeviceName[0] = '\\0';\r\n    pDVar5->dmDeviceName[1] = '\\0';\r\n    pDVar5->dmDeviceName[2] = '\\0';\r\n    pDVar5->dmDeviceName[3] = '\\0';\r\n    pDVar5 = (DEVMODEA *)(pDVar5->dmDeviceName + 4);\r\n  }\r\n  puStack_10._0_1_ = 10;\r\n  local_bc.dmSize = 0x9c;\r\n  if ((int *)param_1[0x11c] != (int *)0x0) {\r\n    iVar4 = (**(code **)(*(int *)param_1[0x11c] + 0x58))();\r\n    iVar2 = EnumDisplaySettingsA((LPCSTR)0x0,0,&local_bc);\r\n    while (iVar2 != 0) {\r\n      if ((local_bc.dmDisplayFrequency == 0) || (local_bc.dmDisplayFrequency == 1)) {\r\n        if ((local_bc.dmBitsPerPel == 0x20) &&\r\n           (iVar2 = FUN_005ee2b0(local_bc.dmPelsWidth,local_bc.dmPelsHeight), iVar2 != 0)) {\r\n          pvStack_dc = operator_new(0x1c4);\r\n          puStack_10._0_1_ = 0xb;\r\n          if (pvStack_dc == (void *)0x0) {\r\n            piVar3 = (int *)0x0;\r\n          }\r\n          else {\r\n            piVar3 = (int *)FUN_0041c0f0();\r\n          }\r\n          puStack_10._0_1_ = 10;\r\n          (**(code **)(*piVar3 + 0x98))(iVar4 + 4,iVar4);\r\n          FUN_005e5680(auStack_c8,\"%d x %d\",local_bc.dmPelsWidth,local_bc.dmPelsHeight);\r\n          FUN_00415e00(auStack_c8);\r\n          piVar3[0x16] = DStack_ec;\r\n          FUN_0041ab20(0x27,param_1,FUN_006df690);\r\n          if (iStack_e4 == iStack_e0) {\r\n            if (iStack_e0 == 0) {\r\n              iVar2 = 0x10;\r\n            }\r\n            else {\r\n              iVar2 = iStack_e0 * 2;\r\n            }\r\n            FUN_005e03c0(iVar2);\r\n          }\r\n          *(int **)((int)pvStack_e8 + iStack_e4 * 4) = piVar3;\r\n          iStack_e4 = iStack_e4 + 1;\r\nLAB_006e0b90:\r\n          if ((local_bc.dmPelsWidth == DAT_0078d1d4) && (local_bc.dmPelsHeight == DAT_0078d1d8)) {\r\n            piStack_cc = piVar3;\r\n          }\r\n        }\r\n      }\r\n      else if (((local_bc.dmBitsPerPel == 0x20) && (0x3b < local_bc.dmDisplayFrequency)) &&\r\n              (iVar2 = FUN_005ee2b0(local_bc.dmPelsWidth,local_bc.dmPelsHeight), iVar2 != 0)) {\r\n        iVar2 = FUN_005ee2c0();\r\n        if (iVar2 == 0) {\r\n          fVar1 = (float)(int)local_bc.dmDisplayFrequency;\r\n          if ((int)local_bc.dmDisplayFrequency < 0) {\r\n            fVar1 = fVar1 + _DAT_0073d770;\r\n          }\r\n          if (fVar1 < _DAT_00752c90 == (fVar1 == _DAT_00752c90)) goto LAB_006e0bb2;\r\n        }\r\n        pvStack_dc = operator_new(0x1c4);\r\n        puStack_10._0_1_ = 0xc;\r\n        if (pvStack_dc == (void *)0x0) {\r\n          piVar3 = (int *)0x0;\r\n        }\r\n        else {\r\n          piVar3 = (int *)FUN_0041c0f0();\r\n        }\r\n        puStack_10._0_1_ = 10;\r\n        (**(code **)(*piVar3 + 0x98))(iVar4 + 4,iVar4);\r\n        FUN_005e5680(auStack_c8,\"%d x %d @ %d Hz\",local_bc.dmPelsWidth,local_bc.dmPelsHeight,\r\n                     local_bc.dmDisplayFrequency);\r\n        FUN_00415e00(auStack_c8);\r\n        piVar3[0x16] = DStack_ec;\r\n        FUN_0041ab20(0x27,param_1,FUN_006df690);\r\n        FUN_00671c00(piVar3);\r\n        if (local_bc.dmDisplayFrequency == DAT_0078d1dc) goto LAB_006e0b90;\r\n      }\r\nLAB_006e0bb2:\r\n      DStack_ec = DStack_ec + 1;\r\n      iVar2 = EnumDisplaySettingsA((LPCSTR)0x0,DStack_ec,&local_bc);\r\n    }\r\n    FUN_0041c1d0(&pvStack_e8,0,1,0);\r\n    if (piStack_cc != (int *)0x0) {\r\n      FUN_0041c160(piStack_cc,0);\r\n    }\r\n  }\r\n  param_1[0x203] = 0;\r\n  puStack_10._0_1_ = 9;\r\n  FUN_005e5c20();\r\n  puStack_10 = (undefined1 *)CONCAT31(puStack_10._1_3_,4);\r\n                    /* WARNING: Subroutine does not return */\r\n  _free(pvStack_e8);\r\n}\r\n\r\n",
+    "signature": "void __thiscall FUN_006e0710(undefined4 *param_1,undefined4 param_2);"
+  },
+  "summary": "Pseudo-C for FUN_006e0710 from the Deep engine (169 lines).",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "ghidra",
+    "engine_version": "12.1.4",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "deep_engine",
+      "message": "the pseudo-C comes from the external Deep engine (Ghidra), not the original source"
+    }
+  ],
+  "coverage": {
+    "status": "unknown"
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x6e0710"
+    }
+  ],
+  "links": [],
+  "carries_target_content": true
+}

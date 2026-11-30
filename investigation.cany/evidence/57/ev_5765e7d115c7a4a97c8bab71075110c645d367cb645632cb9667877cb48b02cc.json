@@ -1,0 +1,180 @@
+{
+  "id": "ev_5765e7d115c7a4a97c8bab71075110c645d367cb645632cb9667877cb48b02cc",
+  "subject": {
+    "kind": "pe",
+    "sha256": "c15ad75714620106477695484a8364bb55ef794c54682e15f715533f4466472d",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_library_calls_list",
+  "params": {
+    "contains": "time",
+    "kind": null,
+    "limit": 200,
+    "offset": 0,
+    "path": null
+  },
+  "result": {
+    "bound_modules": [],
+    "format": "pe",
+    "imports": [
+      {
+        "hint": 49,
+        "kind": "normal",
+        "library": "kernel32.dll",
+        "name": "CompareFileTime",
+        "slot": "0x73d188"
+      },
+      {
+        "hint": 183,
+        "kind": "normal",
+        "library": "kernel32.dll",
+        "name": "FileTimeToLocalFileTime",
+        "slot": "0x73d17c"
+      },
+      {
+        "hint": 184,
+        "kind": "normal",
+        "library": "kernel32.dll",
+        "name": "FileTimeToSystemTime",
+        "slot": "0x73d180"
+      },
+      {
+        "hint": 348,
+        "kind": "normal",
+        "library": "kernel32.dll",
+        "name": "GetLocalTime",
+        "slot": "0x73d134"
+      },
+      {
+        "hint": 428,
+        "kind": "normal",
+        "library": "kernel32.dll",
+        "name": "GetSystemTimeAsFileTime",
+        "slot": "0x73d194"
+      },
+      {
+        "hint": 449,
+        "kind": "normal",
+        "library": "kernel32.dll",
+        "name": "GetTimeZoneInformation",
+        "slot": "0x73d138"
+      }
+    ],
+    "libraries": [
+      {
+        "by_ordinal_only": 0,
+        "imports": 20,
+        "kinds": [
+          "normal"
+        ],
+        "name": "binkw32.dll"
+      },
+      {
+        "by_ordinal_only": 0,
+        "imports": 1,
+        "kinds": [
+          "normal"
+        ],
+        "name": "dinput8.dll"
+      },
+      {
+        "by_ordinal_only": 0,
+        "imports": 7,
+        "kinds": [
+          "normal"
+        ],
+        "name": "gdi32.dll"
+      },
+      {
+        "by_ordinal_only": 0,
+        "imports": 3,
+        "kinds": [
+          "normal"
+        ],
+        "name": "glu32.dll"
+      },
+      {
+        "by_ordinal_only": 0,
+        "imports": 5,
+        "kinds": [
+          "normal"
+        ],
+        "name": "imm32.dll"
+      },
+      {
+        "by_ordinal_only": 0,
+        "imports": 113,
+        "kinds": [
+          "normal"
+        ],
+        "name": "kernel32.dll"
+      },
+      {
+        "by_ordinal_only": 0,
+        "imports": 61,
+        "kinds": [
+          "normal"
+        ],
+        "name": "mss32.dll"
+      },
+      {
+        "by_ordinal_only": 0,
+        "imports": 2,
+        "kinds": [
+          "normal"
+        ],
+        "name": "ole32.dll"
+      },
+      {
+        "by_ordinal_only": 0,
+        "imports": 95,
+        "kinds": [
+          "normal"
+        ],
+        "name": "opengl32.dll"
+      },
+      {
+        "by_ordinal_only": 0,
+        "imports": 40,
+        "kinds": [
+          "normal"
+        ],
+        "name": "user32.dll"
+      },
+      {
+        "by_ordinal_only": 0,
+        "imports": 3,
+        "kinds": [
+          "normal"
+        ],
+        "name": "version.dll"
+      }
+    ],
+    "matching": 6,
+    "path": "E:\\Games\\GOG\\Star Wars - KotOR\\swkotor.exe",
+    "total": 350
+  },
+  "summary": "350 imported function(s) from 11 libraries.",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [],
+  "coverage": {
+    "status": "complete",
+    "examined": 6,
+    "total": 6
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "E:\\Games\\GOG\\Star Wars - KotOR\\swkotor.exe"
+    }
+  ],
+  "links": [],
+  "carries_target_content": true
+}

@@ -1,0 +1,56 @@
+{
+  "id": "ev_355aab622bc62967c3f205300dbc7ccb1094447bb82716faf0c510972dbf6f41",
+  "subject": {
+    "kind": "pe",
+    "sha256": "c15ad75714620106477695484a8364bb55ef794c54682e15f715533f4466472d",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_objdump_run",
+  "params": {
+    "limit": 2000,
+    "offset": 0,
+    "operation": "disassemble",
+    "path": null,
+    "start_address": "0x603e10",
+    "stop_address": "0x603e90"
+  },
+  "result": {
+    "arguments": [
+      "-d",
+      "--start-address=0x603e10",
+      "--stop-address=0x603e90",
+      "E:\\Games\\GOG\\Star Wars - KotOR\\swkotor.exe"
+    ],
+    "duration_ms": 31,
+    "exit_code": 0,
+    "limit": 2000,
+    "offset": 0,
+    "output": "\nE:\\Games\\GOG\\Star Wars - KotOR\\swkotor.exe:\tfile format coff-i386\n\nDisassembly of section .text:\n\n00401000 <.text>:\n  603e10: c1 89 44 24 1c db 44         \trorl\t$0x44, -0x24e3dbbc(%ecx)\n  603e17: 24 1c                        \tandb\t$0x1c, %al\n  603e19: 89 15 ec 28 83 00            \tmovl\t%edx, 0x8328ec\n  603e1f: d8 0d 08 d7 73 00            \tfmuls\t0x73d708\n  603e25: d9 1d 18 29 83 00            \tfstps\t0x832918\n  603e2b: 8b 86 50 01 00 00            \tmovl\t0x150(%esi), %eax\n  603e31: 3b c3                        \tcmpl\t%ebx, %eax\n  603e33: 74 3f                        \tje\t0x603e74 <.text+0x202e74>\n  603e35: 39 1d 84 22 7a 00            \tcmpl\t%ebx, 0x7a2284\n  603e3b: 74 37                        \tje\t0x603e74 <.text+0x202e74>\n  603e3d: 8b 46 04                     \tmovl\t0x4(%esi), %eax\n  603e40: f6 40 5c 01                  \ttestb\t$0x1, 0x5c(%eax)\n  603e44: 75 0f                        \tjne\t0x603e55 <.text+0x202e55>\n  603e46: 8b 96 74 02 00 00            \tmovl\t0x274(%esi), %edx\n  603e4c: 38 5a 71                     \tcmpb\t%bl, 0x71(%edx)\n  603e4f: 88 5c 24 1c                  \tmovb\t%bl, 0x1c(%esp)\n  603e53: 74 05                        \tje\t0x603e5a <.text+0x202e5a>\n  603e55: c6 44 24 1c 01               \tmovb\t$0x1, 0x1c(%esp)\n  603e5a: 8b 44 24 1c                  \tmovl\t0x1c(%esp), %eax\n  603e5e: 50                           \tpushl\t%eax\n  603e5f: 8d 8e 58 01 00 00            \tleal\t0x158(%esi), %ecx\n  603e65: 51                           \tpushl\t%ecx\n  603e66: e8 35 d3 e1 ff               \tcalll\t0x4211a0 <.text+0x201a0>\n  603e6b: 83 c4 08                     \taddl\t$0x8, %esp\n  603e6e: 89 9e 50 01 00 00            \tmovl\t%ebx, 0x150(%esi)\n  603e74: 39 5c 24 20                  \tcmpl\t%ebx, 0x20(%esp)\n  603e78: 74 06                        \tje\t0x603e80 <.text+0x202e80>\n  603e7a: 89 9e 88 02 00 00            \tmovl\t%ebx, 0x288(%esi)\n  603e80: d9 86 90 03 00 00            \tflds\t0x390(%esi)\n  603e86: d8 1d 00 d7 73 00            \tfcomps\t0x73d700\n  603e8c: df e0                        \tfnstsw\t%ax\n  603e8e: f6 c4 41                     \ttestb\t$0x41, %ah",
+    "stderr": "",
+    "success": true,
+    "tool": "C:\\Program Files\\LLVM\\bin\\llvm-objdump.exe",
+    "total_lines": 38
+  },
+  "summary": "objdump disassemble: 38 lines of output.",
+  "confidence": "observed",
+  "authority": "outside-service",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "raw_tool_output",
+      "message": "This is the external tool's own text; its format can change between versions and is not checked by Craft Anything."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 38,
+    "total": 38
+  },
+  "locations": [],
+  "links": []
+}

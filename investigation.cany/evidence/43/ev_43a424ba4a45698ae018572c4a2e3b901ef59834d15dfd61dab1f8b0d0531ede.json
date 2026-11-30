@@ -1,0 +1,56 @@
+{
+  "id": "ev_43a424ba4a45698ae018572c4a2e3b901ef59834d15dfd61dab1f8b0d0531ede",
+  "subject": {
+    "kind": "pe",
+    "sha256": "c15ad75714620106477695484a8364bb55ef794c54682e15f715533f4466472d",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_objdump_run",
+  "params": {
+    "limit": 2000,
+    "offset": 0,
+    "operation": "disassemble",
+    "path": null,
+    "start_address": "0x5e3b80",
+    "stop_address": "0x5e3c00"
+  },
+  "result": {
+    "arguments": [
+      "-d",
+      "--start-address=0x5e3b80",
+      "--stop-address=0x5e3c00",
+      "E:\\Games\\GOG\\Star Wars - KotOR\\swkotor.exe"
+    ],
+    "duration_ms": 31,
+    "exit_code": 0,
+    "limit": 2000,
+    "offset": 0,
+    "output": "\nE:\\Games\\GOG\\Star Wars - KotOR\\swkotor.exe:\tfile format coff-i386\n\nDisassembly of section .text:\n\n00401000 <.text>:\n  5e3b80: 01 00                        \taddl\t%eax, (%eax)\n  5e3b82: 00 00                        \taddb\t%al, (%eax)\n  5e3b84: 5b                           \tpopl\t%ebx\n  5e3b85: c2 04 00                     \tretl\t$0x4\n  5e3b88: 3d 07 02 04 80               \tcmpl\t$0x80040207, %eax       # imm = 0x80040207\n  5e3b8d: 74 36                        \tje\t0x5e3bc5 <.text+0x1e2bc5>\n  5e3b8f: 3d 0c 00 07 80               \tcmpl\t$0x8007000c, %eax       # imm = 0x8007000C\n  5e3b94: 74 0f                        \tje\t0x5e3ba5 <.text+0x1e2ba5>\n  5e3b96: 3d 15 00 07 80               \tcmpl\t$0x80070015, %eax       # imm = 0x80070015\n  5e3b9b: 75 28                        \tjne\t0x5e3bc5 <.text+0x1e2bc5>\n  5e3b9d: 5f                           \tpopl\t%edi\n  5e3b9e: 5e                           \tpopl\t%esi\n  5e3b9f: 33 c0                        \txorl\t%eax, %eax\n  5e3ba1: 5b                           \tpopl\t%ebx\n  5e3ba2: c2 04 00                     \tretl\t$0x4\n  5e3ba5: 8b 5b 20                     \tmovl\t0x20(%ebx), %ebx\n  5e3ba8: 8b 0b                        \tmovl\t(%ebx), %ecx\n  5e3baa: 53                           \tpushl\t%ebx\n  5e3bab: ff 51 1c                     \tcalll\t*0x1c(%ecx)\n  5e3bae: 5f                           \tpopl\t%edi\n  5e3baf: 5e                           \tpopl\t%esi\n  5e3bb0: b8 01 00 00 00               \tmovl\t$0x1, %eax\n  5e3bb5: 5b                           \tpopl\t%ebx\n  5e3bb6: c2 04 00                     \tretl\t$0x4\n  5e3bb9: 3d 57 00 07 80               \tcmpl\t$0x80070057, %eax       # imm = 0x80070057\n  5e3bbe: 74 05                        \tje\t0x5e3bc5 <.text+0x1e2bc5>\n  5e3bc0: 83 f8 01                     \tcmpl\t$0x1, %eax\n  5e3bc3: 74 0f                        \tje\t0x5e3bd4 <.text+0x1e2bd4>\n  5e3bc5: 5f                           \tpopl\t%edi\n  5e3bc6: 5e                           \tpopl\t%esi\n  5e3bc7: 33 c0                        \txorl\t%eax, %eax\n  5e3bc9: 5b                           \tpopl\t%ebx\n  5e3bca: c2 04 00                     \tretl\t$0x4\n  5e3bcd: 8b 54 24 10                  \tmovl\t0x10(%esp), %edx\n  5e3bd1: 89 56 04                     \tmovl\t%edx, 0x4(%esi)\n  5e3bd4: b8 01 00 00 00               \tmovl\t$0x1, %eax\n  5e3bd9: 5f                           \tpopl\t%edi\n  5e3bda: 5e                           \tpopl\t%esi\n  5e3bdb: 5b                           \tpopl\t%ebx\n  5e3bdc: c2 04 00                     \tretl\t$0x4\n  5e3bdf: 90                           \tnop\n  5e3be0: c7 41 08 01 00 00 00         \tmovl\t$0x1, 0x8(%ecx)\n  5e3be7: 8b 49 20                     \tmovl\t0x20(%ecx), %ecx\n  5e3bea: 85 c9                        \ttestl\t%ecx, %ecx\n  5e3bec: 74 06                        \tje\t0x5e3bf4 <.text+0x1e2bf4>\n  5e3bee: 8b 01                        \tmovl\t(%ecx), %eax\n  5e3bf0: 51                           \tpushl\t%ecx\n  5e3bf1: ff 50 20                     \tcalll\t*0x20(%eax)\n  5e3bf4: c3                           \tretl\n  5e3bf5: 90                           \tnop\n  5e3bf6: 90                           \tnop\n  5e3bf7: 90                           \tnop\n  5e3bf8: 90                           \tnop\n  5e3bf9: 90                           \tnop\n  5e3bfa: 90                           \tnop\n  5e3bfb: 90                           \tnop\n  5e3bfc: 90                           \tnop\n  5e3bfd: 90                           \tnop\n  5e3bfe: 90                           \tnop\n  5e3bff: 90                           \tnop",
+    "stderr": "",
+    "success": true,
+    "tool": "C:\\Program Files\\LLVM\\bin\\llvm-objdump.exe",
+    "total_lines": 66
+  },
+  "summary": "objdump disassemble: 66 lines of output.",
+  "confidence": "observed",
+  "authority": "outside-service",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "raw_tool_output",
+      "message": "This is the external tool's own text; its format can change between versions and is not checked by Craft Anything."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 66,
+    "total": 66
+  },
+  "locations": [],
+  "links": []
+}

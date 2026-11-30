@@ -1,0 +1,63 @@
+{
+  "id": "ev_cde906a68e45b95638046655510a59d2d526d80b04ba376bb90f9c437a276429",
+  "subject": {
+    "kind": "pe",
+    "sha256": "c15ad75714620106477695484a8364bb55ef794c54682e15f715533f4466472d",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_name_xrefs_list",
+  "params": {
+    "name": "DirectInput8Create"
+  },
+  "result": {
+    "address": "0x73d000",
+    "also_via": [
+      "0x5e50c0"
+    ],
+    "found": true,
+    "name": "DirectInput8Create",
+    "references": [
+      {
+        "from": "0x5e3ebf",
+        "function": "sub_5e3e80",
+        "kind": "call",
+        "to": "0x5e50c0"
+      },
+      {
+        "from": "0x5e3ed9",
+        "function": "sub_5e3e80",
+        "kind": "call",
+        "to": "0x5e50c0"
+      },
+      {
+        "from": "0x5e50c0",
+        "function": "DirectInput8Create@thunk",
+        "kind": "import",
+        "to": "0x73d000"
+      }
+    ]
+  },
+  "summary": "DirectInput8Create (0x73d000) is referenced from 3 places.",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x73d000",
+      "label": "DirectInput8Create"
+    }
+  ],
+  "links": []
+}

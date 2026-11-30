@@ -1,0 +1,67 @@
+{
+  "id": "ev_f1bb4d1a10f82334520418052c6a3eec3e3ef2c536516453e616ae1e4b6641ee",
+  "subject": {
+    "kind": "pe",
+    "sha256": "c15ad75714620106477695484a8364bb55ef794c54682e15f715533f4466472d",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_name_xrefs_list",
+  "params": {
+    "name": "QueryPerformanceCounter"
+  },
+  "result": {
+    "address": "0x73d1a8",
+    "also_via": [],
+    "found": true,
+    "name": "QueryPerformanceCounter",
+    "references": [
+      {
+        "from": "0x580384",
+        "function": "sub_580340",
+        "kind": "import",
+        "to": "0x73d1a8"
+      },
+      {
+        "from": "0x5ec220",
+        "function": "sub_5e9260",
+        "kind": "import",
+        "to": "0x73d1a8"
+      },
+      {
+        "from": "0x5ed09e",
+        "function": "sub_5ed080",
+        "kind": "import",
+        "to": "0x73d1a8"
+      },
+      {
+        "from": "0x5ed29d",
+        "function": "sub_5ed0e0",
+        "kind": "import",
+        "to": "0x73d1a8"
+      }
+    ]
+  },
+  "summary": "QueryPerformanceCounter (0x73d1a8) is referenced from 4 places.",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x73d1a8",
+      "label": "QueryPerformanceCounter"
+    }
+  ],
+  "links": []
+}

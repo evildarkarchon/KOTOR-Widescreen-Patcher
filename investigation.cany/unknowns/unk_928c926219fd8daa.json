@@ -1,0 +1,20 @@
+{
+  "id": "unk_928c926219fd8daa",
+  "revision": 2,
+  "question": "Which of the candidates actually crashed the game on the screenshot: Snipping Tool/overlay taking Print Screen or the GL picture, the no-HUD capture's unchecked camera call, an allocation failure in the 2 GB process, or an unwritable file?",
+  "severity": "high",
+  "domain": "stability",
+  "status": "resolved",
+  "probes": [
+    "Undo everything, play at 1600x1200, press the screenshot key: still crashes → not the mod",
+    "Turn off Print Screen for Snipping Tool and quit overlays, retry at 2560x1440",
+    "Set GUIsInScreenShot=1 and retry",
+    "Turn on Large Address Aware and retry",
+    "Read Windows Event Viewer → Application error for swkotor.exe (faulting offset)"
+  ],
+  "evidence_for": [
+    "ev_8be89f98c996189fc4c476f01e2e194f5a2dcff5bea66a3fa2386263789956e5"
+  ],
+  "evidence_against": [],
+  "resolution": "Windows' crash log shows both game crashes (05:13 and 05:33 on 2026-11-25) as access violations inside NVIDIA's OpenGL driver nvoglv32.dll 32.0.16.2101, not in swkotor.exe; so neither the game's screenshot code nor the mod's patched bytes faulted. Together with the person's report that capping at 60 FPS stopped the crashes, the cause is the driver at high frame rates (240 Hz with V-Sync), which the tool now avoids by defaulting to 60 Hz."
+}

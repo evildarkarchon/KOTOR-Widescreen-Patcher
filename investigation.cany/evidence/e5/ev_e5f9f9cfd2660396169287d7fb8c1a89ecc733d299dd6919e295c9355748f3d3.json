@@ -1,0 +1,42 @@
+{
+  "id": "ev_e5f9f9cfd2660396169287d7fb8c1a89ecc733d299dd6919e295c9355748f3d3",
+  "subject": {
+    "kind": "pe",
+    "sha256": "c15ad75714620106477695484a8364bb55ef794c54682e15f715533f4466472d",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_bytes_show",
+  "params": {
+    "address": "0x74d694",
+    "length": 32
+  },
+  "result": {
+    "address": "0x74d694",
+    "ascii": "a+.o......DEST..`+.o......DEST..",
+    "file_offset": 3462804,
+    "hex": "612b1d6fa0d5cf11bfc7444553540000602b1d6fa0d5cf11bfc7444553540000",
+    "length": 32
+  },
+  "summary": "32 bytes at 0x74d694.",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [],
+  "coverage": {
+    "status": "complete",
+    "examined": 32,
+    "total": 32
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x74d694"
+    }
+  ],
+  "links": []
+}

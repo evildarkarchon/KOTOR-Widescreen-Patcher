@@ -1,0 +1,116 @@
+{
+  "id": "ev_7e3790f0553422fed449c4df898adbb8305e39d38ef4b9b491128da49dad0ebb",
+  "subject": {
+    "kind": "pe",
+    "sha256": "c15ad75714620106477695484a8364bb55ef794c54682e15f715533f4466472d",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_functions_decompile",
+  "params": {
+    "addresses": [
+      "0x5e3010",
+      "0x5e3080",
+      "0x5eda00",
+      "0x5eda10"
+    ]
+  },
+  "result": {
+    "failed": 0,
+    "items": [
+      {
+        "entry": "0x5e3010",
+        "input": "0x5e3010",
+        "limitations": [
+          "register_level",
+          "calling_convention_assumed",
+          "conditions_from_flags",
+          "unstructured_flow"
+        ],
+        "ok": true,
+        "pseudo_code": "int64_t sub_5e3010()\n{\n    esi = ecx;\n    eax = *(uint32_t*)(esi + 8);\n    if (eax != 0) {\nlabel_5e307a:\n        return rax;\n    } else {\n        eax = *(uint32_t*)(esi + 0x20);\n        if (eax == 0) {\n            return rax;\n        } else {\n            eax = *(uint32_t*)(esi + 4);\n            if (eax == 0) {\n                return rax;\n            } else {\n                esp = &stack_0;\n                while (true) {\n                    eax = *(uint32_t*)(esi + 0x20);\n                    edx = &stack_8;\n                    stack_14 = 0xffffffff;\n                    ecx = *(uint32_t*)(eax);\n                    rax = (**(uint32_t*)(ecx + 0x28))(eax, 0x14, 0, edx, 0);\n                    if (eax == 0) {\n                        goto label_5e307a;\n                    } else {\n                        if (eax != 0x8007000c) {\n                            goto label_5e306a;\n                        } else {\n                            eax = *(uint32_t*)(esi + 0x20);\n                            ecx = *(uint32_t*)(eax);\n                            rax = (**(uint32_t*)(ecx + 0x1c))(eax);\n                            if (eax != 0x8007001e) break;\n                            continue;\n                        }\n                    }\n                }\n                return rax;\n            }\n        }\n    }\nlabel_5e306a:\n    if (eax == 0x8007001e) {\n        esi = *(uint32_t*)(esi + 0x20);\n        edx = *(uint32_t*)(esi);\n        (**(uint32_t*)(edx + 0x1c))(esi);\n    }\n    return rax;\n}\n",
+        "signature": "int64_t sub_5e3010()",
+        "structured": false
+      },
+      {
+        "entry": "0x5e3080",
+        "input": "0x5e3080",
+        "limitations": [
+          "register_level",
+          "calling_convention_assumed",
+          "conditions_from_flags",
+          "unstructured_flow"
+        ],
+        "ok": true,
+        "pseudo_code": "int64_t sub_5e3080()\n{\n    esi = ecx;\n    eax = *(uint32_t*)(esi + 0x24);\n    if (eax == 0) {\nlabel_5e30dc:\n        return rax;\n    } else {\n        eax = *(uint32_t*)(esi + 4);\n        if (eax == 0) {\n            return rax;\n        } else {\n            while (true) {\n                eax = *(uint32_t*)(esi + 0x24);\n                edx = &stack_8;\n                stack_14 = 0xffffffff;\n                ecx = *(uint32_t*)(eax);\n                rax = (**(uint32_t*)(ecx + 0x28))(eax, 0x14, 0, edx, 0);\n                if (eax == 0) {\n                    goto label_5e30dc;\n                } else {\n                    if (eax != 0x8007000c) {\n                        goto label_5e30cc;\n                    } else {\n                        eax = *(uint32_t*)(esi + 0x24);\n                        ecx = *(uint32_t*)(eax);\n                        rax = (**(uint32_t*)(ecx + 0x1c))(eax);\n                        if (eax != 0x8007001e) break;\n                        continue;\n                    }\n                }\n            }\n            return rax;\n        }\n    }\nlabel_5e30cc:\n    if (eax == 0x8007001e) {\n        esi = *(uint32_t*)(esi + 0x24);\n        edx = *(uint32_t*)(esi);\n        (**(uint32_t*)(edx + 0x1c))(esi);\n    }\n    return rax;\n}\n",
+        "signature": "int64_t sub_5e3080()",
+        "structured": false
+      },
+      {
+        "entry": "0x5eda00",
+        "input": "0x5eda00",
+        "limitations": [
+          "register_level",
+          "calling_convention_assumed",
+          "conditions_from_flags"
+        ],
+        "ok": true,
+        "pseudo_code": "int64_t sub_5eda00()\n{\n    ecx = *(uint32_t*)(ecx + 4);\n    eax = *(uint32_t*)0x7a39fc;\n    esi = ecx;\n    ecx = *(uint32_t*)(eax + 4);\n    if (ecx != 0) {\n        rax = sub_5ed690();\n        if (eax != 0) {\n            ecx = *(uint32_t*)0x7a39fc;\n            ecx = *(uint32_t*)(ecx + 4);\n            rax = sub_5ed690();\n            ecx = *(uint32_t*)(eax + 0xc0);\n            if (ecx == 0) {\n                edx = *(uint32_t*)0x7a39fc;\n                ecx = *(uint32_t*)(edx + 4);\n                sub_5ed310(ebx);\n                eax = *(uint32_t*)(esi + 4);\n                ebx = 1;\n                if (*(uint8_t*)(eax + 0x6d) == 5) {\n                    ecx = esi;\n                    rax = sub_5f1420();\n                    if (eax != 0) {\n                        ecx = esi;\n                        rax = sub_5f1420();\n                        ecx = *(uint32_t*)(eax + 0x138);\n                        if (ecx == 0) {\n                            eax = *(uint32_t*)(esi + 0x2c0);\n                            if (eax == 0) {\n                                eax = *(uint32_t*)(esi + 0x18);\n                                if (eax != 0) {\n                                    *(uint32_t*)0x7a2288 = ebx;\n                                    ecx = *(uint32_t*)(esi + 0x18);\n                                    sub_641dc0();\n                                    ecx = esi;\n                                    sub_6200e0(0, ebx);\n                                }\n                            }\n                        }\n                    }\n                }\n                if ((*(uint8_t*)(esi + 0x384) & bl) == 0) {\n                    ecx = *(uint32_t*)(esi + 0x40);\n                    eax = *(uint32_t*)(ecx + 0xb4);\n                    if (eax == 0) {\n                        edx = *(uint32_t*)0x7a39fc;\n                        ecx = *(uint32_t*)(edx + 8);\n                        if (ecx == 0) {\n                            eax = 0;\n                        } else {\n                            sub_4ae980(2);\n                        }\n                        ecx = *(uint32_t*)(esi + 0x37c);\n                        if ((cl & 4) == 0) {\n                            if (eax != ebx) {\n                                ecx |= 4;\n                                *(uint32_t*)(esi + 0x37c) = ecx;\n                                *(uint8_t*)(esi + 0x388) = 4;\n                                *(uint32_t*)(esi + 0x380) = ebx;\n                                ecx = *(uint32_t*)0x7a39e4;\n                                sub_5df570();\n                                eax = *(uint32_t*)0x74c5f4;\n                                ecx = *(uint32_t*)0x7a39ec;\n                                sub_5d5e80(eax);\n                                *(uint32_t*)(esi + 0x4c4) = ebx;\n                            }\n                        }\n                    }\n                    ecx = esi;\n                    sub_5f3f10(ebx, 0);\n                }\n                ecx = *(uint32_t*)(esi + 0x18);\n                if (ecx != 0) {\n                    rax = sub_641980();\n                    if (eax != 0) {\n                        ecx = esi;\n                        sub_61fa00(ebx);\n                    }\n                }\n                ecx = *(uint32_t*)0x7a39fc;\n                ecx = *(uint32_t*)(ecx + 4);\n                rax = sub_5ed690();\n                esi = *(uint32_t*)(eax + 0x98);\n                ecx = esi;\n                sub_627130(ebx);\n                edx = *(uint32_t*)(esi);\n                ecx = esi;\n                (**(uint32_t*)(edx + 0x6c))(0xa56c);\n                eax = *(uint32_t*)0x7a39fc;\n                ecx = *(uint32_t*)(eax + 4);\n                rax = sub_5eda40(esi, ebx, ebx);\n                ecx = eax;\n                sub_40bc70();\n                ecx = esi;\n                sub_624a40(esi, 0x5f1bd0, 0);\n                ecx = *(uint32_t*)0x7a39e4;\n                sub_5df540(ebx);\n                ecx = *(uint32_t*)0x7a39fc;\n                ecx = *(uint32_t*)(ecx + 4);\n                sub_5edbf0();\n                edx = *(uint32_t*)0x7a39fc;\n                ecx = *(uint32_t*)(edx + 4);\n                sub_5eda60(2, ebx);\n                ebx = pop();\n            }\n        }\n    }\n    return rax;\n}\n",
+        "signature": "int64_t sub_5eda00()",
+        "structured": true
+      },
+      {
+        "entry": "0x5eda10",
+        "input": "0x5eda10",
+        "limitations": [
+          "register_level",
+          "calling_convention_assumed",
+          "conditions_from_flags"
+        ],
+        "ok": true,
+        "pseudo_code": "int64_t sub_5eda10()\n{\n    ecx = *(uint32_t*)(ecx + 4);\n    esi = ecx;\n    ecx = *(uint32_t*)0x7a39e4;\n    edi = stack_c;\n    if (ecx != 0) {\n        sub_5df540(edi);\n    }\n    if (edi == 0) {\n        ecx = esi;\n        sub_5f2980();\n    }\n    eax = stack_10;\n    if (eax != 0) {\n        ecx = *(uint32_t*)0x7a39e4;\n        sub_5df4e0();\n    }\n    if (edi != 0) {\n        ecx = esi;\n        sub_61fa00(0);\n    }\n    return rax;\n}\n",
+        "signature": "int64_t sub_5eda10()",
+        "structured": true
+      }
+    ],
+    "succeeded": 4
+  },
+  "summary": "Decompiled 4 of 4 functions.",
+  "confidence": "inferred",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "pseudo_code_inferred",
+      "message": "pseudo-C from the clean-room lifter is register-level and approximate"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 4,
+    "total": 4
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x5e3010"
+    },
+    {
+      "kind": "address",
+      "value": "0x5e3080"
+    },
+    {
+      "kind": "address",
+      "value": "0x5eda00"
+    },
+    {
+      "kind": "address",
+      "value": "0x5eda10"
+    }
+  ],
+  "links": []
+}

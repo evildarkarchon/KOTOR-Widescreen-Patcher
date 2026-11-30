@@ -1,0 +1,364 @@
+{
+  "id": "ev_8165baca21cdb5b6ebec523fdb783dd2e1b729bd3c99877ece961ce8a805b8ff",
+  "subject": {
+    "kind": "pe",
+    "sha256": "9c10e0450a6eeca417e036e3cde7474fed1f0a92aab018446d156944dea91435",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_xrefs_list",
+  "params": {
+    "address": "0x78d1d4",
+    "limit": 300,
+    "offset": 0
+  },
+  "result": {
+    "address": "0x78d1d4",
+    "name": null,
+    "references_from": [],
+    "references_to": [
+      {
+        "from": "0x403cfc",
+        "function": "sub_403cf0",
+        "kind": "data"
+      },
+      {
+        "from": "0x403d66",
+        "function": "sub_403cf0",
+        "kind": "data"
+      },
+      {
+        "from": "0x40465a",
+        "function": "sub_4041f0",
+        "kind": "data"
+      },
+      {
+        "from": "0x405007",
+        "function": "sub_404f80",
+        "kind": "data"
+      },
+      {
+        "from": "0x4058a6",
+        "function": "sub_4053e0",
+        "kind": "data"
+      },
+      {
+        "from": "0x40b3a9",
+        "function": "sub_40b360",
+        "kind": "data"
+      },
+      {
+        "from": "0x40ba66",
+        "function": "sub_40ba20",
+        "kind": "data"
+      },
+      {
+        "from": "0x426d22",
+        "function": "sub_426cc0",
+        "kind": "data"
+      },
+      {
+        "from": "0x426d63",
+        "function": "sub_426cc0",
+        "kind": "data"
+      },
+      {
+        "from": "0x426f5d",
+        "function": "sub_426cc0",
+        "kind": "data"
+      },
+      {
+        "from": "0x427d00",
+        "function": "sub_427c90",
+        "kind": "data"
+      },
+      {
+        "from": "0x42885e",
+        "function": "sub_427c90",
+        "kind": "data"
+      },
+      {
+        "from": "0x42d368",
+        "function": "sub_42d250",
+        "kind": "data"
+      },
+      {
+        "from": "0x42d3ae",
+        "function": "sub_42d250",
+        "kind": "data"
+      },
+      {
+        "from": "0x42d486",
+        "function": "sub_42d250",
+        "kind": "data"
+      },
+      {
+        "from": "0x42d54c",
+        "function": "sub_42d250",
+        "kind": "data"
+      },
+      {
+        "from": "0x42d575",
+        "function": "sub_42d250",
+        "kind": "data"
+      },
+      {
+        "from": "0x42d63e",
+        "function": "sub_42d250",
+        "kind": "data"
+      },
+      {
+        "from": "0x42d6df",
+        "function": "sub_42d250",
+        "kind": "data"
+      },
+      {
+        "from": "0x42d7e6",
+        "function": "sub_42d250",
+        "kind": "data"
+      },
+      {
+        "from": "0x42d80f",
+        "function": "sub_42d250",
+        "kind": "data"
+      },
+      {
+        "from": "0x42d8f2",
+        "function": "sub_42d250",
+        "kind": "data"
+      },
+      {
+        "from": "0x42d9f4",
+        "function": "sub_42d9a0",
+        "kind": "data"
+      },
+      {
+        "from": "0x42daac",
+        "function": "sub_42d9a0",
+        "kind": "data"
+      },
+      {
+        "from": "0x42db54",
+        "function": "sub_42d9a0",
+        "kind": "data"
+      },
+      {
+        "from": "0x42dba2",
+        "function": "sub_42d9a0",
+        "kind": "data"
+      },
+      {
+        "from": "0x42dc7d",
+        "function": "sub_42d9a0",
+        "kind": "data"
+      },
+      {
+        "from": "0x42dcaa",
+        "function": "sub_42d9a0",
+        "kind": "data"
+      },
+      {
+        "from": "0x42dd24",
+        "function": "sub_42d9a0",
+        "kind": "data"
+      },
+      {
+        "from": "0x42dd72",
+        "function": "sub_42d9a0",
+        "kind": "data"
+      },
+      {
+        "from": "0x42de1e",
+        "function": "sub_42d9a0",
+        "kind": "data"
+      },
+      {
+        "from": "0x42df93",
+        "function": "sub_42d9a0",
+        "kind": "data"
+      },
+      {
+        "from": "0x4339ae",
+        "function": "sub_433970",
+        "kind": "data"
+      },
+      {
+        "from": "0x4339d4",
+        "function": "sub_433970",
+        "kind": "data"
+      },
+      {
+        "from": "0x433b95",
+        "function": "sub_433970",
+        "kind": "data"
+      },
+      {
+        "from": "0x433cd1",
+        "function": "sub_433970",
+        "kind": "data"
+      },
+      {
+        "from": "0x45933c",
+        "function": "sub_4592f0",
+        "kind": "data"
+      },
+      {
+        "from": "0x45c5d2",
+        "function": "sub_45c540",
+        "kind": "data"
+      },
+      {
+        "from": "0x5f18c1",
+        "function": "sub_5f1830",
+        "kind": "data"
+      },
+      {
+        "from": "0x5f18fd",
+        "function": "sub_5f1830",
+        "kind": "data"
+      },
+      {
+        "from": "0x5f191b",
+        "function": "sub_5f1830",
+        "kind": "data"
+      },
+      {
+        "from": "0x5f193b",
+        "function": "sub_5f1830",
+        "kind": "data"
+      },
+      {
+        "from": "0x5f1974",
+        "function": "sub_5f1830",
+        "kind": "data"
+      },
+      {
+        "from": "0x5f19d7",
+        "function": "sub_5f1830",
+        "kind": "data"
+      },
+      {
+        "from": "0x5f5c18",
+        "function": "sub_5f5ab0",
+        "kind": "data"
+      },
+      {
+        "from": "0x5f92d1",
+        "function": "sub_5ed860",
+        "kind": "data"
+      },
+      {
+        "from": "0x5f93ec",
+        "function": "sub_5ed860",
+        "kind": "data"
+      },
+      {
+        "from": "0x5f9414",
+        "function": "sub_5ed860",
+        "kind": "data"
+      },
+      {
+        "from": "0x61f807",
+        "function": "sub_61f7e0",
+        "kind": "data"
+      },
+      {
+        "from": "0x624b25",
+        "function": "sub_624af0",
+        "kind": "data"
+      },
+      {
+        "from": "0x627802",
+        "function": "sub_6277c0",
+        "kind": "data"
+      },
+      {
+        "from": "0x62782d",
+        "function": "sub_6277c0",
+        "kind": "data"
+      },
+      {
+        "from": "0x67a8fb",
+        "function": "sub_67a710",
+        "kind": "data"
+      },
+      {
+        "from": "0x68ce13",
+        "function": "sub_68c100",
+        "kind": "data"
+      },
+      {
+        "from": "0x68f9cf",
+        "function": "sub_68f8d0",
+        "kind": "data"
+      },
+      {
+        "from": "0x68f9f4",
+        "function": "sub_68f8d0",
+        "kind": "data"
+      },
+      {
+        "from": "0x6a9698",
+        "function": "sub_6a95f0",
+        "kind": "data"
+      },
+      {
+        "from": "0x6a96fa",
+        "function": "sub_6a95f0",
+        "kind": "data"
+      },
+      {
+        "from": "0x6dec20",
+        "function": "sub_6deae0",
+        "kind": "data"
+      },
+      {
+        "from": "0x6df742",
+        "function": "sub_6df690",
+        "kind": "data"
+      },
+      {
+        "from": "0x6e0325",
+        "function": "sub_6e01c0",
+        "kind": "data"
+      },
+      {
+        "from": "0x6e0b97",
+        "function": "sub_6e0710",
+        "kind": "data"
+      },
+      {
+        "from": "0x6e0e30",
+        "function": "sub_6e0cf0",
+        "kind": "data"
+      }
+    ],
+    "total_to": 63
+  },
+  "summary": "0x78d1d4 is referenced from 63 places and refers to 0.",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "static_references",
+      "message": "references made through computed pointers at run time are not seen"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 63,
+    "total": 63
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x78d1d4"
+    }
+  ],
+  "links": []
+}

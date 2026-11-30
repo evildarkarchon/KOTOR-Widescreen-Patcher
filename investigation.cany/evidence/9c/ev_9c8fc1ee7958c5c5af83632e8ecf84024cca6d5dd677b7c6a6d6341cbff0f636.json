@@ -1,0 +1,142 @@
+{
+  "id": "ev_9c8fc1ee7958c5c5af83632e8ecf84024cca6d5dd677b7c6a6d6341cbff0f636",
+  "subject": {
+    "kind": "pe",
+    "sha256": "9c10e0450a6eeca417e036e3cde7474fed1f0a92aab018446d156944dea91435",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_strings_find",
+  "params": {
+    "case_sensitive": false,
+    "limit": 100,
+    "mode": "regex",
+    "offset": 0,
+    "pattern": "(8x6|10x7|12x9|12x10|16x12|_p)$"
+  },
+  "result": {
+    "matches": [
+      {
+        "address": "0x74ffe8",
+        "references": [
+          {
+            "from": "0x62788b",
+            "function": "sub_6277c0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "tooltip8X6"
+      },
+      {
+        "address": "0x750000",
+        "references": [
+          {
+            "from": "0x627861",
+            "function": "sub_6277c0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "tooltip12x10"
+      },
+      {
+        "address": "0x750010",
+        "references": [
+          {
+            "from": "0x627845",
+            "function": "sub_6277c0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "tooltip12X9"
+      },
+      {
+        "address": "0x75001c",
+        "references": [
+          {
+            "from": "0x627813",
+            "function": "sub_6277c0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "tooltip16X12"
+      },
+      {
+        "address": "0x754150",
+        "references": [
+          {
+            "from": "0x68c563",
+            "function": "sub_68c100"
+          }
+        ],
+        "section": ".rdata",
+        "text": "mipc210x7"
+      },
+      {
+        "address": "0x75415c",
+        "references": [
+          {
+            "from": "0x68c54e",
+            "function": "sub_68c100"
+          }
+        ],
+        "section": ".rdata",
+        "text": "mipc212x9"
+      },
+      {
+        "address": "0x754168",
+        "references": [
+          {
+            "from": "0x68c539",
+            "function": "sub_68c100"
+          }
+        ],
+        "section": ".rdata",
+        "text": "mipc212x10"
+      },
+      {
+        "address": "0x754174",
+        "references": [
+          {
+            "from": "0x68c515",
+            "function": "sub_68c100"
+          }
+        ],
+        "section": ".rdata",
+        "text": "mipc216x12"
+      },
+      {
+        "address": "0x754180",
+        "references": [
+          {
+            "from": "0x68c500",
+            "function": "sub_68c100"
+          }
+        ],
+        "section": ".rdata",
+        "text": "mipc28x6"
+      }
+    ],
+    "total": 9
+  },
+  "summary": "9 strings match \"(8x6|10x7|12x9|12x10|16x12|_p)$\".",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "data_sections_only",
+      "message": "only strings stored in the file are searched (absence is not proof)"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 9,
+    "total": 9
+  },
+  "locations": [],
+  "links": []
+}

@@ -1,0 +1,56 @@
+{
+  "id": "ev_1c02977e7cca7f0e22c4e7be4dc5c189412e26b6d510a3682a61167a46f97c0a",
+  "subject": {
+    "kind": "pe",
+    "sha256": "c15ad75714620106477695484a8364bb55ef794c54682e15f715533f4466472d",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_objdump_run",
+  "params": {
+    "limit": 2000,
+    "offset": 0,
+    "operation": "disassemble",
+    "path": null,
+    "start_address": "0x421290",
+    "stop_address": "0x421310"
+  },
+  "result": {
+    "arguments": [
+      "-d",
+      "--start-address=0x421290",
+      "--stop-address=0x421310",
+      "E:\\Games\\GOG\\Star Wars - KotOR\\swkotor.exe"
+    ],
+    "duration_ms": 32,
+    "exit_code": 0,
+    "limit": 2000,
+    "offset": 0,
+    "output": "\nE:\\Games\\GOG\\Star Wars - KotOR\\swkotor.exe:\tfile format coff-i386\n\nDisassembly of section .text:\n\n00401000 <.text>:\n  421290: 0c 76                        \torb\t$0x76, %al\n  421292: 8b 74 24 68                  \tmovl\t0x68(%esp), %esi\n  421296: 8b d1                        \tmovl\t%ecx, %edx\n  421298: c1 e9 02                     \tshrl\t$0x2, %ecx\n  42129b: 33 c0                        \txorl\t%eax, %eax\n  42129d: 83 c4 04                     \taddl\t$0x4, %esp\n  4212a0: 8b fb                        \tmovl\t%ebx, %edi\n  4212a2: f3 ab                        \trep\t\tstosl\t%eax, %es:(%edi)\n  4212a4: 53                           \tpushl\t%ebx\n  4212a5: 8b ca                        \tmovl\t%edx, %ecx\n  4212a7: 68 01 14 00 00               \tpushl\t$0x1401                 # imm = 0x1401\n  4212ac: 83 e1 03                     \tandl\t$0x3, %ecx\n  4212af: f3 aa                        \trep\t\tstosb\t%al, %es:(%edi)\n  4212b1: a1 70 f3 73 00               \tmovl\t0x73f370, %eax\n  4212b6: 50                           \tpushl\t%eax\n  4212b7: 56                           \tpushl\t%esi\n  4212b8: 55                           \tpushl\t%ebp\n  4212b9: 6a 00                        \tpushl\t$0x0\n  4212bb: 6a 00                        \tpushl\t$0x0\n  4212bd: ff 15 50 d2 73 00            \tcalll\t*0x73d250\n  4212c3: 6a 03                        \tpushl\t$0x3\n  4212c5: 56                           \tpushl\t%esi\n  4212c6: 55                           \tpushl\t%ebp\n  4212c7: 53                           \tpushl\t%ebx\n  4212c8: e8 c3 c6 03 00               \tcalll\t0x45d990 <.text+0x5c990>\n  4212cd: 53                           \tpushl\t%ebx\n  4212ce: 6a 03                        \tpushl\t$0x3\n  4212d0: 56                           \tpushl\t%esi\n  4212d1: 8d 4c 24 3c                  \tleal\t0x3c(%esp), %ecx\n  4212d5: 55                           \tpushl\t%ebp\n  4212d6: 51                           \tpushl\t%ecx\n  4212d7: e8 c4 df 03 00               \tcalll\t0x45f2a0 <.text+0x5e2a0>\n  4212dc: 53                           \tpushl\t%ebx\n  4212dd: e8 ae 90 2d 00               \tcalll\t0x6fa390 <.text+0x2f9390>\n  4212e2: 83 c4 28                     \taddl\t$0x28, %esp\n  4212e5: 5f                           \tpopl\t%edi\n  4212e6: 5e                           \tpopl\t%esi\n  4212e7: 5d                           \tpopl\t%ebp\n  4212e8: 5b                           \tpopl\t%ebx\n  4212e9: 83 c4 50                     \taddl\t$0x50, %esp\n  4212ec: c3                           \tretl\n  4212ed: 6a 00                        \tpushl\t$0x0\n  4212ef: 6a 00                        \tpushl\t$0x0\n  4212f1: 55                           \tpushl\t%ebp\n  4212f2: 53                           \tpushl\t%ebx\n  4212f3: e8 28 fc ff ff               \tcalll\t0x420f20 <.text+0x1ff20>\n  4212f8: 83 c4 10                     \taddl\t$0x10, %esp\n  4212fb: 5f                           \tpopl\t%edi\n  4212fc: 5e                           \tpopl\t%esi\n  4212fd: 5d                           \tpopl\t%ebp\n  4212fe: 5b                           \tpopl\t%ebx\n  4212ff: 83 c4 50                     \taddl\t$0x50, %esp\n  421302: c3                           \tretl\n  421303: 90                           \tnop\n  421304: 90                           \tnop\n  421305: 90                           \tnop\n  421306: 90                           \tnop\n  421307: 90                           \tnop\n  421308: 90                           \tnop\n  421309: 90                           \tnop\n  42130a: 90                           \tnop\n  42130b: 90                           \tnop\n  42130c: 90                           \tnop\n  42130d: 90                           \tnop\n  42130e: 90                           \tnop\n  42130f: 90                           \tnop",
+    "stderr": "",
+    "success": true,
+    "tool": "C:\\Program Files\\LLVM\\bin\\llvm-objdump.exe",
+    "total_lines": 72
+  },
+  "summary": "objdump disassemble: 72 lines of output.",
+  "confidence": "observed",
+  "authority": "outside-service",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "raw_tool_output",
+      "message": "This is the external tool's own text; its format can change between versions and is not checked by Craft Anything."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 72,
+    "total": 72
+  },
+  "locations": [],
+  "links": []
+}

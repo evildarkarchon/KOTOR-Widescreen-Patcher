@@ -1,0 +1,17 @@
+{
+  "id": "unk_209ddb7397ba913c",
+  "revision": 1,
+  "question": "Which setting fills the font option byte [cfg+0x80] that FUN_0040b360 checks before falling back to the width rule (<1280 small, else large)?",
+  "severity": "low",
+  "domain": "gui",
+  "status": "open",
+  "probes": [
+    "Find writers of offset 0x80 in the object returned by sub_5ed700",
+    "Check whether 'Use Small Fonts' (sub_61dbe0, flag 0x100 of [obj+0x14]) feeds it"
+  ],
+  "evidence_for": [
+    "ev_940867b7a4950129ce3648c8b93cb0cb07b84582f56f46b1854b512f6cb9eead",
+    "ev_45f63010b4b469fad55fa82e1962be5d381d8e3e560a7e7b07958c47a94ef9ab"
+  ],
+  "evidence_against": []
+}

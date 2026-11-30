@@ -1,0 +1,51 @@
+{
+  "id": "ev_765f0a7131af2d025e1114650df701145e91b5987673603d695b24b617e09413",
+  "subject": {
+    "kind": "pe",
+    "sha256": "c15ad75714620106477695484a8364bb55ef794c54682e15f715533f4466472d",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_function_callers_list",
+  "params": {
+    "function": "0x5df520"
+  },
+  "result": {
+    "address_taken": 0,
+    "callers": [
+      {
+        "caller": "0x402240",
+        "name": "sub_402240",
+        "site": "0x402436"
+      }
+    ],
+    "entry": "0x5df520",
+    "function": "sub_5df520"
+  },
+  "summary": "sub_5df520 is called from 1 places.",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "direct_calls_only",
+      "message": "callers that reach it through function pointers are not listed (see address_taken)"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x5df520"
+    }
+  ],
+  "links": []
+}

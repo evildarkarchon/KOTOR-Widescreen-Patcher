@@ -1,0 +1,62 @@
+{
+  "id": "ev_a7671d5dbab4b41a9587e47aae4e03a5cd7528d93ba79fce6365c0b870ea01ee",
+  "subject": {
+    "kind": "pe",
+    "sha256": "c15ad75714620106477695484a8364bb55ef794c54682e15f715533f4466472d",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_strings_find",
+  "params": {
+    "case_sensitive": false,
+    "limit": 200,
+    "mode": "literal",
+    "offset": 0,
+    "pattern": "V-Sync"
+  },
+  "result": {
+    "matches": [
+      {
+        "address": "0x74eab8",
+        "references": [
+          {
+            "from": "0x5f9064",
+            "function": "sub_5ed860"
+          },
+          {
+            "from": "0x61cb6d",
+            "function": "sub_5edf70"
+          },
+          {
+            "from": "0x61ee61",
+            "function": "sub_61dbe0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "V-Sync"
+      }
+    ],
+    "total": 1
+  },
+  "summary": "1 strings match \"V-Sync\".",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "data_sections_only",
+      "message": "only strings stored in the file are searched (absence is not proof)"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [],
+  "links": []
+}

@@ -1,0 +1,51 @@
+{
+  "id": "ev_6a548139acb1e576c4445d251c3363e500513fa99a7ceef84cffb6c14e51bed9",
+  "subject": {
+    "kind": "pe",
+    "sha256": "9c10e0450a6eeca417e036e3cde7474fed1f0a92aab018446d156944dea91435",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_function_callers_list",
+  "params": {
+    "function": "0x5edb30"
+  },
+  "result": {
+    "address_taken": 0,
+    "callers": [
+      {
+        "caller": "0x6dcf10",
+        "name": "sub_6dcf10",
+        "site": "0x6dcf5e"
+      }
+    ],
+    "entry": "0x5edb30",
+    "function": "sub_5edb30"
+  },
+  "summary": "sub_5edb30 is called from 1 places.",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "direct_calls_only",
+      "message": "callers that reach it through function pointers are not listed (see address_taken)"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x5edb30"
+    }
+  ],
+  "links": []
+}

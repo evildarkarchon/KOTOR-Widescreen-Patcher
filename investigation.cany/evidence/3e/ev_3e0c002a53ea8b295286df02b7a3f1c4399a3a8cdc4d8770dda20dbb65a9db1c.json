@@ -1,0 +1,117 @@
+{
+  "id": "ev_3e0c002a53ea8b295286df02b7a3f1c4399a3a8cdc4d8770dda20dbb65a9db1c",
+  "subject": {
+    "kind": "pe",
+    "sha256": "c15ad75714620106477695484a8364bb55ef794c54682e15f715533f4466472d",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_functions_decompile",
+  "params": {
+    "addresses": [
+      "0x5df5d0",
+      "0x5ed480",
+      "0x5df510",
+      "0x5df620"
+    ]
+  },
+  "result": {
+    "failed": 0,
+    "items": [
+      {
+        "entry": "0x5df5d0",
+        "input": "0x5df5d0",
+        "limitations": [
+          "register_level",
+          "calling_convention_assumed",
+          "conditions_from_flags",
+          "unstructured_flow"
+        ],
+        "ok": true,
+        "pseudo_code": "int32_t sub_5df5d0()\n{\n    ecx = *(uint32_t*)(ecx + 4);\n    eax = stack_c;\n    edi = ecx;\n    ecx = *(uint32_t*)0x78d1d8;\n    stack_8 = eax;\n    ecx -= stack_18;\n    eax = *(uint32_t*)0x7a39d8;\n    edx = &stack_8;\n    ecx--;\n    stack_14 = ecx;\n    ClientToScreen(eax, edx, edi, ebx);\n    ecx = stack_c;\n    edx = stack_8;\n    SetCursorPos(edx, ecx);\n    eax = *(uint32_t*)(edi + 0x148);\n    ebx = 0;\n    *(uint32_t*)(edi + 0x384) = 1;\n    if (eax > 0) {\n        ebp = 0;\n        esp = &stack_0;\n        while (true) {\nlabel_5e09c0:\n            eax = *(uint32_t*)(edi + 0x144);\n            eax += ebp;\n            if (eax != 0) {\n                esi = *(uint32_t*)(eax + 12);\n                if (esi != 0) {\n                    eax = *(uint32_t*)(esi + 0x1c);\n                    if (eax == *(uint32_t*)0x74d3ec) {\n                        edx = *(uint32_t*)(esi);\n                        ecx = esi;\n                        eax = (**(uint32_t*)(edx))();\n                        if (eax != 0) {\n                            eax = stack_1c;\n                            *(uint32_t*)(esi + 4) = eax;\n                        }\n                    }\n                    ecx = *(uint32_t*)(esi + 0x1c);\n                    if (ecx == *(uint32_t*)0x74d3f0) {\n                        edx = *(uint32_t*)(esi);\n                        ecx = esi;\n                        eax = (**(uint32_t*)(edx))();\n                        if (eax != 0) {\n                            eax = stack_20;\n                            *(uint32_t*)(esi + 4) = eax;\n                        }\n                    }\n                }\n            }\n        }\nlabel_5e0a17:\n        esi = pop();\n        ebp = pop();\n    }\n    return eax;\n    eax = *(uint32_t*)(edi + 0x148);\n    ebx++;\n    if (ebx < eax) {\n        goto label_5e09c0;\n    }\n    goto label_5e0a17;\n}\n",
+        "signature": "int32_t sub_5df5d0()",
+        "structured": false
+      },
+      {
+        "entry": "0x5ed480",
+        "input": "0x5ed480",
+        "limitations": [
+          "register_level",
+          "calling_convention_assumed",
+          "conditions_from_flags"
+        ],
+        "ok": true,
+        "pseudo_code": "int32_t sub_5ed480()\n{\n    eax = *(uint32_t*)(ecx + 4);\n    eax = *(uint32_t*)(eax + 0x90);\n    return eax;\n}\n",
+        "signature": "int32_t sub_5ed480()",
+        "structured": true
+      },
+      {
+        "entry": "0x5df510",
+        "input": "0x5df510",
+        "limitations": [
+          "register_level",
+          "calling_convention_assumed",
+          "conditions_from_flags"
+        ],
+        "ok": true,
+        "pseudo_code": "int32_t sub_5df510()\n{\n    ecx = *(uint32_t*)(ecx + 4);\n    eax = *(uint32_t*)(ecx + 0x140);\n    if (eax == 0) {\n        eax = 0;\n        return eax;\n    } else {\n        eax = *(uint32_t*)(eax + 4);\n        return eax;\n    }\n}\n",
+        "signature": "int32_t sub_5df510()",
+        "structured": true
+      },
+      {
+        "entry": "0x5df620",
+        "input": "0x5df620",
+        "limitations": [
+          "register_level",
+          "calling_convention_assumed",
+          "conditions_from_flags",
+          "unstructured_flow",
+          "inline_asm"
+        ],
+        "ok": true,
+        "pseudo_code": "int32_t sub_5df620()\n{\n    ecx = *(uint32_t*)(ecx + 4);\n    eax = 0;\n    stack_8 = eax;\n    esi = ecx;\n    stack_c = eax;\n    ecx = &stack_8;\n    stack_10 = eax;\n    ecx = *(uint32_t*)(esi + 0x140);\n    stack_18 = eax;\n    eax = sub_5e4050(ecx, esi);\n    if (eax != 1) {\n        eax = 0;\n        *(uint32_t*)(esi + 0x3a0) = eax;\n        *(uint32_t*)(esi + 0x3a4) = eax;\n        return eax;\n    } else {\n        edx = stack_8;\n        edx = -edx;\n        stack_4 = edx;\n        __asm(\"fild st, dword ptr [esp+4]\");\n        __asm(\"fdiv st, dword ptr [0x7a2278]\");\n        __asm(\"fld st, dword ptr [0x73d764]\");\n        __asm(\"fcomp\");\n        __asm(\"fnstsw ax\");\n        if (/* NotParity after test */ flags) {\nlabel_5e0181:\n            __asm(\"fld st, dword ptr [0x73d764]\");\n            __asm(\"fcomp\");\n            __asm(\"fnstsw ax\");\n            if (!(/* Parity after test */ flags)) {\n                __asm(\"fstp st(0), st\");\n                __asm(\"fld st, dword ptr [0x73d764]\");\n            }\n        } else {\n            __asm(\"fld st, st(0)\");\n            __asm(\"fld st, dword ptr [0x740cbc]\");\n            __asm(\"fcomp\");\n            __asm(\"fnstsw ax\");\n            __asm(\"fstp st(0), st\");\n            if ((ah & 0x41) != 0) {\n                goto label_5e0181;\n            } else {\n                __asm(\"fstp st(0), st\");\n                __asm(\"fld st, dword ptr [0x740cbc]\");\n            }\n        }\n        eax = stack_c;\n        __asm(\"fstp dword ptr [esi+0x3a0], st\");\n        eax = -eax;\n        stack_4 = eax;\n        __asm(\"fild st, dword ptr [esp+4]\");\n        __asm(\"fdiv st, dword ptr [0x7a2278]\");\n        __asm(\"fld st, dword ptr [0x73d764]\");\n        __asm(\"fcomp\");\n        __asm(\"fnstsw ax\");\n        if (/* NotParity after test */ flags) {\nlabel_5e01e9:\n            __asm(\"fld st, dword ptr [0x73d764]\");\n            __asm(\"fcomp\");\n            __asm(\"fnstsw ax\");\n            if (!(/* Parity after test */ flags)) {\n                __asm(\"fstp st(0), st\");\n                __asm(\"fld st, dword ptr [0x73d764]\");\n            }\n            __asm(\"fstp dword ptr [esi+0x3a4], st\");\n            return eax;\n        } else {\n            __asm(\"fld st, st(0)\");\n            __asm(\"fld st, dword ptr [0x740cbc]\");\n            __asm(\"fcomp\");\n            __asm(\"fnstsw ax\");\n            __asm(\"fstp st(0), st\");\n            if ((ah & 0x41) != 0) {\n                goto label_5e01e9;\n            } else {\n                __asm(\"fstp st(0), st\");\n                __asm(\"fld st, dword ptr [0x740cbc]\");\n                __asm(\"fstp dword ptr [esi+0x3a4], st\");\n                return eax;\n            }\n        }\n    }\n}\n",
+        "signature": "int32_t sub_5df620()",
+        "structured": false
+      }
+    ],
+    "succeeded": 4
+  },
+  "summary": "Decompiled 4 of 4 functions.",
+  "confidence": "inferred",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "pseudo_code_inferred",
+      "message": "pseudo-C from the clean-room lifter is register-level and approximate"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 4,
+    "total": 4
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x5df5d0"
+    },
+    {
+      "kind": "address",
+      "value": "0x5ed480"
+    },
+    {
+      "kind": "address",
+      "value": "0x5df510"
+    },
+    {
+      "kind": "address",
+      "value": "0x5df620"
+    }
+  ],
+  "links": []
+}

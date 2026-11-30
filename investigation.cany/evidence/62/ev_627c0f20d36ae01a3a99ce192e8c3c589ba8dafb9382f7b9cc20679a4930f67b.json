@@ -1,0 +1,59 @@
+{
+  "id": "ev_627c0f20d36ae01a3a99ce192e8c3c589ba8dafb9382f7b9cc20679a4930f67b",
+  "subject": {
+    "kind": "pe",
+    "sha256": "9c10e0450a6eeca417e036e3cde7474fed1f0a92aab018446d156944dea91435",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_xrefs_list",
+  "params": {
+    "address": "0x5f0c60",
+    "limit": 200,
+    "offset": 0
+  },
+  "result": {
+    "address": "0x5f0c60",
+    "name": "sub_5f0c60",
+    "references_from": [],
+    "references_to": [
+      {
+        "from": "0x5ee2b3",
+        "function": "sub_5ee2b0",
+        "kind": "jump"
+      },
+      {
+        "from": "0x5f0fa9",
+        "function": "sub_5f0ce0",
+        "kind": "call"
+      }
+    ],
+    "total_to": 2
+  },
+  "summary": "0x5f0c60 is referenced from 2 places and refers to 0.",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "static_references",
+      "message": "references made through computed pointers at run time are not seen"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 2,
+    "total": 2
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x5f0c60"
+    }
+  ],
+  "links": []
+}

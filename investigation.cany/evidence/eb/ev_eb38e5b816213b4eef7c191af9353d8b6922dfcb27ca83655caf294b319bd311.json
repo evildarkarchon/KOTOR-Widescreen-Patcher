@@ -1,0 +1,57 @@
+{
+  "id": "ev_eb38e5b816213b4eef7c191af9353d8b6922dfcb27ca83655caf294b319bd311",
+  "subject": {
+    "kind": "pe",
+    "sha256": "9c10e0450a6eeca417e036e3cde7474fed1f0a92aab018446d156944dea91435",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_name_xrefs_list",
+  "params": {
+    "name": "gluPerspective"
+  },
+  "result": {
+    "address": "0x73d02c",
+    "also_via": [
+      "0x70c126"
+    ],
+    "found": true,
+    "name": "gluPerspective",
+    "references": [
+      {
+        "from": "0x45c328",
+        "function": "sub_45c300",
+        "kind": "call",
+        "to": "0x70c126"
+      },
+      {
+        "from": "0x70c126",
+        "function": "gluPerspective@thunk",
+        "kind": "import",
+        "to": "0x73d02c"
+      }
+    ]
+  },
+  "summary": "gluPerspective (0x73d02c) is referenced from 2 places.",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x73d02c",
+      "label": "gluPerspective"
+    }
+  ],
+  "links": []
+}

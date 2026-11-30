@@ -1,0 +1,61 @@
+{
+  "id": "ev_7003f11977258ac3dd9b933417e949e5ade49e8123ea61b946a9c8b5a79c18d3",
+  "subject": {
+    "kind": "pe",
+    "sha256": "c15ad75714620106477695484a8364bb55ef794c54682e15f715533f4466472d",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_function_callers_list",
+  "params": {
+    "function": "0x5df530"
+  },
+  "result": {
+    "address_taken": 0,
+    "callers": [
+      {
+        "caller": "0x401f00",
+        "name": "sub_401f00",
+        "site": "0x401f47"
+      },
+      {
+        "caller": "0x401f00",
+        "name": "sub_401f00",
+        "site": "0x4021d3"
+      },
+      {
+        "caller": "0x402240",
+        "name": "sub_402240",
+        "site": "0x40240a"
+      }
+    ],
+    "entry": "0x5df530",
+    "function": "sub_5df530"
+  },
+  "summary": "sub_5df530 is called from 3 places.",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "direct_calls_only",
+      "message": "callers that reach it through function pointers are not listed (see address_taken)"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 3,
+    "total": 3
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x5df530"
+    }
+  ],
+  "links": []
+}

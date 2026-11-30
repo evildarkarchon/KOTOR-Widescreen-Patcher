@@ -1,0 +1,56 @@
+{
+  "id": "ev_7fd0b3cc6beffbf6c8a16b5fb21681e03c0b8038412fb557f06b15a7457127db",
+  "subject": {
+    "kind": "pe",
+    "sha256": "9c10e0450a6eeca417e036e3cde7474fed1f0a92aab018446d156944dea91435",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_objdump_run",
+  "params": {
+    "limit": 2000,
+    "offset": 0,
+    "operation": "disassemble",
+    "path": null,
+    "start_address": "0x5f8e30",
+    "stop_address": "0x5f8f40"
+  },
+  "result": {
+    "arguments": [
+      "-d",
+      "--start-address=0x5f8e30",
+      "--stop-address=0x5f8f40",
+      "E:\\Games\\GOG\\Star Wars - KotOR\\swkotor.exe"
+    ],
+    "duration_ms": 56,
+    "exit_code": 0,
+    "limit": 2000,
+    "offset": 0,
+    "output": "\nE:\\Games\\GOG\\Star Wars - KotOR\\swkotor.exe:\tfile format coff-i386\n\nDisassembly of section .text:\n\n00401000 <.text>:\n  5f8e30: f8                           \tclc\n  5f8e31: 04 7d                        \taddb\t$0x7d, %al\n  5f8e33: 05 6a 00 50 eb               \taddl\t$0xeb50006a, %eax       # imm = 0xEB50006A\n  5f8e38: 04 6a                        \taddb\t$0x6a, %al\n  5f8e3a: 01 6a 00                     \taddl\t%ebp, (%edx)\n  5f8e3d: 8b ce                        \tmovl\t%esi, %ecx\n  5f8e3f: e8 5c 86 ff ff               \tcalll\t0x5f14a0 <.text+0x1f04a0>\n  5f8e44: 68 d0 ea 74 00               \tpushl\t$0x74ead0               # imm = 0x74EAD0\n  5f8e49: 8d 4c 24 14                  \tleal\t0x14(%esp), %ecx\n  5f8e4d: e8 3e cc fe ff               \tcalll\t0x5e5a90 <.text+0x1e4a90>\n  5f8e52: 68 ac d6 73 00               \tpushl\t$0x73d6ac               # imm = 0x73D6AC\n  5f8e57: 8d 4c 24 1c                  \tleal\t0x1c(%esp), %ecx\n  5f8e5b: c6 44 24 60 2c               \tmovb\t$0x2c, 0x60(%esp)\n  5f8e60: e8 2b cc fe ff               \tcalll\t0x5e5a90 <.text+0x1e4a90>\n  5f8e65: 68 48 d6 73 00               \tpushl\t$0x73d648               # imm = 0x73D648\n  5f8e6a: 8d 4c 24 34                  \tleal\t0x34(%esp), %ecx\n  5f8e6e: c6 44 24 60 2d               \tmovb\t$0x2d, 0x60(%esp)\n  5f8e73: e8 18 cc fe ff               \tcalll\t0x5e5a90 <.text+0x1e4a90>\n  5f8e78: 8d 4c 24 10                  \tleal\t0x10(%esp), %ecx\n  5f8e7c: 51                           \tpushl\t%ecx\n  5f8e7d: 8d 54 24 1c                  \tleal\t0x1c(%esp), %edx\n  5f8e81: 52                           \tpushl\t%edx\n  5f8e82: 8d 44 24 38                  \tleal\t0x38(%esp), %eax\n  5f8e86: 50                           \tpushl\t%eax\n  5f8e87: 8d 4c 24 2c                  \tleal\t0x2c(%esp), %ecx\n  5f8e8b: 51                           \tpushl\t%ecx\n  5f8e8c: 8d 4c 24 1c                  \tleal\t0x1c(%esp), %ecx\n  5f8e90: c6 44 24 6c 2e               \tmovb\t$0x2e, 0x6c(%esp)\n  5f8e95: e8 26 d9 fe ff               \tcalll\t0x5e67c0 <.text+0x1e57c0>\n  5f8e9a: 8d 4c 24 30                  \tleal\t0x30(%esp), %ecx\n  5f8e9e: 8b f8                        \tmovl\t%eax, %edi\n  5f8ea0: c6 44 24 5c 2d               \tmovb\t$0x2d, 0x5c(%esp)\n  5f8ea5: e8 76 cd fe ff               \tcalll\t0x5e5c20 <.text+0x1e4c20>\n  5f8eaa: 8d 4c 24 18                  \tleal\t0x18(%esp), %ecx\n  5f8eae: c6 44 24 5c 2c               \tmovb\t$0x2c, 0x5c(%esp)\n  5f8eb3: e8 68 cd fe ff               \tcalll\t0x5e5c20 <.text+0x1e4c20>\n  5f8eb8: 8d 4c 24 10                  \tleal\t0x10(%esp), %ecx\n  5f8ebc: 88 5c 24 5c                  \tmovb\t%bl, 0x5c(%esp)\n  5f8ec0: e8 5b cd fe ff               \tcalll\t0x5e5c20 <.text+0x1e4c20>\n  5f8ec5: 85 ff                        \ttestl\t%edi, %edi\n  5f8ec7: 74 12                        \tje\t0x5f8edb <.text+0x1f7edb>\n  5f8ec9: 8d 4c 24 20                  \tleal\t0x20(%esp), %ecx\n  5f8ecd: e8 5e c7 fe ff               \tcalll\t0x5e5630 <.text+0x1e4630>\n  5f8ed2: 89 44 24 10                  \tmovl\t%eax, 0x10(%esp)\n  5f8ed6: e9 9b 00 00 00               \tjmp\t0x5f8f76 <.text+0x1f7f76>\n  5f8edb: 6a 00                        \tpushl\t$0x0\n  5f8edd: 8d 54 24 24                  \tleal\t0x24(%esp), %edx\n  5f8ee1: 68 20 d7 73 00               \tpushl\t$0x73d720               # imm = 0x73D720\n  5f8ee6: 52                           \tpushl\t%edx\n  5f8ee7: c7 44 24 1c 00 00 00 00      \tmovl\t$0x0, 0x1c(%esp)\n  5f8eef: e8 8c c7 fe ff               \tcalll\t0x5e5680 <.text+0x1e4680>\n  5f8ef4: 83 c4 0c                     \taddl\t$0xc, %esp\n  5f8ef7: 68 d0 ea 74 00               \tpushl\t$0x74ead0               # imm = 0x74EAD0\n  5f8efc: 8d 4c 24 3c                  \tleal\t0x3c(%esp), %ecx\n  5f8f00: e8 8b cb fe ff               \tcalll\t0x5e5a90 <.text+0x1e4a90>\n  5f8f05: 68 ac d6 73 00               \tpushl\t$0x73d6ac               # imm = 0x73D6AC\n  5f8f0a: 8d 4c 24 1c                  \tleal\t0x1c(%esp), %ecx\n  5f8f0e: c6 44 24 60 2f               \tmovb\t$0x2f, 0x60(%esp)\n  5f8f13: e8 78 cb fe ff               \tcalll\t0x5e5a90 <.text+0x1e4a90>\n  5f8f18: 68 48 d6 73 00               \tpushl\t$0x73d648               # imm = 0x73D648\n  5f8f1d: 8d 4c 24 34                  \tleal\t0x34(%esp), %ecx\n  5f8f21: c6 44 24 60 30               \tmovb\t$0x30, 0x60(%esp)\n  5f8f26: e8 65 cb fe ff               \tcalll\t0x5e5a90 <.text+0x1e4a90>\n  5f8f2b: 8d 44 24 38                  \tleal\t0x38(%esp), %eax\n  5f8f2f: 50                           \tpushl\t%eax\n  5f8f30: 8d 4c 24 1c                  \tleal\t0x1c(%esp), %ecx\n  5f8f34: 51                           \tpushl\t%ecx\n  5f8f35: 8d 54 24 38                  \tleal\t0x38(%esp), %edx\n  5f8f39: 52                           \tpushl\t%edx\n  5f8f3a: 8d 44 24 2c                  \tleal\t0x2c(%esp), %eax\n  5f8f3e: 50                           \tpushl\t%eax\n  5f8f3f: 8d 4c 24 1c                  \tleal\t0x1c(%esp), %ecx",
+    "stderr": "",
+    "success": true,
+    "tool": "C:\\Program Files\\LLVM\\bin\\llvm-objdump.exe",
+    "total_lines": 78
+  },
+  "summary": "objdump disassemble: 78 lines of output.",
+  "confidence": "observed",
+  "authority": "outside-service",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "raw_tool_output",
+      "message": "This is the external tool's own text; its format can change between versions and is not checked by Craft Anything."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 78,
+    "total": 78
+  },
+  "locations": [],
+  "links": []
+}

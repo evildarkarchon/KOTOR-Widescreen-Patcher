@@ -1,0 +1,56 @@
+{
+  "id": "ev_5552a21f326c69617e7ec83144280a9a65d61b75e8308de0df9d2d9fb27b31d9",
+  "subject": {
+    "kind": "pe",
+    "sha256": "c15ad75714620106477695484a8364bb55ef794c54682e15f715533f4466472d",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_objdump_run",
+  "params": {
+    "limit": 2000,
+    "offset": 0,
+    "operation": "disassemble",
+    "path": null,
+    "start_address": "0x5ec200",
+    "stop_address": "0x5ec2c0"
+  },
+  "result": {
+    "arguments": [
+      "-d",
+      "--start-address=0x5ec200",
+      "--stop-address=0x5ec2c0",
+      "E:\\Games\\GOG\\Star Wars - KotOR\\swkotor.exe"
+    ],
+    "duration_ms": 31,
+    "exit_code": 0,
+    "limit": 2000,
+    "offset": 0,
+    "output": "\nE:\\Games\\GOG\\Star Wars - KotOR\\swkotor.exe:\tfile format coff-i386\n\nDisassembly of section .text:\n\n00401000 <.text>:\n  5ec200: ff 25 f8 d0 73 00            \tjmpl\t*0x73d0f8\n  5ec206: 90                           \tnop\n  5ec207: 90                           \tnop\n  5ec208: 90                           \tnop\n  5ec209: 90                           \tnop\n  5ec20a: 90                           \tnop\n  5ec20b: 90                           \tnop\n  5ec20c: 90                           \tnop\n  5ec20d: 90                           \tnop\n  5ec20e: 90                           \tnop\n  5ec20f: 90                           \tnop\n  5ec210: 83 ec 08                     \tsubl\t$0x8, %esp\n  5ec213: 56                           \tpushl\t%esi\n  5ec214: 8b f1                        \tmovl\t%ecx, %esi\n  5ec216: 83 3e 01                     \tcmpl\t$0x1, (%esi)\n  5ec219: 75 1e                        \tjne\t0x5ec239 <.text+0x1eb239>\n  5ec21b: 8d 44 24 04                  \tleal\t0x4(%esp), %eax\n  5ec21f: 50                           \tpushl\t%eax\n  5ec220: ff 15 a8 d1 73 00            \tcalll\t*0x73d1a8\n  5ec226: df 6c 24 04                  \tfildll\t0x4(%esp)\n  5ec22a: 8b 46 04                     \tmovl\t0x4(%esi), %eax\n  5ec22d: dc 4e 18                     \tfmull\t0x18(%esi)\n  5ec230: 5e                           \tpopl\t%esi\n  5ec231: 83 c4 08                     \taddl\t$0x8, %esp\n  5ec234: e9 53 ec 10 00               \tjmp\t0x6fae8c <.text+0x2f9e8c>\n  5ec239: ff 15 f8 d0 73 00            \tcalll\t*0x73d0f8\n  5ec23f: b9 e8 03 00 00               \tmovl\t$0x3e8, %ecx            # imm = 0x3E8\n  5ec244: f7 e1                        \tmull\t%ecx\n  5ec246: 5e                           \tpopl\t%esi\n  5ec247: 83 c4 08                     \taddl\t$0x8, %esp\n  5ec24a: c3                           \tretl\n  5ec24b: 90                           \tnop\n  5ec24c: 90                           \tnop\n  5ec24d: 90                           \tnop\n  5ec24e: 90                           \tnop\n  5ec24f: 90                           \tnop\n  5ec250: 56                           \tpushl\t%esi\n  5ec251: 8b f1                        \tmovl\t%ecx, %esi\n  5ec253: 56                           \tpushl\t%esi\n  5ec254: ff 15 78 d1 73 00            \tcalll\t*0x73d178\n  5ec25a: 8b c6                        \tmovl\t%esi, %eax\n  5ec25c: 5e                           \tpopl\t%esi\n  5ec25d: c3                           \tretl\n  5ec25e: 90                           \tnop\n  5ec25f: 90                           \tnop\n  5ec260: 51                           \tpushl\t%ecx\n  5ec261: ff 15 74 d1 73 00            \tcalll\t*0x73d174\n  5ec267: c3                           \tretl\n  5ec268: 90                           \tnop\n  5ec269: 90                           \tnop\n  5ec26a: 90                           \tnop\n  5ec26b: 90                           \tnop\n  5ec26c: 90                           \tnop\n  5ec26d: 90                           \tnop\n  5ec26e: 90                           \tnop\n  5ec26f: 90                           \tnop\n  5ec270: 51                           \tpushl\t%ecx\n  5ec271: ff 15 70 d1 73 00            \tcalll\t*0x73d170\n  5ec277: c3                           \tretl\n  5ec278: 90                           \tnop\n  5ec279: 90                           \tnop\n  5ec27a: 90                           \tnop\n  5ec27b: 90                           \tnop\n  5ec27c: 90                           \tnop\n  5ec27d: 90                           \tnop\n  5ec27e: 90                           \tnop\n  5ec27f: 90                           \tnop\n  5ec280: 51                           \tpushl\t%ecx\n  5ec281: ff 15 6c d1 73 00            \tcalll\t*0x73d16c\n  5ec287: c3                           \tretl\n  5ec288: 90                           \tnop\n  5ec289: 90                           \tnop\n  5ec28a: 90                           \tnop\n  5ec28b: 90                           \tnop\n  5ec28c: 90                           \tnop\n  5ec28d: 90                           \tnop\n  5ec28e: 90                           \tnop\n  5ec28f: 90                           \tnop\n  5ec290: 8b c1                        \tmovl\t%ecx, %eax\n  5ec292: 33 c9                        \txorl\t%ecx, %ecx\n  5ec294: 89 48 08                     \tmovl\t%ecx, 0x8(%eax)\n  5ec297: 89 48 04                     \tmovl\t%ecx, 0x4(%eax)\n  5ec29a: 89 48 0c                     \tmovl\t%ecx, 0xc(%eax)\n  5ec29d: 89 48 10                     \tmovl\t%ecx, 0x10(%eax)\n  5ec2a0: 89 08                        \tmovl\t%ecx, (%eax)\n  5ec2a2: c3                           \tretl\n  5ec2a3: 90                           \tnop\n  5ec2a4: 90                           \tnop\n  5ec2a5: 90                           \tnop\n  5ec2a6: 90                           \tnop\n  5ec2a7: 90                           \tnop\n  5ec2a8: 90                           \tnop\n  5ec2a9: 90                           \tnop\n  5ec2aa: 90                           \tnop\n  5ec2ab: 90                           \tnop\n  5ec2ac: 90                           \tnop\n  5ec2ad: 90                           \tnop\n  5ec2ae: 90                           \tnop\n  5ec2af: 90                           \tnop\n  5ec2b0: 55                           \tpushl\t%ebp\n  5ec2b1: 8b ec                        \tmovl\t%esp, %ebp\n  5ec2b3: 83 e4 f8                     \tandl\t$-0x8, %esp\n  5ec2b6: 6a ff                        \tpushl\t$-0x1\n  5ec2b8: 68 80 52 72 00               \tpushl\t$0x725280               # imm = 0x725280\n  5ec2bd: 64 a1 00 00 00 00            \tmovl\t%fs:0x0, %eax",
+    "stderr": "",
+    "success": true,
+    "tool": "C:\\Program Files\\LLVM\\bin\\llvm-objdump.exe",
+    "total_lines": 111
+  },
+  "summary": "objdump disassemble: 111 lines of output.",
+  "confidence": "observed",
+  "authority": "outside-service",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "raw_tool_output",
+      "message": "This is the external tool's own text; its format can change between versions and is not checked by Craft Anything."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 111,
+    "total": 111
+  },
+  "locations": [],
+  "links": []
+}

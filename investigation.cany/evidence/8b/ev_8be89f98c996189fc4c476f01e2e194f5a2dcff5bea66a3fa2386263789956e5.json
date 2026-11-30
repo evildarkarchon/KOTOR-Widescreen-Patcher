@@ -1,0 +1,53 @@
+{
+  "id": "ev_8be89f98c996189fc4c476f01e2e194f5a2dcff5bea66a3fa2386263789956e5",
+  "subject": {
+    "kind": "text",
+    "sha256": "a1442537f13d2d55bfae35df05d26a90cac21e4cff30b3392a50c09c29409d56",
+    "name": "crash-events.txt"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 200,
+    "offset": 0,
+    "path": "E:\\Craft Anything\\swkotor-2\\app\\research\\crash-events.txt"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 1033,
+    "lines": 18,
+    "more": false,
+    "offset": 0,
+    "path": "E:\\Craft Anything\\swkotor-2\\app\\research\\crash-events.txt",
+    "replaced_sequences": 0,
+    "text": "=== 2026-11-25T05:33:28\nFaulting application name: swkotor.exe, version: 1.0.3.0, time stamp: 0x00000000\nFaulting module name: nvoglv32.dll, version: 32.0.16.2101, time stamp: 0x6ad5de5f\nException code: 0xc0000005\nFault offset: 0x0089cd2c\nFaulting process id: 0x4258\nFaulting application start time: 0x1DD7CE16D4DF998\nFaulting application path: E:\\Games\\GOG\\Star Wars - KotOR\\swkotor.exe\nFaulting module path: C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\nv_dispi.inf_amd64_20f49c6eb5c9b39b\\nvoglv32.dll\r\n=== 2026-11-25T05:13:55\nFaulting application name: swkotor.exe, version: 1.0.3.0, time stamp: 0x00000000\nFaulting module name: nvoglv32.dll, version: 32.0.16.2101, time stamp: 0x6ad5de5f\nException code: 0xc0000005\nFault offset: 0x005aff0b\nFaulting process id: 0x142D8\nFaulting application start time: 0x1DD7CDE9D6760CC\nFaulting application path: E:\\Games\\GOG\\Star Wars - KotOR\\swkotor.exe\nFaulting module path: C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\nv_dispi.inf_amd64_20f49c6eb5c9b39b\\nvoglv32.dll\r\n",
+    "total_lines": 18
+  },
+  "summary": "crash-events.txt: lines 1–18 of 18 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 18,
+    "total": 18
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "E:\\Craft Anything\\swkotor-2\\app\\research\\crash-events.txt"
+    }
+  ],
+  "links": []
+}

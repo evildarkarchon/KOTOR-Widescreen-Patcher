@@ -1,0 +1,56 @@
+{
+  "id": "ev_840bb1a61abb9343ce36646717ef878c9f19f5a1ac29d65d7473888a0355a0cf",
+  "subject": {
+    "kind": "pe",
+    "sha256": "c15ad75714620106477695484a8364bb55ef794c54682e15f715533f4466472d",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_objdump_run",
+  "params": {
+    "limit": 2000,
+    "offset": 0,
+    "operation": "disassemble",
+    "path": null,
+    "start_address": "0x420fba",
+    "stop_address": "0x421070"
+  },
+  "result": {
+    "arguments": [
+      "-d",
+      "--start-address=0x420fba",
+      "--stop-address=0x421070",
+      "E:\\Games\\GOG\\Star Wars - KotOR\\swkotor.exe"
+    ],
+    "duration_ms": 32,
+    "exit_code": 0,
+    "limit": 2000,
+    "offset": 0,
+    "output": "\nE:\\Games\\GOG\\Star Wars - KotOR\\swkotor.exe:\tfile format coff-i386\n\nDisassembly of section .text:\n\n00401000 <.text>:\n  420fba: 8d 4c 24 18                  \tleal\t0x18(%esp), %ecx\n  420fbe: 51                           \tpushl\t%ecx\n  420fbf: 68 a2 0b 00 00               \tpushl\t$0xba2                  # imm = 0xBA2\n  420fc4: ff 15 44 d2 73 00            \tcalll\t*0x73d244\n  420fca: 8b 74 24 20                  \tmovl\t0x20(%esp), %esi\n  420fce: 8b 6c 24 24                  \tmovl\t0x24(%esp), %ebp\n  420fd2: 8b c6                        \tmovl\t%esi, %eax\n  420fd4: 25 03 00 00 80               \tandl\t$0x80000003, %eax       # imm = 0x80000003\n  420fd9: 89 74 24 10                  \tmovl\t%esi, 0x10(%esp)\n  420fdd: 89 6c 24 14                  \tmovl\t%ebp, 0x14(%esp)\n  420fe1: 79 05                        \tjns\t0x420fe8 <.text+0x1ffe8>\n  420fe3: 48                           \tdecl\t%eax\n  420fe4: 83 c8 fc                     \torl\t$-0x4, %eax\n  420fe7: 40                           \tincl\t%eax\n  420fe8: 74 09                        \tje\t0x420ff3 <.text+0x1fff3>\n  420fea: 2b f0                        \tsubl\t%eax, %esi\n  420fec: 83 c6 04                     \taddl\t$0x4, %esi\n  420fef: 89 74 24 10                  \tmovl\t%esi, 0x10(%esp)\n  420ff3: 3b f5                        \tcmpl\t%ebp, %esi\n  420ff5: 7e 2f                        \tjle\t0x421026 <.text+0x20026>\n  420ff7: 8a 44 24 74                  \tmovb\t0x74(%esp), %al\n  420ffb: 84 c0                        \ttestb\t%al, %al\n  420ffd: 74 0a                        \tje\t0x421009 <.text+0x20009>\n  420fff: 8b 5c 24 70                  \tmovl\t0x70(%esp), %ebx\n  421003: 89 5c 24 6c                  \tmovl\t%ebx, 0x6c(%esp)\n  421007: eb 21                        \tjmp\t0x42102a <.text+0x2002a>\n  421009: db 44 24 24                  \tfildl\t0x24(%esp)\n  42100d: 8b 54 24 70                  \tmovl\t0x70(%esp), %edx\n  421011: 89 54 24 6c                  \tmovl\t%edx, 0x6c(%esp)\n  421015: da 4c 24 70                  \tfimull\t0x70(%esp)\n  421019: da 74 24 10                  \tfidivl\t0x10(%esp)\n  42101d: e8 6a 9e 2d 00               \tcalll\t0x6fae8c <.text+0x2f9e8c>\n  421022: 8b d8                        \tmovl\t%eax, %ebx\n  421024: eb 04                        \tjmp\t0x42102a <.text+0x2002a>\n  421026: 8b 5c 24 74                  \tmovl\t0x74(%esp), %ebx\n  42102a: 68 58 e4 73 00               \tpushl\t$0x73e458               # imm = 0x73E458\n  42102f: e8 2c f4 01 00               \tcalll\t0x440460 <.text+0x3f460>\n  421034: 83 c4 04                     \taddl\t$0x4, %esp\n  421037: 85 c0                        \ttestl\t%eax, %eax\n  421039: 74 05                        \tje\t0x421040 <.text+0x20040>\n  42103b: 8d 78 fc                     \tleal\t-0x4(%eax), %edi\n  42103e: eb 02                        \tjmp\t0x421042 <.text+0x20042>\n  421040: 33 ff                        \txorl\t%edi, %edi\n  421042: 68 00 45 00 00               \tpushl\t$0x4500                 # imm = 0x4500\n  421047: ff 15 1c d2 73 00            \tcalll\t*0x73d21c\n  42104d: ff 15 30 d2 73 00            \tcalll\t*0x73d230\n  421053: c7 05 50 93 7b 00 01 00 00 00\tmovl\t$0x1, 0x7b9350\n  42105d: 8b 07                        \tmovl\t(%edi), %eax\n  42105f: 8b cf                        \tmovl\t%edi, %ecx\n  421061: ff 50 08                     \tcalll\t*0x8(%eax)\n  421064: 8b c5                        \tmovl\t%ebp, %eax\n  421066: 0f af c6                     \timull\t%esi, %eax\n  421069: 8d 3c 40                     \tleal\t(%eax,%eax,2), %edi\n  42106c: 57                           \tpushl\t%edi\n  42106d: c7 05 50 93 7b 00 00 00 00 00\tmovl\t$0x0, 0x7b9350",
+    "stderr": "",
+    "success": true,
+    "tool": "C:\\Program Files\\LLVM\\bin\\llvm-objdump.exe",
+    "total_lines": 61
+  },
+  "summary": "objdump disassemble: 61 lines of output.",
+  "confidence": "observed",
+  "authority": "outside-service",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "raw_tool_output",
+      "message": "This is the external tool's own text; its format can change between versions and is not checked by Craft Anything."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 61,
+    "total": 61
+  },
+  "locations": [],
+  "links": []
+}

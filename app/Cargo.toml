@@ -1,0 +1,23 @@
+[package]
+name = "kotor-widescreen"
+version = "0.1.0"
+edition = "2024"
+description = "Widescreen and any-resolution patcher for Star Wars: Knights of the Old Republic (swkotor.exe v1.03)"
+
+[[bin]]
+name = "kotor-widescreen"
+path = "src/main.rs"
+
+[dependencies]
+eframe = "0.37"
+image = { version = "0.25", default-features = false, features = ["png"] }
+sha2 = "0.10"
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", features = ["Win32_Foundation", "Win32_Graphics_Gdi", "Win32_System_Diagnostics_ToolHelp", "Win32_System_Registry", "Win32_System_SystemInformation", "Win32_System_LibraryLoader"] }
+
+[target.'cfg(target_os = "macos")'.dependencies]
+winit = "0.30"
+
+[profile.release]
+opt-level = 2

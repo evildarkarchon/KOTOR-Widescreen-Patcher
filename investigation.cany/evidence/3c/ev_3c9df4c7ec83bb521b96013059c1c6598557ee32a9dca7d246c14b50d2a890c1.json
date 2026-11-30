@@ -1,0 +1,56 @@
+{
+  "id": "ev_3c9df4c7ec83bb521b96013059c1c6598557ee32a9dca7d246c14b50d2a890c1",
+  "subject": {
+    "kind": "pe",
+    "sha256": "c15ad75714620106477695484a8364bb55ef794c54682e15f715533f4466472d",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_objdump_run",
+  "params": {
+    "limit": 2000,
+    "offset": 0,
+    "operation": "disassemble",
+    "path": null,
+    "start_address": "0x45f2a0",
+    "stop_address": "0x45f320"
+  },
+  "result": {
+    "arguments": [
+      "-d",
+      "--start-address=0x45f2a0",
+      "--stop-address=0x45f320",
+      "E:\\Games\\GOG\\Star Wars - KotOR\\swkotor.exe"
+    ],
+    "duration_ms": 32,
+    "exit_code": 0,
+    "limit": 2000,
+    "offset": 0,
+    "output": "\nE:\\Games\\GOG\\Star Wars - KotOR\\swkotor.exe:\tfile format coff-i386\n\nDisassembly of section .text:\n\n00401000 <.text>:\n  45f2a0: 83 ec 18                     \tsubl\t$0x18, %esp\n  45f2a3: 8b 54 24 1c                  \tmovl\t0x1c(%esp), %edx\n  45f2a7: 53                           \tpushl\t%ebx\n  45f2a8: 8b 5c 24 2c                  \tmovl\t0x2c(%esp), %ebx\n  45f2ac: 55                           \tpushl\t%ebp\n  45f2ad: 8b 6c 24 28                  \tmovl\t0x28(%esp), %ebp\n  45f2b1: 33 c0                        \txorl\t%eax, %eax\n  45f2b3: 56                           \tpushl\t%esi\n  45f2b4: 8b 74 24 30                  \tmovl\t0x30(%esp), %esi\n  45f2b8: 57                           \tpushl\t%edi\n  45f2b9: 8a cb                        \tmovb\t%bl, %cl\n  45f2bb: c0 e1 03                     \tshlb\t$0x3, %cl\n  45f2be: 68 a4 d8 73 00               \tpushl\t$0x73d8a4               # imm = 0x73D8A4\n  45f2c3: 52                           \tpushl\t%edx\n  45f2c4: 88 44 24 1c                  \tmovb\t%al, 0x1c(%esp)\n  45f2c8: 88 44 24 1d                  \tmovb\t%al, 0x1d(%esp)\n  45f2cc: c6 44 24 1e 02               \tmovb\t$0x2, 0x1e(%esp)\n  45f2d1: 88 44 24 1f                  \tmovb\t%al, 0x1f(%esp)\n  45f2d5: 88 44 24 20                  \tmovb\t%al, 0x20(%esp)\n  45f2d9: 88 44 24 21                  \tmovb\t%al, 0x21(%esp)\n  45f2dd: 88 44 24 22                  \tmovb\t%al, 0x22(%esp)\n  45f2e1: 88 44 24 23                  \tmovb\t%al, 0x23(%esp)\n  45f2e5: 66 89 44 24 24               \tmovw\t%ax, 0x24(%esp)\n  45f2ea: 66 89 44 24 26               \tmovw\t%ax, 0x26(%esp)\n  45f2ef: 66 89 6c 24 28               \tmovw\t%bp, 0x28(%esp)\n  45f2f4: 66 89 74 24 2a               \tmovw\t%si, 0x2a(%esp)\n  45f2f9: 88 4c 24 2c                  \tmovb\t%cl, 0x2c(%esp)\n  45f2fd: 88 44 24 2d                  \tmovb\t%al, 0x2d(%esp)\n  45f301: e8 97 ba 29 00               \tcalll\t0x6fad9d <.text+0x2f9d9d>\n  45f306: 50                           \tpushl\t%eax\n  45f307: 6a 01                        \tpushl\t$0x1\n  45f309: 89 44 24 20                  \tmovl\t%eax, 0x20(%esp)\n  45f30d: 8d 44 24 24                  \tleal\t0x24(%esp), %eax\n  45f311: 6a 12                        \tpushl\t$0x12\n  45f313: 50                           \tpushl\t%eax\n  45f314: e8 0e b8 29 00               \tcalll\t0x6fab27 <.text+0x2f9b27>\n  45f319: 0f af ee                     \timull\t%esi, %ebp\n  45f31c: 0f af eb                     \timull\t%ebx, %ebp\n  45f31f: 55                           \tpushl\t%ebp",
+    "stderr": "",
+    "success": true,
+    "tool": "C:\\Program Files\\LLVM\\bin\\llvm-objdump.exe",
+    "total_lines": 45
+  },
+  "summary": "objdump disassemble: 45 lines of output.",
+  "confidence": "observed",
+  "authority": "outside-service",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "raw_tool_output",
+      "message": "This is the external tool's own text; its format can change between versions and is not checked by Craft Anything."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 45,
+    "total": 45
+  },
+  "locations": [],
+  "links": []
+}

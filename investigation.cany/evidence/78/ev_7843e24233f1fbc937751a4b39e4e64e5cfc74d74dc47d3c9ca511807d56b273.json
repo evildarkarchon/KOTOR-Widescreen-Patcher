@@ -1,0 +1,54 @@
+{
+  "id": "ev_7843e24233f1fbc937751a4b39e4e64e5cfc74d74dc47d3c9ca511807d56b273",
+  "subject": {
+    "kind": "pe",
+    "sha256": "9c10e0450a6eeca417e036e3cde7474fed1f0a92aab018446d156944dea91435",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_xrefs_list",
+  "params": {
+    "address": "0x68c529",
+    "limit": 200,
+    "offset": 0
+  },
+  "result": {
+    "address": "0x68c529",
+    "name": null,
+    "references_from": [],
+    "references_to": [
+      {
+        "from": "0x68c4f7",
+        "function": "sub_68c100",
+        "kind": "jump"
+      }
+    ],
+    "total_to": 1
+  },
+  "summary": "0x68c529 is referenced from 1 places and refers to 0.",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "static_references",
+      "message": "references made through computed pointers at run time are not seen"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x68c529"
+    }
+  ],
+  "links": []
+}

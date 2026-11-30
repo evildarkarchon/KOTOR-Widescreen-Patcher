@@ -1,0 +1,198 @@
+{
+  "id": "ev_383831e2f42e66a22729de4256e1e023cd1852b0b45b664b382cf3da3a7173ce",
+  "subject": {
+    "kind": "pe",
+    "sha256": "c15ad75714620106477695484a8364bb55ef794c54682e15f715533f4466472d",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_strings_find",
+  "params": {
+    "case_sensitive": false,
+    "limit": 200,
+    "mode": "regex",
+    "offset": 0,
+    "pattern": "screenshot|scrnshot|\\.tga|\\.bmp"
+  },
+  "result": {
+    "matches": [
+      {
+        "address": "0x73ee18",
+        "references": [
+          {
+            "from": "0x420fac",
+            "function": "sub_420f20"
+          },
+          {
+            "from": "0x421235",
+            "function": "sub_4211a0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "snap%d.tga"
+      },
+      {
+        "address": "0x73ee24",
+        "references": [
+          {
+            "from": "0x420f6a",
+            "function": "sub_420f20"
+          },
+          {
+            "from": "0x420f89",
+            "function": "sub_420f20"
+          },
+          {
+            "from": "0x4211f3",
+            "function": "sub_4211a0"
+          },
+          {
+            "from": "0x421218",
+            "function": "sub_4211a0"
+          }
+        ],
+        "section": ".rdata",
+        "text": ".tga"
+      },
+      {
+        "address": "0x741bd0",
+        "references": [],
+        "section": ".rdata",
+        "text": "%s.tga"
+      },
+      {
+        "address": "0x7430d4",
+        "references": [
+          {
+            "from": "0x47b921",
+            "function": "sub_47b8f0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Invalid bumpmap: %s.tga"
+      },
+      {
+        "address": "0x745568",
+        "references": [
+          {
+            "from": "0x4b892a",
+            "function": "sub_4b8300"
+          },
+          {
+            "from": "0x6c9440",
+            "function": "sub_6c8e50"
+          }
+        ],
+        "section": ".rdata",
+        "text": "SCREENSHOT"
+      },
+      {
+        "address": "0x74fb00",
+        "references": [
+          {
+            "from": "0x61ba3b",
+            "function": "sub_5edf70"
+          },
+          {
+            "from": "0x61f67f",
+            "function": "sub_61dbe0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "GUIsInScreenShot"
+      },
+      {
+        "address": "0x74fb14",
+        "references": [
+          {
+            "from": "0x61b9a4",
+            "function": "sub_5edf70"
+          },
+          {
+            "from": "0x61f5ed",
+            "function": "sub_61dbe0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "EnableScreenShot"
+      },
+      {
+        "address": "0x74fbec",
+        "references": [
+          {
+            "from": "0x6215ab",
+            "function": "sub_621210"
+          }
+        ],
+        "section": ".rdata",
+        "text": "KotOR%04i%c.tga"
+      },
+      {
+        "address": "0x74fbfc",
+        "references": [
+          {
+            "from": "0x62156c",
+            "function": "sub_621210"
+          }
+        ],
+        "section": ".rdata",
+        "text": "KotOR%04i.tga"
+      },
+      {
+        "address": "0x74fc0c",
+        "references": [
+          {
+            "from": "0x62279b",
+            "function": "sub_6224e0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "NWN%04i%c.tga"
+      },
+      {
+        "address": "0x74fc1c",
+        "references": [
+          {
+            "from": "0x62275c",
+            "function": "sub_6224e0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "NWN%04i.tga"
+      },
+      {
+        "address": "0x757848",
+        "references": [
+          {
+            "from": "0x6cc7bb",
+            "function": "sub_6cc680"
+          }
+        ],
+        "section": ".rdata",
+        "text": "LBL_SCREENSHOT"
+      }
+    ],
+    "total": 12
+  },
+  "summary": "12 strings match \"screenshot|scrnshot|\\.tga|\\.bmp\".",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "data_sections_only",
+      "message": "only strings stored in the file are searched (absence is not proof)"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 12,
+    "total": 12
+  },
+  "locations": [],
+  "links": []
+}

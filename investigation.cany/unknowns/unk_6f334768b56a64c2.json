@@ -1,0 +1,16 @@
+{
+  "id": "unk_6f334768b56a64c2",
+  "revision": 1,
+  "question": "Do the old-game-safe NVIDIA settings (threaded optimization off, native present method) stop the nvoglv32.dll crashes at 0x0089cd2c?",
+  "severity": "high",
+  "domain": "stability",
+  "status": "open",
+  "probes": [
+    "Press 'Use old-game-safe NVIDIA settings for KotOR', play through dialogue/cutscenes/area loads, then 'Find the game's last crashes'",
+    "If it still crashes, try each setting alone (NVIDIA Control Panel) to see which matters"
+  ],
+  "evidence_for": [
+    "ev_381d3b28d5d7d97a97baed811d8adcdc614868256ea7dbcaa5100c50174ab212"
+  ],
+  "evidence_against": []
+}

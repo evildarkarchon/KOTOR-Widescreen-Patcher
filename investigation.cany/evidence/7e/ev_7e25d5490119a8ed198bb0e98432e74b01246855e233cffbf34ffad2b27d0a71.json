@@ -1,0 +1,178 @@
+{
+  "id": "ev_7e25d5490119a8ed198bb0e98432e74b01246855e233cffbf34ffad2b27d0a71",
+  "subject": {
+    "kind": "pe",
+    "sha256": "9c10e0450a6eeca417e036e3cde7474fed1f0a92aab018446d156944dea91435",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_strings_find",
+  "params": {
+    "case_sensitive": false,
+    "limit": 200,
+    "mode": "literal",
+    "offset": 0,
+    "pattern": "Graphics Options"
+  },
+  "result": {
+    "matches": [
+      {
+        "address": "0x73d6ac",
+        "references": [
+          {
+            "from": "0x403955",
+            "function": "sub_403800"
+          },
+          {
+            "from": "0x403a97",
+            "function": "sub_403800"
+          },
+          {
+            "from": "0x5f0d33",
+            "function": "sub_5f0ce0"
+          },
+          {
+            "from": "0x5f0dc4",
+            "function": "sub_5f0ce0"
+          },
+          {
+            "from": "0x5f0e57",
+            "function": "sub_5f0ce0"
+          },
+          {
+            "from": "0x5f0f05",
+            "function": "sub_5f0ce0"
+          },
+          {
+            "from": "0x5f1e0a",
+            "function": "sub_5f1c20"
+          },
+          {
+            "from": "0x5f1eca",
+            "function": "sub_5f1c20"
+          },
+          {
+            "from": "0x5f86b9",
+            "function": "sub_5ed860"
+          },
+          {
+            "from": "0x5f8daf",
+            "function": "sub_5ed860"
+          },
+          {
+            "from": "0x5f8e52",
+            "function": "sub_5ed860"
+          },
+          {
+            "from": "0x5f8f05",
+            "function": "sub_5ed860"
+          },
+          {
+            "from": "0x5f9072",
+            "function": "sub_5ed860"
+          },
+          {
+            "from": "0x5f9129",
+            "function": "sub_5ed860"
+          },
+          {
+            "from": "0x5f91e0",
+            "function": "sub_5ed860"
+          },
+          {
+            "from": "0x61c6d1",
+            "function": "sub_5edf70"
+          },
+          {
+            "from": "0x61c766",
+            "function": "sub_5edf70"
+          },
+          {
+            "from": "0x61c7fb",
+            "function": "sub_5edf70"
+          },
+          {
+            "from": "0x61c890",
+            "function": "sub_5edf70"
+          },
+          {
+            "from": "0x61c926",
+            "function": "sub_5edf70"
+          },
+          {
+            "from": "0x61c9bc",
+            "function": "sub_5edf70"
+          },
+          {
+            "from": "0x61ca51",
+            "function": "sub_5edf70"
+          },
+          {
+            "from": "0x61caeb",
+            "function": "sub_5edf70"
+          },
+          {
+            "from": "0x61cb7b",
+            "function": "sub_5edf70"
+          },
+          {
+            "from": "0x61ea26",
+            "function": "sub_61dbe0"
+          },
+          {
+            "from": "0x61eab7",
+            "function": "sub_61dbe0"
+          },
+          {
+            "from": "0x61eb58",
+            "function": "sub_61dbe0"
+          },
+          {
+            "from": "0x61ebef",
+            "function": "sub_61dbe0"
+          },
+          {
+            "from": "0x61ec90",
+            "function": "sub_61dbe0"
+          },
+          {
+            "from": "0x61ed31",
+            "function": "sub_61dbe0"
+          },
+          {
+            "from": "0x61edd9",
+            "function": "sub_61dbe0"
+          },
+          {
+            "from": "0x61ee6f",
+            "function": "sub_61dbe0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Graphics Options"
+      }
+    ],
+    "total": 1
+  },
+  "summary": "1 strings match \"Graphics Options\".",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "data_sections_only",
+      "message": "only strings stored in the file are searched (absence is not proof)"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [],
+  "links": []
+}

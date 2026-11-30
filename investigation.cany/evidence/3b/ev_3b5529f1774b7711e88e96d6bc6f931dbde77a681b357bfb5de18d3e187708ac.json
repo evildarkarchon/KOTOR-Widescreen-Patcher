@@ -1,0 +1,45 @@
+{
+  "id": "ev_3b5529f1774b7711e88e96d6bc6f931dbde77a681b357bfb5de18d3e187708ac",
+  "subject": {
+    "kind": "pe",
+    "sha256": "c15ad75714620106477695484a8364bb55ef794c54682e15f715533f4466472d",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_function_pseudocode",
+  "params": {
+    "function": "0x580340"
+  },
+  "result": {
+    "engine": "ghidra",
+    "entry": "0x580340",
+    "function": "FUN_00580340",
+    "pseudo_code": "\r\nvoid FUN_00580340(void)\r\n\r\n{\r\n  undefined8 uVar1;\r\n  LARGE_INTEGER local_10;\r\n  LARGE_INTEGER local_8;\r\n  \r\n  if ((DAT_00832850 & 1) == 0) {\r\n    DAT_00832850 = DAT_00832850 | 1;\r\n    QueryPerformanceFrequency(&local_10);\r\n    DAT_00832848 = local_10.s.LowPart;\r\n    DAT_0083284c = local_10.s.HighPart;\r\n  }\r\n  QueryPerformanceCounter(&local_8);\r\n  uVar1 = __allmul(local_8.s.LowPart,local_8.s.HighPart,1000000,0);\r\n  __alldiv(uVar1,DAT_00832848,DAT_0083284c);\r\n  return;\r\n}\r\n\r\n",
+    "signature": "void FUN_00580340(void);"
+  },
+  "summary": "Pseudo-C for FUN_00580340 from the Deep engine (20 lines).",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "ghidra",
+    "engine_version": "12.1.4",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "deep_engine",
+      "message": "the pseudo-C comes from the external Deep engine (Ghidra), not the original source"
+    }
+  ],
+  "coverage": {
+    "status": "unknown"
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x580340"
+    }
+  ],
+  "links": [],
+  "carries_target_content": true
+}

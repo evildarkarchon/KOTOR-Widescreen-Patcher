@@ -1,0 +1,56 @@
+{
+  "id": "ev_4d22ce0b86055bca7c7dfe612666d3e53c3e0ca868300f1f24bab3f25082d35f",
+  "subject": {
+    "kind": "pe",
+    "sha256": "9c10e0450a6eeca417e036e3cde7474fed1f0a92aab018446d156944dea91435",
+    "name": "swkotor.exe.widescreen-backup"
+  },
+  "operation": "native_objdump_run",
+  "params": {
+    "limit": 2000,
+    "offset": 0,
+    "operation": "disassemble",
+    "path": "E:\\Games\\GOG\\Star Wars - KotOR\\swkotor.exe.widescreen-backup",
+    "start_address": "0x403ebf",
+    "stop_address": "0x403f14"
+  },
+  "result": {
+    "arguments": [
+      "-d",
+      "--start-address=0x403ebf",
+      "--stop-address=0x403f14",
+      "E:\\Games\\GOG\\Star Wars - KotOR\\swkotor.exe.widescreen-backup"
+    ],
+    "duration_ms": 31,
+    "exit_code": 0,
+    "limit": 2000,
+    "offset": 0,
+    "output": "\nE:\\Games\\GOG\\Star Wars - KotOR\\swkotor.exe.widescreen-backup:\tfile format coff-i386\n\nDisassembly of section .text:\n\n00401000 <.text>:\n  403ebf: 80 3d f8 d1 78 00 20         \tcmpb\t$0x20, 0x78d1f8\n  403ec6: 75 09                        \tjne\t0x403ed1 <.text+0x2ed1>\n  403ec8: 5e                           \tpopl\t%esi\n  403ec9: 83 c4 04                     \taddl\t$0x4, %esp\n  403ecc: e9 2f df ff ff               \tjmp\t0x401e00 <.text+0xe00>\n  403ed1: a1 fc 39 7a 00               \tmovl\t0x7a39fc, %eax\n  403ed6: 8b 48 04                     \tmovl\t0x4(%eax), %ecx\n  403ed9: e8 22 98 1e 00               \tcalll\t0x5ed700 <.text+0x1ec700>\n  403ede: 0f b6 48 44                  \tmovzbl\t0x44(%eax), %ecx\n  403ee2: 51                           \tpushl\t%ecx\n  403ee3: e8 08 b4 04 00               \tcalll\t0x44f2f0 <.text+0x4e2f0>\n  403ee8: 8b 15 bc 3c 7a 00            \tmovl\t0x7a3cbc, %edx\n  403eee: 8b 0d f4 d1 78 00            \tmovl\t0x78d1f4, %ecx\n  403ef4: 33 c0                        \txorl\t%eax, %eax\n  403ef6: a0 f8 d1 78 00               \tmovb\t0x78d1f8, %al\n  403efb: 6a 00                        \tpushl\t$0x0\n  403efd: 52                           \tpushl\t%edx\n  403efe: 8b 15 f0 d1 78 00            \tmovl\t0x78d1f0, %edx\n  403f04: 50                           \tpushl\t%eax\n  403f05: 51                           \tpushl\t%ecx\n  403f06: 52                           \tpushl\t%edx\n  403f07: e8 f4 f8 ff ff               \tcalll\t0x403800 <.text+0x2800>\n  403f0c: 83 c4 18                     \taddl\t$0x18, %esp\n  403f0f: 5e                           \tpopl\t%esi\n  403f10: 59                           \tpopl\t%ecx\n  403f11: c3                           \tretl\n  403f12: 90                           \tnop\n  403f13: 90                           \tnop",
+    "stderr": "",
+    "success": true,
+    "tool": "C:\\Program Files\\LLVM\\bin\\llvm-objdump.exe",
+    "total_lines": 34
+  },
+  "summary": "objdump disassemble: 34 lines of output.",
+  "confidence": "observed",
+  "authority": "outside-service",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "raw_tool_output",
+      "message": "This is the external tool's own text; its format can change between versions and is not checked by Craft Anything."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 34,
+    "total": 34
+  },
+  "locations": [],
+  "links": []
+}

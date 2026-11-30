@@ -1,0 +1,56 @@
+{
+  "id": "ev_b772b245f67677aba024caeac31b6b0a1be685606a17e40ae7517226ef1cdeb3",
+  "subject": {
+    "kind": "pe",
+    "sha256": "c15ad75714620106477695484a8364bb55ef794c54682e15f715533f4466472d",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_objdump_run",
+  "params": {
+    "limit": 2000,
+    "offset": 0,
+    "operation": "disassemble",
+    "path": null,
+    "start_address": "0x6f2820",
+    "stop_address": "0x6f28c0"
+  },
+  "result": {
+    "arguments": [
+      "-d",
+      "--start-address=0x6f2820",
+      "--stop-address=0x6f28c0",
+      "E:\\Games\\GOG\\Star Wars - KotOR\\swkotor.exe"
+    ],
+    "duration_ms": 31,
+    "exit_code": 0,
+    "limit": 2000,
+    "offset": 0,
+    "output": "\nE:\\Games\\GOG\\Star Wars - KotOR\\swkotor.exe:\tfile format coff-i386\n\nDisassembly of section .text:\n\n00401000 <.text>:\n  6f2820: 83 e0 fb                     \tandl\t$-0x5, %eax\n  6f2823: 6a 27                        \tpushl\t$0x27\n  6f2825: 89 41 44                     \tmovl\t%eax, 0x44(%ecx)\n  6f2828: e8 f3 82 d2 ff               \tcalll\t0x41ab20 <.text+0x19b20>\n  6f282d: 8b 86 b4 14 00 00            \tmovl\t0x14b4(%esi), %eax\n  6f2833: 8d 8e 70 14 00 00            \tleal\t0x1470(%esi), %ecx\n  6f2839: 68 c0 4b 62 00               \tpushl\t$0x624bc0               # imm = 0x624BC0\n  6f283e: 56                           \tpushl\t%esi\n  6f283f: 83 e0 fb                     \tandl\t$-0x5, %eax\n  6f2842: 6a 27                        \tpushl\t$0x27\n  6f2844: 89 41 44                     \tmovl\t%eax, 0x44(%ecx)\n  6f2847: e8 d4 82 d2 ff               \tcalll\t0x41ab20 <.text+0x19b20>\n  6f284c: 8b 86 78 16 00 00            \tmovl\t0x1678(%esi), %eax\n  6f2852: 8d 8e 34 16 00 00            \tleal\t0x1634(%esi), %ecx\n  6f2858: 68 a0 4b 62 00               \tpushl\t$0x624ba0               # imm = 0x624BA0\n  6f285d: 56                           \tpushl\t%esi\n  6f285e: 83 e0 fb                     \tandl\t$-0x5, %eax\n  6f2861: 6a 27                        \tpushl\t$0x27\n  6f2863: 89 41 44                     \tmovl\t%eax, 0x44(%ecx)\n  6f2866: e8 b5 82 d2 ff               \tcalll\t0x41ab20 <.text+0x19b20>\n  6f286b: 8b 86 3c 18 00 00            \tmovl\t0x183c(%esi), %eax\n  6f2871: 8d 8e f8 17 00 00            \tleal\t0x17f8(%esi), %ecx\n  6f2877: 68 b0 4b 62 00               \tpushl\t$0x624bb0               # imm = 0x624BB0\n  6f287c: 56                           \tpushl\t%esi\n  6f287d: 83 e0 fb                     \tandl\t$-0x5, %eax\n  6f2880: 6a 27                        \tpushl\t$0x27\n  6f2882: 89 41 44                     \tmovl\t%eax, 0x44(%ecx)\n  6f2885: e8 96 82 d2 ff               \tcalll\t0x41ab20 <.text+0x19b20>\n  6f288a: 6a 00                        \tpushl\t$0x0\n  6f288c: 57                           \tpushl\t%edi\n  6f288d: 8b ce                        \tmovl\t%esi, %ecx\n  6f288f: e8 9c 7d d1 ff               \tcalll\t0x40a630 <.text+0x9630>\n  6f2894: 8d 4c 24 10                  \tleal\t0x10(%esp), %ecx\n  6f2898: 88 5c 24 4c                  \tmovb\t%bl, 0x4c(%esp)\n  6f289c: e8 7f 33 ef ff               \tcalll\t0x5e5c20 <.text+0x1e4c20>\n  6f28a1: 8b 4c 24 44                  \tmovl\t0x44(%esp), %ecx\n  6f28a5: 5f                           \tpopl\t%edi\n  6f28a6: 8b c6                        \tmovl\t%esi, %eax\n  6f28a8: 5e                           \tpopl\t%esi\n  6f28a9: 64 89 0d 00 00 00 00         \tmovl\t%ecx, %fs:0x0\n  6f28b0: 5b                           \tpopl\t%ebx\n  6f28b1: 8b e5                        \tmovl\t%ebp, %esp\n  6f28b3: 5d                           \tpopl\t%ebp\n  6f28b4: c2 08 00                     \tretl\t$0x8\n  6f28b7: 90                           \tnop\n  6f28b8: 90                           \tnop\n  6f28b9: 90                           \tnop\n  6f28ba: 90                           \tnop\n  6f28bb: 90                           \tnop\n  6f28bc: 90                           \tnop\n  6f28bd: 90                           \tnop\n  6f28be: 90                           \tnop\n  6f28bf: 90                           \tnop",
+    "stderr": "",
+    "success": true,
+    "tool": "C:\\Program Files\\LLVM\\bin\\llvm-objdump.exe",
+    "total_lines": 59
+  },
+  "summary": "objdump disassemble: 59 lines of output.",
+  "confidence": "observed",
+  "authority": "outside-service",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "raw_tool_output",
+      "message": "This is the external tool's own text; its format can change between versions and is not checked by Craft Anything."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 59,
+    "total": 59
+  },
+  "locations": [],
+  "links": []
+}

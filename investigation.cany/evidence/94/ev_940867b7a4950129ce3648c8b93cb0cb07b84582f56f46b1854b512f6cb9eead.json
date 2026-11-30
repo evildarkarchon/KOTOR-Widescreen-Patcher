@@ -1,0 +1,45 @@
+{
+  "id": "ev_940867b7a4950129ce3648c8b93cb0cb07b84582f56f46b1854b512f6cb9eead",
+  "subject": {
+    "kind": "pe",
+    "sha256": "9c10e0450a6eeca417e036e3cde7474fed1f0a92aab018446d156944dea91435",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_function_pseudocode",
+  "params": {
+    "function": "0x40b360"
+  },
+  "result": {
+    "engine": "ghidra",
+    "entry": "0x40b360",
+    "function": "FUN_0040b360",
+    "pseudo_code": "\r\nvoid FUN_0040b360(char *param_1)\r\n\r\n{\r\n  char cVar1;\r\n  char *pcVar2;\r\n  uint uVar3;\r\n  int iVar4;\r\n  char *pcVar5;\r\n  bool bVar6;\r\n  \r\n  iVar4 = 0xc;\r\n  bVar6 = true;\r\n  pcVar2 = \"fnt_console\";\r\n  pcVar5 = param_1;\r\n  do {\r\n    if (iVar4 == 0) break;\r\n    iVar4 = iVar4 + -1;\r\n    bVar6 = *pcVar2 == *pcVar5;\r\n    pcVar2 = pcVar2 + 1;\r\n    pcVar5 = pcVar5 + 1;\r\n  } while (bVar6);\r\n  if (!bVar6) {\r\n    pcVar2 = param_1;\r\n    do {\r\n      cVar1 = *pcVar2;\r\n      pcVar2 = pcVar2 + 1;\r\n    } while (cVar1 != '\\0');\r\n    uVar3 = (int)pcVar2 - (int)(param_1 + 1);\r\n    iVar4 = FUN_005ed700();\r\n    if (*(char *)(iVar4 + 0x80) != '\\x01') {\r\n      if (*(char *)(iVar4 + 0x80) == '\\x02') {\r\n        param_1[uVar3 & 0xff] = 'b';\r\n        (param_1 + (uVar3 & 0xff))[1] = '\\0';\r\n        return;\r\n      }\r\n      if (DAT_0078d1d4 < 0x500) {\r\n        param_1[uVar3 & 0xff] = 'a';\r\n        (param_1 + (uVar3 & 0xff))[1] = '\\0';\r\n        return;\r\n      }\r\n      if (DAT_0078d1d4 < 0x9c4) {\r\n        param_1[uVar3 & 0xff] = 'b';\r\n        (param_1 + (uVar3 & 0xff))[1] = '\\0';\r\n        return;\r\n      }\r\n      param_1[uVar3 & 0xff] = 'b';\r\n      (param_1 + (uVar3 & 0xff))[1] = '\\0';\r\n      return;\r\n    }\r\n    param_1[uVar3 & 0xff] = 'a';\r\n    (param_1 + (uVar3 & 0xff))[1] = '\\0';\r\n  }\r\n  return;\r\n}\r\n\r\n",
+    "signature": "void FUN_0040b360(char *param_1);"
+  },
+  "summary": "Pseudo-C for FUN_0040b360 from the Deep engine (56 lines).",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "ghidra",
+    "engine_version": "12.1.4",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "deep_engine",
+      "message": "the pseudo-C comes from the external Deep engine (Ghidra), not the original source"
+    }
+  ],
+  "coverage": {
+    "status": "unknown"
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x40b360"
+    }
+  ],
+  "links": [],
+  "carries_target_content": true
+}

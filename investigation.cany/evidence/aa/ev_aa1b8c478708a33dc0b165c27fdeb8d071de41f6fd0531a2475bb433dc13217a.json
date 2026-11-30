@@ -1,0 +1,73 @@
+{
+  "id": "ev_aa1b8c478708a33dc0b165c27fdeb8d071de41f6fd0531a2475bb433dc13217a",
+  "subject": {
+    "kind": "pe",
+    "sha256": "c15ad75714620106477695484a8364bb55ef794c54682e15f715533f4466472d",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_strings_find",
+  "params": {
+    "case_sensitive": false,
+    "limit": 200,
+    "mode": "regex",
+    "offset": 0,
+    "pattern": "Mouse Look|MouseLook|Mouse Sensitivity"
+  },
+  "result": {
+    "matches": [
+      {
+        "address": "0x74fab8",
+        "references": [
+          {
+            "from": "0x61bd31",
+            "function": "sub_5edf70"
+          },
+          {
+            "from": "0x61e008",
+            "function": "sub_61dbe0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Mouse Sensitivity"
+      },
+      {
+        "address": "0x74faf4",
+        "references": [
+          {
+            "from": "0x61bb6e",
+            "function": "sub_5edf70"
+          },
+          {
+            "from": "0x61dd77",
+            "function": "sub_61dbe0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Mouse Look"
+      }
+    ],
+    "total": 2
+  },
+  "summary": "2 strings match \"Mouse Look|MouseLook|Mouse Sensitivity\".",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "data_sections_only",
+      "message": "only strings stored in the file are searched (absence is not proof)"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 2,
+    "total": 2
+  },
+  "locations": [],
+  "links": []
+}

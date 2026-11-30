@@ -1,0 +1,45 @@
+{
+  "id": "ev_c85ccd586ef17d67de2ccd22a24380d7b64c7424c0bfab2de6ae8b047a4e2bce",
+  "subject": {
+    "kind": "pe",
+    "sha256": "c15ad75714620106477695484a8364bb55ef794c54682e15f715533f4466472d",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_function_pseudocode",
+  "params": {
+    "function": "0x61f880"
+  },
+  "result": {
+    "engine": "ghidra",
+    "entry": "0x61f880",
+    "function": "FUN_0061f880",
+    "pseudo_code": "\r\nvoid __thiscall FUN_0061f880(int param_1,int param_2)\r\n\r\n{\r\n  int iVar1;\r\n  uint uVar2;\r\n  \r\n  DAT_008338f4 = 1;\r\n  if (DAT_007a39e4 != 0) {\r\n    FUN_005df5b0(1);\r\n  }\r\n  iVar1 = *(int *)(param_1 + 0x274);\r\n  if (iVar1 != 0) {\r\n    FUN_0040a270(*(undefined4 *)(iVar1 + 0x38),*(uint *)(iVar1 + 0x1c) >> 2 & 1,1);\r\n  }\r\n  uVar2 = DAT_008338f0;\r\n  iVar1 = FUN_005ed700();\r\n  if ((((*(byte *)(iVar1 + 8) & 2) != 0) && (*(int *)(param_1 + 0x9c) != 2)) &&\r\n     (*(int *)(param_1 + 0x9c) != 3)) {\r\n    uVar2 = (uint)(uVar2 == 0);\r\n  }\r\n  if (((uVar2 == 0) && (*(int *)(param_1 + 0x9c) != 4)) ||\r\n     ((*(int *)(param_1 + 0x9c) == 2 || (*(int *)(param_1 + 0x9c) == 3)))) {\r\n    if (param_2 == 0) {\r\n      *(undefined4 *)(param_1 + 0x2b8) = *(undefined4 *)(param_1 + 0x2b4);\r\n    }\r\n    FUN_0040c570(param_2);\r\n  }\r\n  return;\r\n}\r\n\r\n",
+    "signature": "void __thiscall FUN_0061f880(int param_1,int param_2);"
+  },
+  "summary": "Pseudo-C for FUN_0061f880 from the Deep engine (31 lines).",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "ghidra",
+    "engine_version": "12.1.4",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "deep_engine",
+      "message": "the pseudo-C comes from the external Deep engine (Ghidra), not the original source"
+    }
+  ],
+  "coverage": {
+    "status": "unknown"
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x61f880"
+    }
+  ],
+  "links": [],
+  "carries_target_content": true
+}

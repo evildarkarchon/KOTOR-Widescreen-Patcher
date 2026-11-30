@@ -1,0 +1,56 @@
+{
+  "id": "ev_04720a97d9d433bbec6373368ffbbeb8ca807b73754d604b6cca71f31155d16c",
+  "subject": {
+    "kind": "pe",
+    "sha256": "c15ad75714620106477695484a8364bb55ef794c54682e15f715533f4466472d",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_objdump_run",
+  "params": {
+    "limit": 2000,
+    "offset": 0,
+    "operation": "disassemble",
+    "path": null,
+    "start_address": "0x5e3f60",
+    "stop_address": "0x5e4060"
+  },
+  "result": {
+    "arguments": [
+      "-d",
+      "--start-address=0x5e3f60",
+      "--stop-address=0x5e4060",
+      "E:\\Games\\GOG\\Star Wars - KotOR\\swkotor.exe"
+    ],
+    "duration_ms": 31,
+    "exit_code": 0,
+    "limit": 2000,
+    "offset": 0,
+    "output": "\nE:\\Games\\GOG\\Star Wars - KotOR\\swkotor.exe:\tfile format coff-i386\n\nDisassembly of section .text:\n\n00401000 <.text>:\n  5e3f60: c2 08 00                     \tretl\t$0x8\n  5e3f63: 5f                           \tpopl\t%edi\n  5e3f64: 89 5e 28                     \tmovl\t%ebx, 0x28(%esi)\n  5e3f67: 89 5e 2c                     \tmovl\t%ebx, 0x2c(%esi)\n  5e3f6a: 89 5e 30                     \tmovl\t%ebx, 0x30(%esi)\n  5e3f6d: 89 5e 18                     \tmovl\t%ebx, 0x18(%esi)\n  5e3f70: c7 06 01 00 00 00            \tmovl\t$0x1, (%esi)\n  5e3f76: 8b c6                        \tmovl\t%esi, %eax\n  5e3f78: 5e                           \tpopl\t%esi\n  5e3f79: 5d                           \tpopl\t%ebp\n  5e3f7a: 89 1d a0 28 83 00            \tmovl\t%ebx, 0x8328a0\n  5e3f80: 5b                           \tpopl\t%ebx\n  5e3f81: 83 c4 14                     \taddl\t$0x14, %esp\n  5e3f84: c2 08 00                     \tretl\t$0x8\n  5e3f87: 90                           \tnop\n  5e3f88: 90                           \tnop\n  5e3f89: 90                           \tnop\n  5e3f8a: 90                           \tnop\n  5e3f8b: 90                           \tnop\n  5e3f8c: 90                           \tnop\n  5e3f8d: 90                           \tnop\n  5e3f8e: 90                           \tnop\n  5e3f8f: 90                           \tnop\n  5e3f90: e9 2b fe ff ff               \tjmp\t0x5e3dc0 <.text+0x1e2dc0>\n  5e3f95: 90                           \tnop\n  5e3f96: 90                           \tnop\n  5e3f97: 90                           \tnop\n  5e3f98: 90                           \tnop\n  5e3f99: 90                           \tnop\n  5e3f9a: 90                           \tnop\n  5e3f9b: 90                           \tnop\n  5e3f9c: 90                           \tnop\n  5e3f9d: 90                           \tnop\n  5e3f9e: 90                           \tnop\n  5e3f9f: 90                           \tnop\n  5e3fa0: 83 ec 14                     \tsubl\t$0x14, %esp\n  5e3fa3: 56                           \tpushl\t%esi\n  5e3fa4: 57                           \tpushl\t%edi\n  5e3fa5: 8b f9                        \tmovl\t%ecx, %edi\n  5e3fa7: 8b 47 1c                     \tmovl\t0x1c(%edi), %eax\n  5e3faa: 8b 08                        \tmovl\t(%eax), %ecx\n  5e3fac: 6a 00                        \tpushl\t$0x0\n  5e3fae: 8d 77 24                     \tleal\t0x24(%edi), %esi\n  5e3fb1: 56                           \tpushl\t%esi\n  5e3fb2: 68 a4 d6 74 00               \tpushl\t$0x74d6a4               # imm = 0x74D6A4\n  5e3fb7: 50                           \tpushl\t%eax\n  5e3fb8: ff 51 0c                     \tcalll\t*0xc(%ecx)\n  5e3fbb: 85 c0                        \ttestl\t%eax, %eax\n  5e3fbd: 75 59                        \tjne\t0x5e4018 <.text+0x1e3018>\n  5e3fbf: 8b 06                        \tmovl\t(%esi), %eax\n  5e3fc1: 8b 10                        \tmovl\t(%eax), %edx\n  5e3fc3: 68 04 db 74 00               \tpushl\t$0x74db04               # imm = 0x74DB04\n  5e3fc8: 50                           \tpushl\t%eax\n  5e3fc9: ff 52 2c                     \tcalll\t*0x2c(%edx)\n  5e3fcc: 85 c0                        \ttestl\t%eax, %eax\n  5e3fce: 75 48                        \tjne\t0x5e4018 <.text+0x1e3018>\n  5e3fd0: 8b 15 d8 39 7a 00            \tmovl\t0x7a39d8, %edx\n  5e3fd6: 8b 06                        \tmovl\t(%esi), %eax\n  5e3fd8: 8b 08                        \tmovl\t(%eax), %ecx\n  5e3fda: 6a 0a                        \tpushl\t$0xa\n  5e3fdc: 52                           \tpushl\t%edx\n  5e3fdd: 50                           \tpushl\t%eax\n  5e3fde: ff 51 34                     \tcalll\t*0x34(%ecx)\n  5e3fe1: 85 c0                        \ttestl\t%eax, %eax\n  5e3fe3: 75 33                        \tjne\t0x5e4018 <.text+0x1e3018>\n  5e3fe5: 8d 54 24 08                  \tleal\t0x8(%esp), %edx\n  5e3fe9: 52                           \tpushl\t%edx\n  5e3fea: 89 44 24 14                  \tmovl\t%eax, 0x14(%esp)\n  5e3fee: 89 44 24 18                  \tmovl\t%eax, 0x18(%esp)\n  5e3ff2: 8b 06                        \tmovl\t(%esi), %eax\n  5e3ff4: 6a 01                        \tpushl\t$0x1\n  5e3ff6: c7 44 24 10 14 00 00 00      \tmovl\t$0x14, 0x10(%esp)\n  5e3ffe: c7 44 24 14 10 00 00 00      \tmovl\t$0x10, 0x14(%esp)\n  5e4006: c7 44 24 20 00 01 00 00      \tmovl\t$0x100, 0x20(%esp)      # imm = 0x100\n  5e400e: 8b 08                        \tmovl\t(%eax), %ecx\n  5e4010: 50                           \tpushl\t%eax\n  5e4011: ff 51 18                     \tcalll\t*0x18(%ecx)\n  5e4014: 85 c0                        \ttestl\t%eax, %eax\n  5e4016: 74 0f                        \tje\t0x5e4027 <.text+0x1e3027>\n  5e4018: 8b cf                        \tmovl\t%edi, %ecx\n  5e401a: e8 a1 fd ff ff               \tcalll\t0x5e3dc0 <.text+0x1e2dc0>\n  5e401f: 5f                           \tpopl\t%edi\n  5e4020: 33 c0                        \txorl\t%eax, %eax\n  5e4022: 5e                           \tpopl\t%esi\n  5e4023: 83 c4 14                     \taddl\t$0x14, %esp\n  5e4026: c3                           \tretl\n  5e4027: 8b 36                        \tmovl\t(%esi), %esi\n  5e4029: 8b 06                        \tmovl\t(%esi), %eax\n  5e402b: 56                           \tpushl\t%esi\n  5e402c: ff 50 1c                     \tcalll\t*0x1c(%eax)\n  5e402f: 85 c0                        \ttestl\t%eax, %eax\n  5e4031: 74 07                        \tje\t0x5e403a <.text+0x1e303a>\n  5e4033: 8b cf                        \tmovl\t%edi, %ecx\n  5e4035: e8 86 fd ff ff               \tcalll\t0x5e3dc0 <.text+0x1e2dc0>\n  5e403a: 5f                           \tpopl\t%edi\n  5e403b: b8 01 00 00 00               \tmovl\t$0x1, %eax\n  5e4040: 5e                           \tpopl\t%esi\n  5e4041: 83 c4 14                     \taddl\t$0x14, %esp\n  5e4044: c3                           \tretl\n  5e4045: 90                           \tnop\n  5e4046: 90                           \tnop\n  5e4047: 90                           \tnop\n  5e4048: 90                           \tnop\n  5e4049: 90                           \tnop\n  5e404a: 90                           \tnop\n  5e404b: 90                           \tnop\n  5e404c: 90                           \tnop\n  5e404d: 90                           \tnop\n  5e404e: 90                           \tnop\n  5e404f: 90                           \tnop\n  5e4050: 56                           \tpushl\t%esi\n  5e4051: 8b f1                        \tmovl\t%ecx, %esi\n  5e4053: 8b 46 24                     \tmovl\t0x24(%esi), %eax\n  5e4056: 85 c0                        \ttestl\t%eax, %eax\n  5e4058: 75 05                        \tjne\t0x5e405f <.text+0x1e305f>\n  5e405a: e8 41 ff ff ff               \tcalll\t0x5e3fa0 <.text+0x1e2fa0>\n  5e405f: 8b 46 24                     \tmovl\t0x24(%esi), %eax",
+    "stderr": "",
+    "success": true,
+    "tool": "C:\\Program Files\\LLVM\\bin\\llvm-objdump.exe",
+    "total_lines": 123
+  },
+  "summary": "objdump disassemble: 123 lines of output.",
+  "confidence": "observed",
+  "authority": "outside-service",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "raw_tool_output",
+      "message": "This is the external tool's own text; its format can change between versions and is not checked by Craft Anything."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 123,
+    "total": 123
+  },
+  "locations": [],
+  "links": []
+}

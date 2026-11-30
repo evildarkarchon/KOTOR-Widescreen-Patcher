@@ -1,0 +1,40 @@
+{
+  "id": "ev_6788f1bd8dd473188a55e5c7b5401cf71472cb6115359095fb494f92e8213208",
+  "subject": {
+    "kind": "pe",
+    "sha256": "9c10e0450a6eeca417e036e3cde7474fed1f0a92aab018446d156944dea91435",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_function_disassemble",
+  "params": {
+    "function": "0x6277c0"
+  },
+  "result": {
+    "assembly": "sub_6277c0:\n  0x6277c0  6aff                 push 0xffffffff\n  0x6277c2  68ab8e7200           push 0x728eab  ; sub_728eab\n  0x6277c7  64a100000000         mov eax, fs:[0]\n  0x6277cd  50                   push eax\n  0x6277ce  64892500000000       mov fs:[0], esp\n  0x6277d5  83ec14               sub esp, 0x14\n  0x6277d8  8b442424             mov eax, [esp+0x24]\n  0x6277dc  56                   push esi\n  0x6277dd  57                   push edi\n  0x6277de  8bf1                 mov esi, ecx\n  0x6277e0  50                   push eax\n  0x6277e1  8974240c             mov [esp+0xc], esi\n  0x6277e5  e8863ddeff           call 0x40b570  ; sub_40b570\n  0x6277ea  8d7e64               lea edi, [esi+0x64]\n  0x6277ed  8bcf                 mov ecx, edi\n  0x6277ef  c744242400000000     mov dword ptr [esp+0x24], 0\n  0x6277f7  c70630007500         mov dword ptr [esi], 0x750030\n  0x6277fd  e8ce34dfff           call 0x41acd0  ; sub_41acd0\n  0x627802  a1d4d17800           mov eax, [0x78d1d4]\n  0x627807  3d40060000           cmp eax, 0x640\n  0x62780c  c644242401           mov byte ptr [esp+0x24], 1\n  0x627811  751f                 jne 0x627832\nloc_627813:\n  0x627813  681c007500           push 0x75001c  ; \"tooltip16X12\"\n  0x627818  8d4c2410             lea ecx, [esp+0x10]\n  0x62781c  e85ff5ddff           call 0x406d80  ; sub_406d80\n  0x627821  8d4c240c             lea ecx, [esp+0xc]\n  0x627825  51                   push ecx\n  0x627826  8bce                 mov ecx, esi\n  0x627828  e8532edeff           call 0x40a680  ; sub_40a680\n  0x62782d  a1d4d17800           mov eax, [0x78d1d4]\nloc_627832:\n  0x627832  3d00050000           cmp eax, 0x500\n  0x627837  752f                 jne 0x627868\nloc_627839:\n  0x627839  a1d8d17800           mov eax, [0x78d1d8]\n  0x62783e  3dc0030000           cmp eax, 0x3c0\n  0x627843  7515                 jne 0x62785a\nloc_627845:\n  0x627845  6810007500           push 0x750010  ; \"tooltip12X9\"\n  0x62784a  8d4c2410             lea ecx, [esp+0x10]\n  0x62784e  e82df5ddff           call 0x406d80  ; sub_406d80\n  0x627853  8d54240c             lea edx, [esp+0xc]\n  0x627857  52                   push edx\n  0x627858  eb59                 jmp 0x6278b3\nloc_62785a:\n  0x62785a  3d00040000           cmp eax, 0x400\n  0x62785f  7559                 jne 0x6278ba\nloc_627861:\n  0x627861  6800007500           push 0x750000  ; \"tooltip12x10\"\n  0x627866  eb3d                 jmp 0x6278a5\nloc_627868:\n  0x627868  3d00040000           cmp eax, 0x400\n  0x62786d  7515                 jne 0x627884\nloc_62786f:\n  0x62786f  68f4ff7400           push 0x74fff4  ; \"tooltip10X8\"\n  0x627874  8d4c2410             lea ecx, [esp+0x10]\n  0x627878  e803f5ddff           call 0x406d80  ; sub_406d80\n  0x62787d  8d4c240c             lea ecx, [esp+0xc]\n  0x627881  51                   push ecx\n  0x627882  eb2f                 jmp 0x6278b3\nloc_627884:\n  0x627884  3d20030000           cmp eax, 0x320\n  0x627889  7515                 jne 0x6278a0\nloc_62788b:\n  0x62788b  68e8ff7400           push 0x74ffe8  ; \"tooltip8X6\"\n  0x627890  8d4c2410             lea ecx, [esp+0x10]\n  0x627894  e8e7f4ddff           call 0x406d80  ; sub_406d80\n  0x627899  8d54240c             lea edx, [esp+0xc]\n  0x62789d  52                   push edx\n  0x62789e  eb13                 jmp 0x6278b3\nloc_6278a0:\n  0x6278a0  68dcff7400           push 0x74ffdc  ; \"tooltip6X4\"\nloc_6278a5:\n  0x6278a5  8d4c2410             lea ecx, [esp+0x10]\n  0x6278a9  e8d2f4ddff           call 0x406d80  ; sub_406d80\n  0x6278ae  8d44240c             lea eax, [esp+0xc]\n  0x6278b2  50                   push eax\nloc_6278b3:\n  0x6278b3  8bce                 mov ecx, esi\n  0x6278b5  e8c62ddeff           call 0x40a680  ; sub_40a680\nloc_6278ba:\n  0x6278ba  8b5644               mov edx, [esi+0x44]\n  0x6278bd  83ca01               or edx, 1\n  0x6278c0  68d4ff7400           push 0x74ffd4  ; \"tooltip\"\n  0x6278c5  8d4c2410             lea ecx, [esp+0x10]\n  0x6278c9  895644               mov [esi+0x44], edx\n  0x6278cc  e8bfe1fbff           call 0x5e5a90  ; sub_5e5a90\n  0x6278d1  6a01                 push 1\n  0x6278d3  8d4c2410             lea ecx, [esp+0x10]\n  0x6278d7  51                   push ecx\n  0x6278d8  57                   push edi\n  0x6278d9  8bce                 mov ecx, esi\n  0x6278db  c644243002           mov byte ptr [esp+0x30], 2\n  0x6278e0  e84b40deff           call 0x40b930  ; sub_40b930\n  0x6278e5  8d4c240c             lea ecx, [esp+0xc]\n  0x6278e9  c644242401           mov byte ptr [esp+0x24], 1\n  0x6278ee  e82de3fbff           call 0x5e5c20  ; sub_5e5c20\n  0x6278f3  8bce                 mov ecx, esi\n  0x6278f5  e8f63fdeff           call 0x40b8f0  ; sub_40b8f0\n  0x6278fa  8b4c241c             mov ecx, [esp+0x1c]\n  0x6278fe  5f                   pop edi\n  0x6278ff  8bc6                 mov eax, esi\n  0x627901  5e                   pop esi\n  0x627902  64890d00000000       mov fs:[0], ecx\n  0x627909  83c420               add esp, 0x20\n  0x62790c  c20400               ret 4\n",
+    "entry": "0x6277c0",
+    "function": "sub_6277c0",
+    "instructions": 93
+  },
+  "summary": "93 instructions of sub_6277c0.",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [],
+  "coverage": {
+    "status": "complete",
+    "examined": 93,
+    "total": 93
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x6277c0"
+    }
+  ],
+  "links": []
+}

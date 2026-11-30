@@ -1,0 +1,100 @@
+{
+  "id": "ev_46ea5c05fdc51ce8e04504071bb35fef644d9770868376ebf78d3574828c720a",
+  "subject": {
+    "kind": "pe",
+    "sha256": "c15ad75714620106477695484a8364bb55ef794c54682e15f715533f4466472d",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_bytes_find",
+  "params": {
+    "encoding": "both",
+    "limit": 40,
+    "offset": 0,
+    "path": null,
+    "pattern": "?? 78 16 00 00",
+    "text": null
+  },
+  "result": {
+    "file_size": 4042752,
+    "limit": 40,
+    "match_cap_reached": false,
+    "matches": [
+      {
+        "address": "0x4ef088",
+        "bytes": "2478160000",
+        "file_offset": 979080,
+        "file_offset_hex": "0xef088",
+        "length": 5,
+        "matched": "pattern",
+        "section": ".text"
+      },
+      {
+        "address": "0x68cdbb",
+        "bytes": "8e78160000",
+        "file_offset": 2674107,
+        "file_offset_hex": "0x28cdbb",
+        "length": 5,
+        "matched": "pattern",
+        "section": ".text"
+      },
+      {
+        "address": "0x6f284d",
+        "bytes": "8678160000",
+        "file_offset": 3090509,
+        "file_offset_hex": "0x2f284d",
+        "length": 5,
+        "matched": "pattern",
+        "section": ".text"
+      }
+    ],
+    "native_container": "pe",
+    "offset": 0,
+    "path": "E:\\Games\\GOG\\Star Wars - KotOR\\swkotor.exe",
+    "searched_for": [
+      {
+        "kind": "pattern",
+        "length": 5
+      }
+    ],
+    "total_matches": 3
+  },
+  "summary": "3 match(es) for pattern in swkotor.exe; showing 3 from #0.",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "file_bytes_only",
+      "message": "The file's bytes are searched as stored: compressed, encrypted or packed regions and data built at run time are not seen, so no match is not proof of absence."
+    },
+    {
+      "code": "unmapped_regions",
+      "message": "Matches in headers, overlays or debug data that are not loaded into memory have no virtual address."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 3,
+    "total": 3
+  },
+  "locations": [
+    {
+      "kind": "file_offset",
+      "value": "0xef088"
+    },
+    {
+      "kind": "file_offset",
+      "value": "0x28cdbb"
+    },
+    {
+      "kind": "file_offset",
+      "value": "0x2f284d"
+    }
+  ],
+  "links": []
+}

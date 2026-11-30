@@ -1,0 +1,102 @@
+{
+  "id": "ev_c3ee618b14b03f42336eeba70ae2319a9ba654161547c6e95ff8da1f08c957ca",
+  "subject": {
+    "kind": "pe",
+    "sha256": "9c10e0450a6eeca417e036e3cde7474fed1f0a92aab018446d156944dea91435",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_strings_find",
+  "params": {
+    "case_sensitive": false,
+    "limit": 100,
+    "mode": "regex",
+    "offset": 0,
+    "pattern": "x\\d\\d\\d|\\d{3,4}x\\d{3,4}|640|800|1024|1280|1600"
+  },
+  "result": {
+    "matches": [
+      {
+        "address": "0x73df7c",
+        "references": [
+          {
+            "from": "0x40a481",
+            "function": "sub_40a3e0"
+          },
+          {
+            "from": "0x40bb29",
+            "function": "sub_40bad0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "800x600"
+      },
+      {
+        "address": "0x73df84",
+        "references": [
+          {
+            "from": "0x40a46c",
+            "function": "sub_40a3e0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "1600x1200"
+      },
+      {
+        "address": "0x73df90",
+        "references": [
+          {
+            "from": "0x40a446",
+            "function": "sub_40a3e0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "1280x1024"
+      },
+      {
+        "address": "0x73df9c",
+        "references": [
+          {
+            "from": "0x40a42a",
+            "function": "sub_40a3e0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "1280x960"
+      },
+      {
+        "address": "0x73dfa8",
+        "references": [
+          {
+            "from": "0x40a403",
+            "function": "sub_40a3e0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "1024x768"
+      }
+    ],
+    "total": 5
+  },
+  "summary": "5 strings match \"x\\d\\d\\d|\\d{3,4}x\\d{3,4}|640|800|1024|1280|1600\".",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "data_sections_only",
+      "message": "only strings stored in the file are searched (absence is not proof)"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 5,
+    "total": 5
+  },
+  "locations": [],
+  "links": []
+}

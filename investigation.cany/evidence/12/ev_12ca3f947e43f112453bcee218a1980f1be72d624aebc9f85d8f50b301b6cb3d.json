@@ -1,0 +1,42 @@
+{
+  "id": "ev_12ca3f947e43f112453bcee218a1980f1be72d624aebc9f85d8f50b301b6cb3d",
+  "subject": {
+    "kind": "pe",
+    "sha256": "9c10e0450a6eeca417e036e3cde7474fed1f0a92aab018446d156944dea91435",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_bytes_show",
+  "params": {
+    "address": "0x68cdd0",
+    "length": 160
+  },
+  "result": {
+    "address": "0x68cdd0",
+    "ascii": "..D$..B....u...J.P........U.f.zl..|=.F....P..L$..H..T$..P....x..L$.....x..T$..T$..L$.R...D$ .o....N..D$DP.T$@R........^.....^....$.......`....$.......`....$....",
+    "file_offset": 2674128,
+    "hex": "048b4424188942088d86dc750000894a0c508bcee8b7ebd7ff8b550866817a6c00047c3d8d46048b088b5004894c24108b4808895424148b500ca1d8d17800894c24188b0dd4d178008954241c8d542410894c2418528bce89442420e86fd7d7ff8b4e188d442444508d54244052e89dd0d7ff8b86105e00008b8e0c5e00008b94248c0000008986946000008b8424900000008996806000008b942498000000",
+    "length": 160
+  },
+  "summary": "160 bytes at 0x68cdd0.",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [],
+  "coverage": {
+    "status": "complete",
+    "examined": 160,
+    "total": 160
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x68cdd0"
+    }
+  ],
+  "links": []
+}

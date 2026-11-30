@@ -1,0 +1,162 @@
+{
+  "id": "ev_83e97d3b84a157d85fab193bab06a08281af12d38a3eade2467a6aeda83dc54e",
+  "subject": {
+    "kind": "pe",
+    "sha256": "9c10e0450a6eeca417e036e3cde7474fed1f0a92aab018446d156944dea91435",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_function_show",
+  "params": {
+    "function": "0x68c100"
+  },
+  "result": {
+    "basic_blocks": 27,
+    "body_ranges": [
+      [
+        "0x68c100",
+        "0x68c4f2"
+      ],
+      [
+        "0x68c4f2",
+        "0x68c4f9"
+      ],
+      [
+        "0x68c4f9",
+        "0x68c500"
+      ],
+      [
+        "0x68c500",
+        "0x68c515"
+      ],
+      [
+        "0x68c515",
+        "0x68c529"
+      ],
+      [
+        "0x68c529",
+        "0x68c534"
+      ],
+      [
+        "0x68c534",
+        "0x68c539"
+      ],
+      [
+        "0x68c539",
+        "0x68c54e"
+      ],
+      [
+        "0x68c54e",
+        "0x68c563"
+      ],
+      [
+        "0x68c563",
+        "0x68c575"
+      ],
+      [
+        "0x68c575",
+        "0x68c576"
+      ],
+      [
+        "0x68c576",
+        "0x68c57d"
+      ],
+      [
+        "0x68c57d",
+        "0x68c593"
+      ],
+      [
+        "0x68c593",
+        "0x68c5c0"
+      ],
+      [
+        "0x68c5c0",
+        "0x68c5d0"
+      ],
+      [
+        "0x68c5d0",
+        "0x68c5f7"
+      ],
+      [
+        "0x68c5f7",
+        "0x68c617"
+      ],
+      [
+        "0x68c617",
+        "0x68c65d"
+      ],
+      [
+        "0x68c65d",
+        "0x68c670"
+      ],
+      [
+        "0x68c670",
+        "0x68c69b"
+      ],
+      [
+        "0x68c69b",
+        "0x68c6b3"
+      ],
+      [
+        "0x68c6b3",
+        "0x68c6f5"
+      ],
+      [
+        "0x68c6f5",
+        "0x68c701"
+      ],
+      [
+        "0x68c701",
+        "0x68c743"
+      ],
+      [
+        "0x68c743",
+        "0x68cdf4"
+      ],
+      [
+        "0x68cdf4",
+        "0x68ce31"
+      ],
+      [
+        "0x68ce31",
+        "0x68d3a7"
+      ]
+    ],
+    "callers": 2,
+    "calls_out": 173,
+    "default_name": "sub_68c100",
+    "discovered_by": "call",
+    "end": "0x68d3a7",
+    "entry": "0x68c100",
+    "instructions": 1075,
+    "jump_tables": [],
+    "name": "sub_68c100",
+    "name_source": "generated",
+    "returns": true,
+    "signature": "int32_t sub_68c100()",
+    "size": 4775,
+    "tail_calls": 0,
+    "thunk_of": null,
+    "truncated": false,
+    "unresolved_indirect_jumps": 0
+  },
+  "summary": "sub_68c100 at 0x68c100: 4775 bytes in 27 blocks.",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [],
+  "coverage": {
+    "status": "unknown"
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x68c100"
+    }
+  ],
+  "links": []
+}

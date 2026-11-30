@@ -1,0 +1,45 @@
+{
+  "id": "ev_62a87e86f8fb3ecb913867e52fcebe66c986da87a0eb861cea20b35b10270839",
+  "subject": {
+    "kind": "pe",
+    "sha256": "c15ad75714620106477695484a8364bb55ef794c54682e15f715533f4466472d",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_function_pseudocode",
+  "params": {
+    "function": "0x5f6f20"
+  },
+  "result": {
+    "engine": "ghidra",
+    "entry": "0x5f6f20",
+    "function": "FUN_005f6f20",
+    "pseudo_code": "\r\nundefined4 __thiscall FUN_005f6f20(int param_1,int param_2)\r\n\r\n{\r\n  bool bVar1;\r\n  int iVar2;\r\n  int iVar3;\r\n  void *pvVar4;\r\n  undefined4 uVar5;\r\n  int iVar6;\r\n  int iVar7;\r\n  undefined1 *puVar8;\r\n  undefined1 auStack_2c [16];\r\n  undefined1 auStack_1c [16];\r\n  void *pvStack_c;\r\n  undefined1 *puStack_8;\r\n  undefined4 uStack_4;\r\n  \r\n  uStack_4 = 0xffffffff;\r\n  puStack_8 = &LAB_00725e3b;\r\n  pvStack_c = ExceptionList;\r\n  iVar7 = 0;\r\n  bVar1 = false;\r\n  ExceptionList = &pvStack_c;\r\n  iVar3 = FUN_005df510();\r\n  iVar2 = DAT_007a3a38;\r\n  if (DAT_007a39e4 != 0) {\r\n    FUN_005df540(1);\r\n  }\r\n  FUN_0061fa00(0);\r\n  if (*(int *)(param_1 + 0x4bc) != 0) {\r\n    if (*(int *)(param_1 + 0x3c4) != 0) {\r\n      FUN_005d5b80();\r\n      pvVar4 = *(void **)(param_1 + 0x3c4);\r\n      if (pvVar4 != (void *)0x0) {\r\n        FUN_005d6200();\r\n                    /* WARNING: Subroutine does not return */\r\n        _free(pvVar4);\r\n      }\r\n    }\r\n    FUN_00406d80(&DAT_0073d71c);\r\n    puVar8 = auStack_2c;\r\n    FUN_005ed690(puVar8);\r\n    FUN_0062a8b0(puVar8);\r\n    pvVar4 = operator_new(4);\r\n    uStack_4 = 0;\r\n    if (pvVar4 == (void *)0x0) {\r\n      uVar5 = 0;\r\n    }\r\n    else {\r\n      uVar5 = FUN_005d5a50();\r\n    }\r\n    *(undefined4 *)(param_1 + 0x3c4) = uVar5;\r\n    uStack_4 = 0xffffffff;\r\n    FUN_005ed700();\r\n    uVar5 = FUN_006fae8c();\r\n    FUN_005d5b50(uVar5);\r\n    FUN_00406d80(\"evil_ending\");\r\n    FUN_005d5b10(auStack_1c,8,0,1,0);\r\n  }\r\n  while (*(int *)(param_1 + 300) != 0) {\r\n    iVar6 = FUN_0070c1f0();\r\n    if (iVar6 != 1) break;\r\n    if ((iVar7 != 500) || (bVar1)) {\r\n      iVar7 = iVar7 + 1;\r\n    }\r\n    else {\r\n      FUN_00401510();\r\n      if (*(int *)(param_1 + 0x254) == 1) {\r\n        if (*(int *)(param_1 + 300) != 0) {\r\n          FUN_0070c1e0(1,0);\r\n        }\r\n        bVar1 = true;\r\n      }\r\n      iVar7 = 0;\r\n    }\r\n  }\r\n  if (param_2 != 0) {\r\n    FUN_005ee380();\r\n    FUN_005d5e80(DAT_0074c5ec);\r\n    if (*(int *)(param_1 + 0x200) != 0) {\r\n      FUN_0062b410(0);\r\n      FUN_005d5e80(DAT_0074c5ec);\r\n      FUN_005ed4f0();\r\n      FUN_004ae030();\r\n      FUN_004aede0();\r\n      FUN_004ae030();\r\n      *(undefined4 *)(param_1 + 0x200) = 0;\r\n    }\r\n  }\r\n  if (DAT_007a3a38 == iVar2) {\r\n    if (DAT_007a39e4 != 0) {\r\n      FUN_005df540(iVar3);\r\n    }\r\n    if (iVar3 == 0) {\r\n      FUN_005f2980();\r\n    }\r\n    else {\r\n      FUN_0061fa00(0);\r\n    }\r\n  }\r\n  FUN_0061fa00(8);\r\n  ExceptionList = pvStack_c;\r\n  return 0;\r\n}\r\n\r\n",
+    "signature": "undefined4 __thiscall FUN_005f6f20(int param_1,int param_2);"
+  },
+  "summary": "Pseudo-C for FUN_005f6f20 from the Deep engine (106 lines).",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "ghidra",
+    "engine_version": "12.1.4",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "deep_engine",
+      "message": "the pseudo-C comes from the external Deep engine (Ghidra), not the original source"
+    }
+  ],
+  "coverage": {
+    "status": "unknown"
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x5f6f20"
+    }
+  ],
+  "links": [],
+  "carries_target_content": true
+}

@@ -1,0 +1,43 @@
+{
+  "id": "ev_ddebe81af1026198968d7cc4842e5104affde83f3899a93a9add9a8e44317fd0",
+  "subject": {
+    "kind": "pe",
+    "sha256": "9c10e0450a6eeca417e036e3cde7474fed1f0a92aab018446d156944dea91435",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_address_offset_show",
+  "params": {
+    "address": "0x68c4de"
+  },
+  "result": {
+    "address": "0x68c4de",
+    "file_offset": 2671838,
+    "file_offset_hex": "0x28c4de",
+    "file_sha256": "9c10e0450a6eeca417e036e3cde7474fed1f0a92aab018446d156944dea91435",
+    "section": ".text"
+  },
+  "summary": "0x68c4de is at file offset 0x28c4de in .text.",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [],
+  "coverage": {
+    "status": "unknown"
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x68c4de"
+    },
+    {
+      "kind": "file_offset",
+      "value": "0x28c4de"
+    }
+  ],
+  "links": []
+}

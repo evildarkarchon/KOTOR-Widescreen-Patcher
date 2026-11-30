@@ -1,0 +1,116 @@
+{
+  "id": "ev_f277992243c8e26212ccaa0676f542ebcf15dfda9b44988724e272381c1242e7",
+  "subject": {
+    "kind": "pe",
+    "sha256": "9c10e0450a6eeca417e036e3cde7474fed1f0a92aab018446d156944dea91435",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_functions_decompile",
+  "params": {
+    "addresses": [
+      "0x5f0c60",
+      "0x6e0710",
+      "0x5ed8d0",
+      "0x40a350"
+    ]
+  },
+  "result": {
+    "failed": 0,
+    "items": [
+      {
+        "entry": "0x5f0c60",
+        "input": "0x5f0c60",
+        "limitations": [
+          "register_level",
+          "calling_convention_assumed",
+          "conditions_from_flags"
+        ],
+        "ok": true,
+        "pseudo_code": "int32_t sub_5f0c60()\n{\n    eax = stack_4;\n    if (eax != 0x320) {\n        if (eax != 0x400) {\n            if (eax != 0x500) {\n                if (eax != 0x640) {\n                    eax = 0;\n                    return eax;\n                } else {\n                    if (stack_8 != 0x4b0) {\n                        eax = 0;\n                        return eax;\n                    } else {\n                        eax = 1;\n                        return eax;\n                    }\n                }\n            } else {\n                eax = stack_8;\n                if (eax == 0x3c0) {\n                    eax = 1;\n                    return eax;\n                } else {\n                    if (eax != 0x400) {\n                        eax = 0;\n                        return eax;\n                    } else {\n                        eax = 1;\n                        return eax;\n                    }\n                }\n            }\n        } else {\n            if (stack_8 != 0x300) {\n                eax = 0;\n                return eax;\n            } else {\n                eax = 1;\n                return eax;\n            }\n        }\n    } else {\n        if (stack_8 != 0x258) {\n            eax = 0;\n            return eax;\n        } else {\n            eax = 1;\n            return eax;\n        }\n    }\n}\n",
+        "signature": "int32_t sub_5f0c60()",
+        "structured": true
+      },
+      {
+        "entry": "0x6e0710",
+        "input": "0x6e0710",
+        "limitations": [
+          "register_level",
+          "calling_convention_assumed",
+          "conditions_from_flags",
+          "unstructured_flow",
+          "inline_asm"
+        ],
+        "ok": true,
+        "pseudo_code": "int32_t sub_6e0710()\n{\n    esp &= -8;\n    eax = fs:[0];\n    fs:[0] = esp;\n    eax = arg_8;\n    esi = ecx;\n    stack_40 = esi;\n    sub_40b570(0x73699a, -1);\n    ecx = esi + 0x64;\n    stack_ec = 0;\n    *(uint32_t*)(esi) = 0x758348;\n    sub_41acd0();\n    ecx = esi + 0x1a4;\n    stack_ec = 1;\n    sub_41be40();\n    edi = esi + 0x484;\n    ecx = edi;\n    stack_ec = 2;\n    sub_41c0f0();\n    ebx = esi + 0x648;\n    ecx = ebx;\n    stack_ec = 3;\n    sub_41c0f0();\n    ecx = &stack_24;\n    stack_f0 = 4;\n    sub_406d80(0x758338);\n    ecx = &stack_20;\n    ecx = esi;\n    sub_40a680();\n    ecx = &stack_24;\n    sub_5e5a90(0x758328);\n    edx = &stack_24;\n    eax = esi + 0x64;\n    ecx = esi;\n    stack_f8 = 5;\n    sub_40b930(1);\n    ecx = &stack_20;\n    stack_ec = 4;\n    sub_5e5c20();\n    ecx = &stack_24;\n    sub_5e5a90(0x758318);\n    eax = &stack_24;\n    eax = esi + 0x1a4;\n    ecx = esi;\n    stack_f8 = 6;\n    sub_40b930(1);\n    ecx = &stack_20;\n    stack_ec = 4;\n    sub_5e5c20();\n    ecx = &stack_24;\n    sub_5e5a90(0x74fd9c);\n    ecx = &stack_24;\n    ecx = esi;\n    stack_f8 = 7;\n    sub_40b930(1);\n    ecx = &stack_20;\n    stack_ec = 4;\n    sub_5e5c20();\n    ecx = &stack_24;\n    sub_5e5a90(0x74fd90);\n    edx = &stack_24;\n    ecx = esi;\n    stack_f8 = 8;\n    sub_40b930(1);\n    ecx = &stack_20;\n    stack_ec = 4;\n    sub_5e5c20();\n    ecx = esi;\n    sub_40b8f0();\n    ecx = edi;\n    sub_41ab20(0x27, 0x6df690);\n    eax = *(uint32_t*)(edi + 0x44);\n    eax &= -5;\n    ecx = ebx;\n    *(uint32_t*)(edi + 0x44) = eax;\n    sub_41ab20(0x27, 0x624bb0);\n    eax = *(uint32_t*)(ebx + 0x44);\n    eax &= -5;\n    edi = esi + 0x1a4;\n    *(uint32_t*)(ebx + 0x44) = eax;\n    eax = *(uint32_t*)(edi);\n    ecx = edi;\n    (**(uint32_t*)(eax + 0xa4))(1);\n    ebx = 0;\n    ecx = esi;\n    sub_40a630();\n    stack_30 = ebx;\n    stack_10 = ebx;\n    stack_18 = ebx;\n    stack_1c = ebx;\n    stack_14 = ebx;\n    ecx = &stack_34;\n    stack_ec = 9;\n    sub_5b3190();\n    eax = 0;\n    ecx = 0x27;\n    edi = &stack_40;\n    __asm(\"rep stosd [edi]\");\n    ecx = *(uint32_t*)(esi + 0x470);\n    stack_ec = 10;\n    stack_64 = 0x9c;\n    if (ecx != ebx) {\n        edx = *(uint32_t*)(ecx);\n        eax = (**(uint32_t*)(edx + 0x58))();\n        ebx = eax;\n        eax = &stack_40;\n        eax = EnumDisplaySettingsA(0, 0, eax);\n        if (eax != 0) {\n            ecx = ecx;\n            while (true) {\nlabel_6e0960:\n                eax = stack_b8;\n                if (eax == 0) {\nlabel_6e0aa3:\n                    if (stack_a8 == 0x20) {\n                        edx = *(uint32_t*)0x7a39fc;\n                        eax = stack_b0;\n                        ecx = *(uint32_t*)(edx + 4);\n                        edx = stack_ac;\n                        eax = sub_5ee2b0(edx, eax);\n                        if (eax != 0) {\n                            eax = sub_6fa7e6(0x1c4);\n                            stack_20 = eax;\n                            stack_ec = 11;\n                            if (eax == 0) {\n                                edi = 0;\n                            } else {\n                                ecx = eax;\n                                eax = sub_41c0f0();\n                                edi = eax;\n                            }\n                            eax = *(uint32_t*)(edi);\n                            ecx = ebx + 4;\n                            ecx = edi;\n                            stack_f4 = 10;\n                            (**(uint32_t*)(eax + 0x98))(ecx, ebx);\n                            edx = stack_b0;\n                            eax = stack_ac;\n                            ecx = &stack_3c;\n                            sub_5e5680(ecx, 0x758300, eax, edx);\n                            edx = &stack_34;\n                            ecx = edi + 0x16c;\n                            sub_415e00(edx);\n                            eax = stack_10;\n                            ecx = edi;\n                            *(uint32_t*)(edi + 0x58) = eax;\n                            sub_41ab20(0x27, esi, 0x6df690);\n                            eax = stack_1c;\n                            if (stack_18 == eax) {\n                                if (eax == 0) {\n                                    eax = 16;\n                                } else {\n                                    eax += eax;\n                                }\n                                ecx = &stack_18;\n                                sub_5e03c0(eax);\n                            }\n                            edx = stack_18;\n                            ecx = stack_14;\n                            *(uint32_t*)(ecx + edx * 4) = edi;\n                            stack_18++;\nlabel_6e0b90:\n                            eax = stack_ac;\n                            if (eax == *(uint32_t*)0x78d1d4) {\n                                ecx = stack_b0;\n                                if (ecx == *(uint32_t*)0x78d1d8) {\n                                    stack_30 = edi;\n                                }\n                            }\n                        }\n                    }\n                } else {\n                    if (eax == 1) {\n                        goto label_6e0aa3;\n                    } else {\n                        if (stack_a8 == 0x20) {\n                            if (eax >= 0x3c /* unsigned */) {\n                                edx = stack_b0;\n                                ecx = *(uint32_t*)0x7a39fc;\n                                eax = stack_ac;\n                                ecx = *(uint32_t*)(ecx + 4);\n                                eax = sub_5ee2b0(eax, edx);\n                                if (eax != 0) {\n                                    ecx = *(uint32_t*)0x7a39fc;\n                                    ecx = *(uint32_t*)(ecx + 4);\n                                    eax = sub_5ee2c0();\n                                    if (eax != 0) {\nlabel_6e09f0:\n                                        eax = sub_6fa7e6(0x1c4);\n                                        stack_20 = eax;\n                                        stack_ec = 12;\n                                        if (eax == 0) {\n                                            edi = 0;\n                                        } else {\n                                            ecx = eax;\n                                            eax = sub_41c0f0();\n                                            edi = eax;\n                                        }\n                                        eax = *(uint32_t*)(edi);\n                                        ecx = ebx + 4;\n                                        ecx = edi;\n                                        stack_f4 = 10;\n                                        (**(uint32_t*)(eax + 0x98))(ecx, ebx);\n                                        edx = stack_b8;\n                                        eax = stack_b0;\n                                        ecx = stack_ac;\n                                        edx = &stack_40;\n                                        sub_5e5680(edx, 0x758308, ecx, eax, edx);\n                                        eax = &stack_34;\n                                        ecx = edi + 0x16c;\n                                        sub_415e00(eax);\n                                        ecx = stack_10;\n                                        *(uint32_t*)(edi + 0x58) = ecx;\n                                        ecx = edi;\n                                        sub_41ab20(0x27, esi, 0x6df690);\n                                        ecx = &stack_18;\n                                        sub_671c00(edi);\n                                        edx = stack_b8;\n                                        if (edx == *(uint32_t*)0x78d1dc) {\n                                            goto label_6e0b90;\n                                        }\n                                    } else {\n                                        edx = stack_b8;\n                                        __asm(\"fild st, dword ptr [esp+0xb8]\");\n                                        if (edx < 0) {\n                                            __asm(\"fadd st, dword ptr [0x73d770]\");\n                                        }\n                                        __asm(\"fcomp st, dword ptr [0x752c90]\");\n                                        __asm(\"fnstsw ax\");\n                                        if (!(/* Parity after test */ flags)) {\n                                            goto label_6e09f0;\n                                        }\n                                    }\n                                }\n                            }\n                        }\n                    }\n                }\n            }\n        }\nlabel_6e0bd1:\n        eax = &stack_20;\n        edi = esi + 0x1a4;\n        ecx = edi;\n        sub_41c1d0(eax, 0, 1, 0);\n        eax = stack_30;\n        if (eax != 0) {\n            ecx = edi;\n            sub_41c160(eax, 0);\n        }\n        ebx = 0;\n    }\n    ecx = &stack_34;\n    *(uint32_t*)(esi + 0x80c) = ebx;\n    stack_ec = 9;\n    sub_5e5c20();\n    ecx = stack_14;\n    stack_f0 = 4;\n    sub_6fa390();\n    ecx = stack_e8;\n    eax = esi;\n    fs:[0] = ecx;\n    return eax;\n    eax = stack_10;\n    edx = &stack_40;\n    eax++;\n    stack_1c = eax;\n    eax = EnumDisplaySettingsA(0, eax, edx);\n    if (eax != 0) {\n        goto label_6e0960;\n    }\n    goto label_6e0bd1;\n}\n",
+        "signature": "int32_t sub_6e0710()",
+        "structured": false
+      },
+      {
+        "entry": "0x5ed8d0",
+        "input": "0x5ed8d0",
+        "limitations": [
+          "register_level",
+          "calling_convention_assumed",
+          "conditions_from_flags"
+        ],
+        "ok": true,
+        "pseudo_code": "int64_t sub_5ed8d0()\n{\n    eax = stack_4;\n    ecx = *(uint32_t*)(ecx + 4);\n    sub_5f1830(0);\n    return rax;\n}\n",
+        "signature": "int64_t sub_5ed8d0()",
+        "structured": true
+      },
+      {
+        "entry": "0x40a350",
+        "input": "0x40a350",
+        "limitations": [
+          "register_level",
+          "calling_convention_assumed",
+          "conditions_from_flags"
+        ],
+        "ok": true,
+        "pseudo_code": "int32_t sub_40a350()\n{\n    eax = fs:[0];\n    fs:[0] = esp;\n    esi = ecx;\n    ecx = *(uint32_t*)(esi + 0x3c);\n    if (ecx != 0) {\n        eax = *(uint32_t*)(ecx);\n        (**(uint32_t*)(eax))(1);\n    }\n    eax = sub_6fa7e6(0x1a4);\n    stack_4 = eax;\n    stack_10 = 0;\n    if (eax == 0) {\n        ecx = stack_8;\n        eax = 0;\n        *(uint32_t*)(esi + 0x3c) = eax;\n        fs:[0] = ecx;\n        return eax;\n    } else {\n        ecx = eax;\n        eax = sub_6277c0();\n        *(uint32_t*)(esi + 0x3c) = eax;\n        ecx = stack_4;\n        fs:[0] = ecx;\n        return eax;\n    }\n}\n",
+        "signature": "int32_t sub_40a350()",
+        "structured": true
+      }
+    ],
+    "succeeded": 4
+  },
+  "summary": "Decompiled 4 of 4 functions.",
+  "confidence": "inferred",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "pseudo_code_inferred",
+      "message": "pseudo-C from the clean-room lifter is register-level and approximate"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 4,
+    "total": 4
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x5f0c60"
+    },
+    {
+      "kind": "address",
+      "value": "0x6e0710"
+    },
+    {
+      "kind": "address",
+      "value": "0x5ed8d0"
+    },
+    {
+      "kind": "address",
+      "value": "0x40a350"
+    }
+  ],
+  "links": []
+}

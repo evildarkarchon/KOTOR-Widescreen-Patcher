@@ -1,0 +1,46 @@
+{
+  "id": "ev_70827212f16efd9a101f49cfa369c3e374cd4988c6b432bae45cc6c3eaeee366",
+  "subject": {
+    "kind": "pe",
+    "sha256": "9c10e0450a6eeca417e036e3cde7474fed1f0a92aab018446d156944dea91435",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_data_show",
+  "params": {
+    "address": "0x73e9ac",
+    "type": "f32"
+  },
+  "result": {
+    "address": "0x73e9ac",
+    "name": null,
+    "references_to": 125,
+    "section": ".rdata",
+    "type": "f32",
+    "value": "0.5"
+  },
+  "summary": "0x73e9ac looks like f32.",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "no_type_recovery",
+      "message": "the clean-room engine doesn't recover declared types; this reads the bytes and infers what they look like"
+    }
+  ],
+  "coverage": {
+    "status": "unknown"
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x73e9ac"
+    }
+  ],
+  "links": []
+}

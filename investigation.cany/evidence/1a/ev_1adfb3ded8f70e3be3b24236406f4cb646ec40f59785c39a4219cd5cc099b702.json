@@ -1,0 +1,55 @@
+{
+  "id": "ev_1adfb3ded8f70e3be3b24236406f4cb646ec40f59785c39a4219cd5cc099b702",
+  "subject": {
+    "kind": "pe",
+    "sha256": "c15ad75714620106477695484a8364bb55ef794c54682e15f715533f4466472d",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_name_xrefs_list",
+  "params": {
+    "name": "glReadPixels"
+  },
+  "result": {
+    "address": "0x73d250",
+    "also_via": [],
+    "found": true,
+    "name": "glReadPixels",
+    "references": [
+      {
+        "from": "0x4210ab",
+        "function": "sub_420f20",
+        "kind": "import",
+        "to": "0x73d250"
+      },
+      {
+        "from": "0x4212bd",
+        "function": "sub_4211a0",
+        "kind": "import",
+        "to": "0x73d250"
+      }
+    ]
+  },
+  "summary": "glReadPixels (0x73d250) is referenced from 2 places.",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x73d250",
+      "label": "glReadPixels"
+    }
+  ],
+  "links": []
+}

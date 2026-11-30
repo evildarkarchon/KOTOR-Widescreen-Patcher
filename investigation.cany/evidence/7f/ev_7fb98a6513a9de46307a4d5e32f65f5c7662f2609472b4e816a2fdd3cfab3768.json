@@ -1,0 +1,45 @@
+{
+  "id": "ev_7fb98a6513a9de46307a4d5e32f65f5c7662f2609472b4e816a2fdd3cfab3768",
+  "subject": {
+    "kind": "pe",
+    "sha256": "c15ad75714620106477695484a8364bb55ef794c54682e15f715533f4466472d",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_function_pseudocode",
+  "params": {
+    "function": "0x61f830"
+  },
+  "result": {
+    "engine": "ghidra",
+    "entry": "0x61f830",
+    "function": "FUN_0061f830",
+    "pseudo_code": "\r\nundefined4 __thiscall FUN_0061f830(int param_1,int param_2)\r\n\r\n{\r\n  uint uVar1;\r\n  \r\n  uVar1 = (DAT_0078d1d8 - param_2) - 1;\r\n  if (*(uint *)(param_1 + 0x3cc) == uVar1) {\r\n    return 0;\r\n  }\r\n  *(uint *)(param_1 + 0x3cc) = uVar1;\r\n  uVar1 = uVar1 & ((int)uVar1 < 0) - 1;\r\n  *(uint *)(param_1 + 0x3cc) = uVar1;\r\n  if ((int)(DAT_0078d1d8 - 1U) <= (int)uVar1) {\r\n    uVar1 = DAT_0078d1d8 - 1U;\r\n  }\r\n  *(uint *)(param_1 + 0x3cc) = uVar1;\r\n  return 1;\r\n}\r\n\r\n",
+    "signature": "undefined4 __thiscall FUN_0061f830(int param_1,int param_2);"
+  },
+  "summary": "Pseudo-C for FUN_0061f830 from the Deep engine (20 lines).",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "ghidra",
+    "engine_version": "12.1.4",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "deep_engine",
+      "message": "the pseudo-C comes from the external Deep engine (Ghidra), not the original source"
+    }
+  ],
+  "coverage": {
+    "status": "unknown"
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x61f830"
+    }
+  ],
+  "links": [],
+  "carries_target_content": true
+}

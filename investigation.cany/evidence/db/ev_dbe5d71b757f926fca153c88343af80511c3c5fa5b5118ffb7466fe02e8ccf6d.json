@@ -1,0 +1,45 @@
+{
+  "id": "ev_dbe5d71b757f926fca153c88343af80511c3c5fa5b5118ffb7466fe02e8ccf6d",
+  "subject": {
+    "kind": "pe",
+    "sha256": "c15ad75714620106477695484a8364bb55ef794c54682e15f715533f4466472d",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_function_pseudocode",
+  "params": {
+    "function": "0x45dad0"
+  },
+  "result": {
+    "engine": "ghidra",
+    "entry": "0x45dad0",
+    "function": "FUN_0045dad0",
+    "pseudo_code": "\r\nvoid FUN_0045dad0(int param_1,int param_2,int param_3,int param_4,int param_5,int param_6)\r\n\r\n{\r\n  int iVar1;\r\n  void *pvVar2;\r\n  int *_Memory;\r\n  int *piVar3;\r\n  uint uVar4;\r\n  int iVar5;\r\n  int iVar6;\r\n  undefined1 *puVar7;\r\n  uint uVar8;\r\n  int *piVar9;\r\n  int local_30;\r\n  int local_2c;\r\n  int local_28;\r\n  int local_24;\r\n  int local_20;\r\n  int *local_18;\r\n  int local_14;\r\n  int local_10;\r\n  int local_c;\r\n  \r\n  iVar1 = param_4;\r\n  uVar8 = param_4 * param_5;\r\n  if (uVar8 * param_6 != 0) {\r\n    pvVar2 = operator_new(uVar8 * param_6);\r\n    _Memory = operator_new(uVar8 * 4);\r\n    piVar3 = _Memory;\r\n    for (uVar4 = uVar8 & 0x3fffffff; uVar4 != 0; uVar4 = uVar4 - 1) {\r\n      *piVar3 = 0;\r\n      piVar3 = piVar3 + 1;\r\n    }\r\n    for (iVar5 = 0; iVar5 != 0; iVar5 = iVar5 + -1) {\r\n      *(undefined1 *)piVar3 = 0;\r\n      piVar3 = (int *)((int)piVar3 + 1);\r\n    }\r\n    local_2c = param_6;\r\n    local_c = 0;\r\n    local_20 = param_3;\r\n    if (0 < param_6) {\r\n      local_10 = 0;\r\n      local_28 = 0;\r\n      do {\r\n        local_14 = local_20;\r\n        if (local_2c < local_20) {\r\n          local_14 = local_2c;\r\n        }\r\n        param_4 = 0;\r\n        local_24 = param_5;\r\n        local_30 = 0;\r\n        iVar5 = param_2;\r\n        local_18 = _Memory;\r\n        if (0 < param_5) {\r\n          do {\r\n            iVar6 = 0;\r\n            if (local_24 < iVar5) {\r\n              if (0 < iVar1) {\r\n                piVar3 = local_18;\r\n                do {\r\n                  *piVar3 = *piVar3 + (uint)*(byte *)((local_28 + param_4) * iVar1 + param_1 + iVar6\r\n                                                     ) * local_14 * local_24;\r\n                  iVar6 = iVar6 + 1;\r\n                  piVar3 = piVar3 + 1;\r\n                } while (iVar6 < iVar1);\r\n              }\r\n              iVar5 = iVar5 - local_24;\r\n              param_4 = param_4 + 1;\r\n              local_24 = param_5;\r\n            }\r\n            else {\r\n              if (0 < iVar1) {\r\n                piVar3 = local_18;\r\n                do {\r\n                  *piVar3 = *piVar3 + (uint)*(byte *)((local_28 + param_4) * iVar1 + param_1 + iVar6\r\n                                                     ) * iVar5 * local_14;\r\n                  iVar6 = iVar6 + 1;\r\n                  piVar3 = piVar3 + 1;\r\n                } while (iVar6 < iVar1);\r\n              }\r\n              local_24 = local_24 - iVar5;\r\n              if (local_24 == 0) {\r\n                param_4 = param_4 + 1;\r\n                local_24 = param_5;\r\n              }\r\n              local_30 = local_30 + 1;\r\n              local_18 = local_18 + iVar1;\r\n              iVar5 = param_2;\r\n            }\r\n          } while (local_30 < param_5);\r\n        }\r\n        if (local_2c < local_20) {\r\n          local_20 = local_20 - local_2c;\r\n          local_2c = param_6;\r\n          local_28 = local_28 + param_2;\r\n        }\r\n        else {\r\n          local_30 = 0;\r\n          piVar3 = _Memory;\r\n          if (0 < param_5) {\r\n            do {\r\n              if (0 < iVar1) {\r\n                puVar7 = (undefined1 *)((local_30 + local_10) * iVar1 + (int)pvVar2);\r\n                iVar5 = iVar1;\r\n                piVar9 = piVar3;\r\n                do {\r\n                  iVar6 = *piVar9;\r\n                  piVar9 = piVar9 + 1;\r\n                  iVar5 = iVar5 + -1;\r\n                  *puVar7 = (char)((uint)(iVar6 + (param_2 * param_3) / 2) /\r\n                                  (uint)(param_2 * param_3));\r\n                  puVar7 = puVar7 + 1;\r\n                } while (iVar5 != 0);\r\n              }\r\n              local_30 = local_30 + 1;\r\n              piVar3 = piVar3 + iVar1;\r\n            } while (local_30 < param_5);\r\n          }\r\n          local_2c = local_2c - local_20;\r\n          if (local_2c == 0) {\r\n            local_28 = local_28 + param_2;\r\n            local_2c = param_6;\r\n          }\r\n          local_c = local_c + 1;\r\n          local_20 = param_3;\r\n          local_10 = local_10 + param_5;\r\n          piVar3 = _Memory;\r\n          for (uVar4 = uVar8 & 0x3fffffff; uVar4 != 0; uVar4 = uVar4 - 1) {\r\n            *piVar3 = 0;\r\n            piVar3 = piVar3 + 1;\r\n          }\r\n          for (iVar5 = 0; iVar5 != 0; iVar5 = iVar5 + -1) {\r\n            *(undefined1 *)piVar3 = 0;\r\n            piVar3 = (int *)((int)piVar3 + 1);\r\n          }\r\n        }\r\n      } while (local_c < param_6);\r\n    }\r\n                    /* WARNING: Subroutine does not return */\r\n    _free(_Memory);\r\n  }\r\n  return;\r\n}\r\n\r\n",
+    "signature": "void FUN_0045dad0(int param_1,int param_2,int param_3,int param_4,int param_5,int param_6);"
+  },
+  "summary": "Pseudo-C for FUN_0045dad0 from the Deep engine (145 lines).",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "ghidra",
+    "engine_version": "12.1.4",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "deep_engine",
+      "message": "the pseudo-C comes from the external Deep engine (Ghidra), not the original source"
+    }
+  ],
+  "coverage": {
+    "status": "unknown"
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x45dad0"
+    }
+  ],
+  "links": [],
+  "carries_target_content": true
+}

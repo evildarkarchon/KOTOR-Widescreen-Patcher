@@ -1,0 +1,45 @@
+{
+  "id": "ev_abed95e1fb099fbe6277a8e997bb45c888e56b69467c49b771d394dcc40df707",
+  "subject": {
+    "kind": "pe",
+    "sha256": "c15ad75714620106477695484a8364bb55ef794c54682e15f715533f4466472d",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_function_pseudocode",
+  "params": {
+    "function": "0x402240"
+  },
+  "result": {
+    "engine": "ghidra",
+    "entry": "0x402240",
+    "function": "FUN_00402240",
+    "pseudo_code": "\r\nundefined4 FUN_00402240(uint param_1)\r\n\r\n{\r\n  short sVar1;\r\n  int iVar2;\r\n  undefined4 uVar3;\r\n  undefined8 uVar4;\r\n  undefined1 *puVar5;\r\n  undefined1 local_40 [8];\r\n  undefined1 local_38 [8];\r\n  undefined1 local_30 [8];\r\n  undefined1 local_28 [4];\r\n  void *pvStack_24;\r\n  undefined1 local_20 [4];\r\n  undefined4 uStack_1c;\r\n  void *local_14;\r\n  undefined1 *puStack_10;\r\n  undefined4 local_c;\r\n  \r\n  local_c = 0xffffffff;\r\n  puStack_10 = &LAB_00713fb0;\r\n  local_14 = ExceptionList;\r\n  ExceptionList = &local_14;\r\n  iVar2 = FUN_005ed470();\r\n  if ((iVar2 != 0) && (iVar2 = FUN_005ed460(), iVar2 != 0)) {\r\n    FUN_005b3190();\r\n    local_c = 0;\r\n    FUN_005ed4f0(0x43,param_1 & 0xffff);\r\n    uVar4 = FUN_004adc70();\r\n    uVar3 = __aulldiv(uVar4,1000,0);\r\n    FUN_005e5680(local_40,\"%d %c %d\\n\",uVar3);\r\n    puVar5 = local_40;\r\n    FUN_005ed460(puVar5);\r\n    FUN_005e6a70(puVar5);\r\n    local_c = 0xffffffff;\r\n    FUN_005e5c20();\r\n  }\r\n  iVar2 = FUN_005ed4c0();\r\n  if (iVar2 == 2) {\r\n    sVar1 = 0xb0;\r\n  }\r\n  else if (iVar2 == 5) {\r\n    sVar1 = 3;\r\n  }\r\n  else {\r\n    sVar1 = 0x60;\r\n  }\r\n  if ((short)param_1 == sVar1) {\r\n    if (sVar1 == 3) {\r\n      DAT_008338f0 = 0;\r\n    }\r\n    FUN_005e6750();\r\n    local_c = 1;\r\n    FUN_005b3190();\r\n    local_c._0_1_ = 2;\r\n    FUN_005e5a90(\"EnableCheats\");\r\n    local_c._0_1_ = 3;\r\n    FUN_005e5a90(\"Game Options\");\r\n    local_c._0_1_ = 4;\r\n    FUN_005e5a90(\".\\\\swkotor.ini\");\r\n    local_c = CONCAT31(local_c._1_3_,5);\r\n    FUN_005e67c0(local_38,local_30,local_28,local_20);\r\n    uStack_1c._0_1_ = 4;\r\n    FUN_005e5c20();\r\n    uStack_1c._0_1_ = 3;\r\n    FUN_005e5c20();\r\n    uStack_1c = CONCAT31(uStack_1c._1_3_,2);\r\n    FUN_005e5c20();\r\n    iVar2 = FUN_005e5630();\r\n    if (iVar2 == 1) {\r\n      if (DAT_007a3a40 == 0) {\r\n        iVar2 = FUN_005ed700();\r\n        DAT_007a3cb4 = (uint)(iVar2 == 0);\r\n        FUN_005df520();\r\n        FUN_005df4e0();\r\n        FUN_005eda20();\r\n        DAT_007a3a40 = 1;\r\n      }\r\n      else {\r\n        if (DAT_007a3cb4 != 0) {\r\n          FUN_005df530();\r\n        }\r\n        DAT_007a3a40 = 0;\r\n      }\r\n    }\r\n    uStack_1c = CONCAT31(uStack_1c._1_3_,1);\r\n    FUN_005e5c20();\r\n    uStack_1c = 0xffffffff;\r\n    FUN_005e67e0();\r\n    ExceptionList = pvStack_24;\r\n    return 1;\r\n  }\r\n  iVar2 = FUN_005ed700();\r\n  if (iVar2 != 0) {\r\n    if (DAT_007a3a40 != 0) {\r\n      FUN_00401f00(param_1);\r\n      ExceptionList = local_14;\r\n      return 1;\r\n    }\r\n    if ((DAT_007a39f4 != 0) && (iVar2 = FUN_0040b2a0(param_1 & 0xffff), iVar2 != 0)) {\r\n      ExceptionList = local_14;\r\n      return 1;\r\n    }\r\n  }\r\n  ExceptionList = local_14;\r\n  return 0;\r\n}\r\n\r\n",
+    "signature": "undefined4 FUN_00402240(uint param_1);"
+  },
+  "summary": "Pseudo-C for FUN_00402240 from the Deep engine (109 lines).",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "ghidra",
+    "engine_version": "12.1.4",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "deep_engine",
+      "message": "the pseudo-C comes from the external Deep engine (Ghidra), not the original source"
+    }
+  ],
+  "coverage": {
+    "status": "unknown"
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x402240"
+    }
+  ],
+  "links": [],
+  "carries_target_content": true
+}

@@ -1,0 +1,45 @@
+{
+  "id": "ev_42daf000dc9f15eb717cd461ec74ba48bcf92692500ce225e0b8f772112e2b7c",
+  "subject": {
+    "kind": "pe",
+    "sha256": "c15ad75714620106477695484a8364bb55ef794c54682e15f715533f4466472d",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_function_pseudocode",
+  "params": {
+    "function": "0x403de0"
+  },
+  "result": {
+    "engine": "ghidra",
+    "entry": "0x403de0",
+    "function": "FUN_00403de0",
+    "pseudo_code": "\r\nvoid FUN_00403de0(void)\r\n\r\n{\r\n  HANDLE pvVar1;\r\n  int iVar2;\r\n  int nPriority;\r\n  undefined1 local_4 [4];\r\n  \r\n  iVar2 = *(int *)(*(int *)(DAT_007a39fc + 4) + 4);\r\n  if ((iVar2 == 0) || (*(int *)(iVar2 + 0x4bc) == 0)) {\r\n    DAT_007a3cb8 = DAT_007a3cb8 + -1;\r\n    if (DAT_007a3cb8 < 0) {\r\n      DAT_007a3cb8 = 0;\r\n      return;\r\n    }\r\n    nPriority = 0;\r\n    pvVar1 = GetCurrentThread();\r\n    SetThreadPriority(pvVar1,nPriority);\r\n    if (iVar2 != 0) {\r\n      FUN_005f4c50();\r\n    }\r\n    if ((DAT_0078d1fc != 0) && (DAT_0078d1fc = 0, iVar2 != 0)) {\r\n      FUN_005f0ce0(&DAT_0078d1f0,&DAT_0078d1f4,&DAT_0078d1f8,local_4);\r\n    }\r\n    if ((DAT_007a3cbc == 1) && (DAT_007a3cc0 == 0)) {\r\n      if ((DAT_0078d1f0 == 0x280) && ((DAT_0078d1f4 == 0x1e0 && (DAT_0078d1f8 == ' ')))) {\r\n        FUN_00401e00();\r\n        return;\r\n      }\r\n      iVar2 = FUN_005ed700();\r\n      FUN_0044f2f0(*(undefined1 *)(iVar2 + 0x44));\r\n      FUN_00403800(DAT_0078d1f0,DAT_0078d1f4,DAT_0078d1f8,DAT_007a3cbc,0);\r\n    }\r\n  }\r\n  else {\r\n    iVar2 = 0;\r\n    pvVar1 = GetCurrentThread();\r\n    SetThreadPriority(pvVar1,iVar2);\r\n    FUN_005f4c50();\r\n    if ((DAT_007a3cbc == 1) && (DAT_007a3cc0 == 0)) {\r\n      FUN_00401e00();\r\n      return;\r\n    }\r\n  }\r\n  return;\r\n}\r\n\r\n",
+    "signature": "void FUN_00403de0(void);"
+  },
+  "summary": "Pseudo-C for FUN_00403de0 from the Deep engine (48 lines).",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "ghidra",
+    "engine_version": "12.1.4",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "deep_engine",
+      "message": "the pseudo-C comes from the external Deep engine (Ghidra), not the original source"
+    }
+  ],
+  "coverage": {
+    "status": "unknown"
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x403de0"
+    }
+  ],
+  "links": [],
+  "carries_target_content": true
+}

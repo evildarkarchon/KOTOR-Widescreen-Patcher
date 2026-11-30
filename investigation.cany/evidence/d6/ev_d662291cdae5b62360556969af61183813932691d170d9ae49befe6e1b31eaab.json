@@ -1,0 +1,56 @@
+{
+  "id": "ev_d662291cdae5b62360556969af61183813932691d170d9ae49befe6e1b31eaab",
+  "subject": {
+    "kind": "pe",
+    "sha256": "c15ad75714620106477695484a8364bb55ef794c54682e15f715533f4466472d",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_objdump_run",
+  "params": {
+    "limit": 2000,
+    "offset": 0,
+    "operation": "disassemble",
+    "path": null,
+    "start_address": "0x68a740",
+    "stop_address": "0x68a7e0"
+  },
+  "result": {
+    "arguments": [
+      "-d",
+      "--start-address=0x68a740",
+      "--stop-address=0x68a7e0",
+      "E:\\Games\\GOG\\Star Wars - KotOR\\swkotor.exe"
+    ],
+    "duration_ms": 31,
+    "exit_code": 0,
+    "limit": 2000,
+    "offset": 0,
+    "output": "\nE:\\Games\\GOG\\Star Wars - KotOR\\swkotor.exe:\tfile format coff-i386\n\nDisassembly of section .text:\n\n00401000 <.text>:\n  68a740: 00 50 8d                     \taddb\t%dl, -0x73(%eax)\n  68a743: 4c                           \tdecl\t%esp\n  68a744: 24 60                        \tandb\t$0x60, %al\n  68a746: e8 45 bb d7 ff               \tcalll\t0x406290 <.text+0x5290>\n  68a74b: 85 ed                        \ttestl\t%ebp, %ebp\n  68a74d: b8 84 3e 75 00               \tmovl\t$0x753e84, %eax         # imm = 0x753E84\n  68a752: 75 05                        \tjne\t0x68a759 <.text+0x289759>\n  68a754: b8 64 3e 75 00               \tmovl\t$0x753e64, %eax         # imm = 0x753E64\n  68a759: 50                           \tpushl\t%eax\n  68a75a: 8d 8c 24 80 00 00 00         \tleal\t0x80(%esp), %ecx\n  68a761: 51                           \tpushl\t%ecx\n  68a762: 8d 4c 24 70                  \tleal\t0x70(%esp), %ecx\n  68a766: e8 25 bb d7 ff               \tcalll\t0x406290 <.text+0x5290>\n  68a76b: 8b 54 24 54                  \tmovl\t0x54(%esp), %edx\n  68a76f: 52                           \tpushl\t%edx\n  68a770: 55                           \tpushl\t%ebp\n  68a771: 8d 8b bc 00 00 00            \tleal\t0xbc(%ebx), %ecx\n  68a777: e8 64 b2 ff ff               \tcalll\t0x6859e0 <.text+0x2849e0>\n  68a77c: 8b 44 24 3c                  \tmovl\t0x3c(%esp), %eax\n  68a780: 85 c0                        \ttestl\t%eax, %eax\n  68a782: 0f 84 15 03 00 00            \tje\t0x68aa9d <.text+0x289a9d>\n  68a788: 8d 83 70 bf 00 00            \tleal\t0xbf70(%ebx), %eax\n  68a78e: 8b 38                        \tmovl\t(%eax), %edi\n  68a790: 8b 70 04                     \tmovl\t0x4(%eax), %esi\n  68a793: 8b 48 08                     \tmovl\t0x8(%eax), %ecx\n  68a796: 8b 68 0c                     \tmovl\t0xc(%eax), %ebp\n  68a799: 83 7c 24 3c 02               \tcmpl\t$0x2, 0x3c(%esp)\n  68a79e: c7 44 24 14 00 00 00 00      \tmovl\t$0x0, 0x14(%esp)\n  68a7a6: 89 4c 24 48                  \tmovl\t%ecx, 0x48(%esp)\n  68a7aa: 0f 85 c1 00 00 00            \tjne\t0x68a871 <.text+0x289871>\n  68a7b0: 8d 4c 24 68                  \tleal\t0x68(%esp), %ecx\n  68a7b4: 51                           \tpushl\t%ecx\n  68a7b5: 8d 94 24 80 00 00 00         \tleal\t0x80(%esp), %edx\n  68a7bc: 52                           \tpushl\t%edx\n  68a7bd: 8d 4c 24 60                  \tleal\t0x60(%esp), %ecx\n  68a7c1: e8 5a b9 d7 ff               \tcalll\t0x406120 <.text+0x5120>\n  68a7c6: 8b 44 24 1c                  \tmovl\t0x1c(%esp), %eax\n  68a7ca: 99                           \tcltd\n  68a7cb: 2b c2                        \tsubl\t%edx, %eax\n  68a7cd: d1 f8                        \tsarl\t%eax\n  68a7cf: 89 44 24 1c                  \tmovl\t%eax, 0x1c(%esp)\n  68a7d3: c7 44 24 18 20 00 00 00      \tmovl\t$0x20, 0x18(%esp)\n  68a7db: db 44 24 1c                  \tfildl\t0x1c(%esp)\n  68a7df: d8 5c 24 20                  \tfcomps\t0x20(%esp)",
+    "stderr": "",
+    "success": true,
+    "tool": "C:\\Program Files\\LLVM\\bin\\llvm-objdump.exe",
+    "total_lines": 50
+  },
+  "summary": "objdump disassemble: 50 lines of output.",
+  "confidence": "observed",
+  "authority": "outside-service",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "raw_tool_output",
+      "message": "This is the external tool's own text; its format can change between versions and is not checked by Craft Anything."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 50,
+    "total": 50
+  },
+  "locations": [],
+  "links": []
+}

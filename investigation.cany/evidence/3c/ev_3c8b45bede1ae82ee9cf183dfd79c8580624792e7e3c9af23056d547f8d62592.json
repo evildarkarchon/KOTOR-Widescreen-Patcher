@@ -1,0 +1,58 @@
+{
+  "id": "ev_3c8b45bede1ae82ee9cf183dfd79c8580624792e7e3c9af23056d547f8d62592",
+  "subject": {
+    "kind": "pe",
+    "sha256": "9c10e0450a6eeca417e036e3cde7474fed1f0a92aab018446d156944dea91435",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_strings_find",
+  "params": {
+    "case_sensitive": false,
+    "limit": 200,
+    "mode": "regex",
+    "offset": 0,
+    "pattern": "Small Fonts|Font Size|Large Font"
+  },
+  "result": {
+    "matches": [
+      {
+        "address": "0x74fa24",
+        "references": [
+          {
+            "from": "0x61c1f8",
+            "function": "sub_5edf70"
+          },
+          {
+            "from": "0x61e4eb",
+            "function": "sub_61dbe0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "Use Small Fonts"
+      }
+    ],
+    "total": 1
+  },
+  "summary": "1 strings match \"Small Fonts|Font Size|Large Font\".",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "data_sections_only",
+      "message": "only strings stored in the file are searched (absence is not proof)"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [],
+  "links": []
+}

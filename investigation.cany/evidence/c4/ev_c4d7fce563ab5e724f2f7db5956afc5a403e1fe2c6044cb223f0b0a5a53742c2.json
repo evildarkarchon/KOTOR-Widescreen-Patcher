@@ -1,0 +1,43 @@
+{
+  "id": "ev_c4d7fce563ab5e724f2f7db5956afc5a403e1fe2c6044cb223f0b0a5a53742c2",
+  "subject": {
+    "kind": "pe",
+    "sha256": "9c10e0450a6eeca417e036e3cde7474fed1f0a92aab018446d156944dea91435",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_address_offset_show",
+  "params": {
+    "address": "0x5f0c60"
+  },
+  "result": {
+    "address": "0x5f0c60",
+    "file_offset": 2034784,
+    "file_offset_hex": "0x1f0c60",
+    "file_sha256": "9c10e0450a6eeca417e036e3cde7474fed1f0a92aab018446d156944dea91435",
+    "section": ".text"
+  },
+  "summary": "0x5f0c60 is at file offset 0x1f0c60 in .text.",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [],
+  "coverage": {
+    "status": "unknown"
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x5f0c60"
+    },
+    {
+      "kind": "file_offset",
+      "value": "0x1f0c60"
+    }
+  ],
+  "links": []
+}

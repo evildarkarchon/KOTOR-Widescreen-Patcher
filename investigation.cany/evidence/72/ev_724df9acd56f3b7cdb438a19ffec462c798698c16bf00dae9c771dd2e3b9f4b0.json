@@ -1,0 +1,102 @@
+{
+  "id": "ev_724df9acd56f3b7cdb438a19ffec462c798698c16bf00dae9c771dd2e3b9f4b0",
+  "subject": {
+    "kind": "pe",
+    "sha256": "9c10e0450a6eeca417e036e3cde7474fed1f0a92aab018446d156944dea91435",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_strings_find",
+  "params": {
+    "case_sensitive": false,
+    "limit": 200,
+    "mode": "regex",
+    "offset": 0,
+    "pattern": "AllowHighMonitorFrequency|AllowWindowedMode|RefreshRate|mipc28x6|tooltip6X4"
+  },
+  "result": {
+    "matches": [
+      {
+        "address": "0x74e80c",
+        "references": [
+          {
+            "from": "0x5f0ef7",
+            "function": "sub_5f0ce0"
+          },
+          {
+            "from": "0x6df8b3",
+            "function": "sub_6df690"
+          }
+        ],
+        "section": ".rdata",
+        "text": "RefreshRate"
+      },
+      {
+        "address": "0x74e818",
+        "references": [
+          {
+            "from": "0x5f0e46",
+            "function": "sub_5f0ce0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "AllowHighMonitorFrequency"
+      },
+      {
+        "address": "0x74ebd8",
+        "references": [
+          {
+            "from": "0x5f86a2",
+            "function": "sub_5ed860"
+          }
+        ],
+        "section": ".rdata",
+        "text": "AllowWindowedMode"
+      },
+      {
+        "address": "0x74ffdc",
+        "references": [
+          {
+            "from": "0x6278a0",
+            "function": "sub_6277c0"
+          }
+        ],
+        "section": ".rdata",
+        "text": "tooltip6X4"
+      },
+      {
+        "address": "0x754180",
+        "references": [
+          {
+            "from": "0x68c500",
+            "function": "sub_68c100"
+          }
+        ],
+        "section": ".rdata",
+        "text": "mipc28x6"
+      }
+    ],
+    "total": 5
+  },
+  "summary": "5 strings match \"AllowHighMonitorFrequency|AllowWindowedMode|RefreshRate|mipc28x6|tooltip6X4\".",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "data_sections_only",
+      "message": "only strings stored in the file are searched (absence is not proof)"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 5,
+    "total": 5
+  },
+  "locations": [],
+  "links": []
+}

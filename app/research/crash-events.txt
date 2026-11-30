@@ -1,0 +1,18 @@
+=== 2026-11-25T05:33:28
+Faulting application name: swkotor.exe, version: 1.0.3.0, time stamp: 0x00000000
+Faulting module name: nvoglv32.dll, version: 32.0.16.2101, time stamp: 0x6ad5de5f
+Exception code: 0xc0000005
+Fault offset: 0x0089cd2c
+Faulting process id: 0x4258
+Faulting application start time: 0x1DD7CE16D4DF998
+Faulting application path: E:\Games\GOG\Star Wars - KotOR\swkotor.exe
+Faulting module path: C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_20f49c6eb5c9b39b\nvoglv32.dll
+=== 2026-11-25T05:13:55
+Faulting application name: swkotor.exe, version: 1.0.3.0, time stamp: 0x00000000
+Faulting module name: nvoglv32.dll, version: 32.0.16.2101, time stamp: 0x6ad5de5f
+Exception code: 0xc0000005
+Fault offset: 0x005aff0b
+Faulting process id: 0x142D8
+Faulting application start time: 0x1DD7CDE9D6760CC
+Faulting application path: E:\Games\GOG\Star Wars - KotOR\swkotor.exe
+Faulting module path: C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_20f49c6eb5c9b39b\nvoglv32.dll

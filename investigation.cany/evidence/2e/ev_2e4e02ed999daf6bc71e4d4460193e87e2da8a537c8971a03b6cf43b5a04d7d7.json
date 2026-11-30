@@ -1,0 +1,56 @@
+{
+  "id": "ev_2e4e02ed999daf6bc71e4d4460193e87e2da8a537c8971a03b6cf43b5a04d7d7",
+  "subject": {
+    "kind": "pe",
+    "sha256": "9c10e0450a6eeca417e036e3cde7474fed1f0a92aab018446d156944dea91435",
+    "name": "swkotor.exe.widescreen-backup"
+  },
+  "operation": "native_objdump_run",
+  "params": {
+    "limit": 2000,
+    "offset": 0,
+    "operation": "disassemble",
+    "path": "E:\\Games\\GOG\\Star Wars - KotOR\\swkotor.exe.widescreen-backup",
+    "start_address": "0x5f93d0",
+    "stop_address": "0x5f9430"
+  },
+  "result": {
+    "arguments": [
+      "-d",
+      "--start-address=0x5f93d0",
+      "--stop-address=0x5f9430",
+      "E:\\Games\\GOG\\Star Wars - KotOR\\swkotor.exe.widescreen-backup"
+    ],
+    "duration_ms": 31,
+    "exit_code": 0,
+    "limit": 2000,
+    "offset": 0,
+    "output": "\nE:\\Games\\GOG\\Star Wars - KotOR\\swkotor.exe.widescreen-backup:\tfile format coff-i386\n\nDisassembly of section .text:\n\n00401000 <.text>:\n  5f93d0: 24 5c                        \tandb\t$0x5c, %al\n  5f93d2: 41                           \tincl\t%ecx\n  5f93d3: 74 09                        \tje\t0x5f93de <.text+0x1f83de>\n  5f93d5: 8b c8                        \tmovl\t%eax, %ecx\n  5f93d7: e8 f4 26 e1 ff               \tcalll\t0x40bad0 <.text+0xaad0>\n  5f93dc: eb 02                        \tjmp\t0x5f93e0 <.text+0x1f83e0>\n  5f93de: 33 c0                        \txorl\t%eax, %eax\n  5f93e0: 89 86 74 02 00 00            \tmovl\t%eax, 0x274(%esi)\n  5f93e6: 8b 15 d8 d1 78 00            \tmovl\t0x78d1d8, %edx\n  5f93ec: 8b 0d d4 d1 78 00            \tmovl\t0x78d1d4, %ecx\n  5f93f2: 52                           \tpushl\t%edx\n  5f93f3: 51                           \tpushl\t%ecx\n  5f93f4: 8b c8                        \tmovl\t%eax, %ecx\n  5f93f6: 88 5c 24 64                  \tmovb\t%bl, 0x64(%esp)\n  5f93fa: e8 71 2a e1 ff               \tcalll\t0x40be70 <.text+0xae70>\n  5f93ff: 8b 0d e4 39 7a 00            \tmovl\t0x7a39e4, %ecx\n  5f9405: 85 c9                        \ttestl\t%ecx, %ecx\n  5f9407: 74 35                        \tje\t0x5f943e <.text+0x1f843e>\n  5f9409: a1 d8 d1 78 00               \tmovl\t0x78d1d8, %eax\n  5f940e: 99                           \tcltd\n  5f940f: 2b c2                        \tsubl\t%edx, %eax\n  5f9411: d1 f8                        \tsarl\t%eax\n  5f9413: 50                           \tpushl\t%eax\n  5f9414: a1 d4 d1 78 00               \tmovl\t0x78d1d4, %eax\n  5f9419: 99                           \tcltd\n  5f941a: 2b c2                        \tsubl\t%edx, %eax\n  5f941c: d1 f8                        \tsarl\t%eax\n  5f941e: 50                           \tpushl\t%eax\n  5f941f: e8 ac 61 fe ff               \tcalll\t0x5df5d0 <.text+0x1de5d0>\n  5f9424: 8b 0d e4 39 7a 00            \tmovl\t0x7a39e4, %ecx\n  5f942a: e8 b1 62 fe ff               \tcalll\t0x5df6e0 <.text+0x1de6e0>\n  5f942f: 3c 01                        \tcmpb\t$0x1, %al",
+    "stderr": "",
+    "success": true,
+    "tool": "C:\\Program Files\\LLVM\\bin\\llvm-objdump.exe",
+    "total_lines": 38
+  },
+  "summary": "objdump disassemble: 38 lines of output.",
+  "confidence": "observed",
+  "authority": "outside-service",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "raw_tool_output",
+      "message": "This is the external tool's own text; its format can change between versions and is not checked by Craft Anything."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 38,
+    "total": 38
+  },
+  "locations": [],
+  "links": []
+}

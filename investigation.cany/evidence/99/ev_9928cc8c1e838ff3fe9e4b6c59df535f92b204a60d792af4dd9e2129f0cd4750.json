@@ -1,0 +1,56 @@
+{
+  "id": "ev_9928cc8c1e838ff3fe9e4b6c59df535f92b204a60d792af4dd9e2129f0cd4750",
+  "subject": {
+    "kind": "pe",
+    "sha256": "9c10e0450a6eeca417e036e3cde7474fed1f0a92aab018446d156944dea91435",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_objdump_run",
+  "params": {
+    "limit": 2000,
+    "offset": 0,
+    "operation": "disassemble",
+    "path": null,
+    "start_address": "0x61c1f0",
+    "stop_address": "0x61c260"
+  },
+  "result": {
+    "arguments": [
+      "-d",
+      "--start-address=0x61c1f0",
+      "--stop-address=0x61c260",
+      "E:\\Games\\GOG\\Star Wars - KotOR\\swkotor.exe"
+    ],
+    "duration_ms": 31,
+    "exit_code": 0,
+    "limit": 2000,
+    "offset": 0,
+    "output": "\nE:\\Games\\GOG\\Star Wars - KotOR\\swkotor.exe:\tfile format coff-i386\n\nDisassembly of section .text:\n\n00401000 <.text>:\n  61c1f0: e8 8b 94 fc ff               \tcalll\t0x5e5680 <.text+0x1e4680>\n  61c1f5: 83 c4 0c                     \taddl\t$0xc, %esp\n  61c1f8: 68 24 fa 74 00               \tpushl\t$0x74fa24               # imm = 0x74FA24\n  61c1fd: 8d 4c 24 24                  \tleal\t0x24(%esp), %ecx\n  61c201: e8 8a 98 fc ff               \tcalll\t0x5e5a90 <.text+0x1e4a90>\n  61c206: 68 58 d6 73 00               \tpushl\t$0x73d658               # imm = 0x73D658\n  61c20b: 8d 4c 24 2c                  \tleal\t0x2c(%esp), %ecx\n  61c20f: c6 44 24 48 35               \tmovb\t$0x35, 0x48(%esp)\n  61c214: e8 77 98 fc ff               \tcalll\t0x5e5a90 <.text+0x1e4a90>\n  61c219: 68 48 d6 73 00               \tpushl\t$0x73d648               # imm = 0x73D648\n  61c21e: 8d 4c 24 34                  \tleal\t0x34(%esp), %ecx\n  61c222: c6 44 24 48 36               \tmovb\t$0x36, 0x48(%esp)\n  61c227: e8 64 98 fc ff               \tcalll\t0x5e5a90 <.text+0x1e4a90>\n  61c22c: 8d 54 24 20                  \tleal\t0x20(%esp), %edx\n  61c230: 52                           \tpushl\t%edx\n  61c231: 8d 44 24 2c                  \tleal\t0x2c(%esp), %eax\n  61c235: 50                           \tpushl\t%eax\n  61c236: 8d 4c 24 38                  \tleal\t0x38(%esp), %ecx\n  61c23a: 51                           \tpushl\t%ecx\n  61c23b: 8d 54 24 1c                  \tleal\t0x1c(%esp), %edx\n  61c23f: 52                           \tpushl\t%edx\n  61c240: 8d 4c 24 1c                  \tleal\t0x1c(%esp), %ecx\n  61c244: c6 44 24 54 37               \tmovb\t$0x37, 0x54(%esp)\n  61c249: e8 82 a5 fc ff               \tcalll\t0x5e67d0 <.text+0x1e57d0>\n  61c24e: 8d 4c 24 30                  \tleal\t0x30(%esp), %ecx\n  61c252: c6 44 24 44 36               \tmovb\t$0x36, 0x44(%esp)\n  61c257: e8 c4 99 fc ff               \tcalll\t0x5e5c20 <.text+0x1e4c20>\n  61c25c: 8d 4c 24 28                  \tleal\t0x28(%esp), %ecx",
+    "stderr": "",
+    "success": true,
+    "tool": "C:\\Program Files\\LLVM\\bin\\llvm-objdump.exe",
+    "total_lines": 34
+  },
+  "summary": "objdump disassemble: 34 lines of output.",
+  "confidence": "observed",
+  "authority": "outside-service",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "raw_tool_output",
+      "message": "This is the external tool's own text; its format can change between versions and is not checked by Craft Anything."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 34,
+    "total": 34
+  },
+  "locations": [],
+  "links": []
+}

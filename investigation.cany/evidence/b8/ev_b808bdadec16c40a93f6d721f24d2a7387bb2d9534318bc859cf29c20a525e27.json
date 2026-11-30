@@ -1,0 +1,59 @@
+{
+  "id": "ev_b808bdadec16c40a93f6d721f24d2a7387bb2d9534318bc859cf29c20a525e27",
+  "subject": {
+    "kind": "pe",
+    "sha256": "c15ad75714620106477695484a8364bb55ef794c54682e15f715533f4466472d",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_bytes_find",
+  "params": {
+    "encoding": "both",
+    "limit": 40,
+    "offset": 0,
+    "path": null,
+    "pattern": "c7 ?? 80 00 00 00 02 00 00 00",
+    "text": null
+  },
+  "result": {
+    "file_size": 4042752,
+    "limit": 40,
+    "match_cap_reached": false,
+    "matches": [],
+    "native_container": "pe",
+    "offset": 0,
+    "path": "E:\\Games\\GOG\\Star Wars - KotOR\\swkotor.exe",
+    "searched_for": [
+      {
+        "kind": "pattern",
+        "length": 10
+      }
+    ],
+    "total_matches": 0
+  },
+  "summary": "0 match(es) for pattern in swkotor.exe.",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "file_bytes_only",
+      "message": "The file's bytes are searched as stored: compressed, encrypted or packed regions and data built at run time are not seen, so no match is not proof of absence."
+    },
+    {
+      "code": "unmapped_regions",
+      "message": "Matches in headers, overlays or debug data that are not loaded into memory have no virtual address."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 0,
+    "total": 0
+  },
+  "locations": [],
+  "links": []
+}

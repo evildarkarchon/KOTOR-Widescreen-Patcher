@@ -1,0 +1,45 @@
+{
+  "id": "ev_efc1995d47524015c8e4a1da91fc2be9c50e74b88833ebf3897ce02fdcb46b1c",
+  "subject": {
+    "kind": "pe",
+    "sha256": "c15ad75714620106477695484a8364bb55ef794c54682e15f715533f4466472d",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_function_pseudocode",
+  "params": {
+    "function": "0x5ee4a0"
+  },
+  "result": {
+    "engine": "ghidra",
+    "entry": "0x5ee4a0",
+    "function": "FUN_005ee4a0",
+    "pseudo_code": "\r\nchar * FUN_005ee4a0(char *param_1)\r\n\r\n{\r\n  long lVar1;\r\n  undefined4 uVar2;\r\n  long lVar3;\r\n  undefined4 uVar4;\r\n  \r\n  lVar1 = _atol(param_1);\r\n  if (lVar1 != 0) {\r\n    uVar2 = 1;\r\n    lVar3 = lVar1;\r\n    FUN_005ed4f0(1,lVar1);\r\n    FUN_004ae170(uVar2,lVar3);\r\n    uVar2 = 1;\r\n    lVar3 = lVar1;\r\n    FUN_005ed500(1,lVar1);\r\n    FUN_004ae170(uVar2,lVar3);\r\n    uVar2 = 1;\r\n    lVar3 = lVar1;\r\n    FUN_005ed510(1,lVar1);\r\n    FUN_004ae170(uVar2,lVar3);\r\n    uVar2 = 1;\r\n    lVar3 = lVar1;\r\n    FUN_004aede0(1,lVar1);\r\n    FUN_004ae170(uVar2,lVar3);\r\n    uVar2 = 1;\r\n    FUN_004aee00(1,lVar1);\r\n    FUN_004ae170(uVar2,lVar1);\r\n    return \"Frame rate set.\";\r\n  }\r\n  uVar4 = 0;\r\n  uVar2 = 0;\r\n  FUN_005ed4f0(0,0);\r\n  FUN_004ae170(uVar2,uVar4);\r\n  uVar4 = 0;\r\n  uVar2 = 0;\r\n  FUN_005ed500(0,0);\r\n  FUN_004ae170(uVar2,uVar4);\r\n  uVar4 = 0;\r\n  uVar2 = 0;\r\n  FUN_005ed510(0,0);\r\n  FUN_004ae170(uVar2,uVar4);\r\n  uVar4 = 0;\r\n  uVar2 = 0;\r\n  FUN_004aede0(0,0);\r\n  FUN_004ae170(uVar2,uVar4);\r\n  uVar4 = 0;\r\n  uVar2 = 0;\r\n  FUN_004aee00(0,0);\r\n  FUN_004ae170(uVar2,uVar4);\r\n  return \"Fixed frame rate off.\";\r\n}\r\n\r\n",
+    "signature": "char * FUN_005ee4a0(char *param_1);"
+  },
+  "summary": "Pseudo-C for FUN_005ee4a0 from the Deep engine (55 lines).",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "ghidra",
+    "engine_version": "12.1.4",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "deep_engine",
+      "message": "the pseudo-C comes from the external Deep engine (Ghidra), not the original source"
+    }
+  ],
+  "coverage": {
+    "status": "unknown"
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x5ee4a0"
+    }
+  ],
+  "links": [],
+  "carries_target_content": true
+}

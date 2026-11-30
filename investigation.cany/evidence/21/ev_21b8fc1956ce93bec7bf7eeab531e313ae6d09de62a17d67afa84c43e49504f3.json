@@ -1,0 +1,56 @@
+{
+  "id": "ev_21b8fc1956ce93bec7bf7eeab531e313ae6d09de62a17d67afa84c43e49504f3",
+  "subject": {
+    "kind": "pe",
+    "sha256": "9c10e0450a6eeca417e036e3cde7474fed1f0a92aab018446d156944dea91435",
+    "name": "swkotor.exe.widescreen-backup"
+  },
+  "operation": "native_objdump_run",
+  "params": {
+    "limit": 2000,
+    "offset": 0,
+    "operation": "disassemble",
+    "path": "E:\\Games\\GOG\\Star Wars - KotOR\\swkotor.exe.widescreen-backup",
+    "start_address": "0x403cf0",
+    "stop_address": "0x403ec0"
+  },
+  "result": {
+    "arguments": [
+      "-d",
+      "--start-address=0x403cf0",
+      "--stop-address=0x403ec0",
+      "E:\\Games\\GOG\\Star Wars - KotOR\\swkotor.exe.widescreen-backup"
+    ],
+    "duration_ms": 31,
+    "exit_code": 0,
+    "limit": 2000,
+    "offset": 0,
+    "output": "\nE:\\Games\\GOG\\Star Wars - KotOR\\swkotor.exe.widescreen-backup:\tfile format coff-i386\n\nDisassembly of section .text:\n\n00401000 <.text>:\n  403cf0: 8b 15 b8 3c 7a 00            \tmovl\t0x7a3cb8, %edx\n  403cf6: 8b 0d d8 d1 78 00            \tmovl\t0x78d1d8, %ecx\n  403cfc: a1 d4 d1 78 00               \tmovl\t0x78d1d4, %eax\n  403d01: 42                           \tincl\t%edx\n  403d02: 89 15 b8 3c 7a 00            \tmovl\t%edx, 0x7a3cb8\n  403d08: 8a 15 e0 d1 78 00            \tmovb\t0x78d1e0, %dl\n  403d0e: 89 0d f4 d1 78 00            \tmovl\t%ecx, 0x78d1f4\n  403d14: 8b 0d f8 39 7a 00            \tmovl\t0x7a39f8, %ecx\n  403d1a: a3 f0 d1 78 00               \tmovl\t%eax, 0x78d1f0\n  403d1f: 88 15 f8 d1 78 00            \tmovb\t%dl, 0x78d1f8\n  403d25: 8b 01                        \tmovl\t(%ecx), %eax\n  403d27: ff 50 04                     \tcalll\t*0x4(%eax)\n  403d2a: 85 c0                        \ttestl\t%eax, %eax\n  403d2c: 0f 84 8e 00 00 00            \tje\t0x403dc0 <.text+0x2dc0>\n  403d32: 8b 0d fc 39 7a 00            \tmovl\t0x7a39fc, %ecx\n  403d38: c7 05 bc 3c 7a 00 01 00 00 00\tmovl\t$0x1, 0x7a3cbc\n  403d42: 8b 51 04                     \tmovl\t0x4(%ecx), %edx\n  403d45: 8b 0d 54 3c 7a 00            \tmovl\t0x7a3c54, %ecx\n  403d4b: 85 c9                        \ttestl\t%ecx, %ecx\n  403d4d: 8b 42 04                     \tmovl\t0x4(%edx), %eax\n  403d50: 74 14                        \tje\t0x403d66 <.text+0x2d66>\n  403d52: 8b 88 f8 01 00 00            \tmovl\t0x1f8(%eax), %ecx\n  403d58: 85 c9                        \ttestl\t%ecx, %ecx\n  403d5a: 75 0a                        \tjne\t0x403d66 <.text+0x2d66>\n  403d5c: 8b 88 fc 01 00 00            \tmovl\t0x1fc(%eax), %ecx\n  403d62: 85 c9                        \ttestl\t%ecx, %ecx\n  403d64: 74 40                        \tje\t0x403da6 <.text+0x2da6>\n  403d66: 81 3d d4 d1 78 00 80 02 00 00\tcmpl\t$0x280, 0x78d1d4        # imm = 0x280\n  403d70: 75 15                        \tjne\t0x403d87 <.text+0x2d87>\n  403d72: 81 3d d8 d1 78 00 e0 01 00 00\tcmpl\t$0x1e0, 0x78d1d8        # imm = 0x1E0\n  403d7c: 75 09                        \tjne\t0x403d87 <.text+0x2d87>\n  403d7e: 80 3d e0 d1 78 00 20         \tcmpb\t$0x20, 0x78d1e0\n  403d85: 74 1f                        \tje\t0x403da6 <.text+0x2da6>\n  403d87: 6a 00                        \tpushl\t$0x0\n  403d89: e8 62 b5 04 00               \tcalll\t0x44f2f0 <.text+0x4e2f0>\n  403d8e: 6a 00                        \tpushl\t$0x0\n  403d90: 6a 01                        \tpushl\t$0x1\n  403d92: 6a 20                        \tpushl\t$0x20\n  403d94: 68 e0 01 00 00               \tpushl\t$0x1e0                  # imm = 0x1E0\n  403d99: 68 80 02 00 00               \tpushl\t$0x280                  # imm = 0x280\n  403d9e: e8 5d fa ff ff               \tcalll\t0x403800 <.text+0x2800>\n  403da3: 83 c4 18                     \taddl\t$0x18, %esp\n  403da6: 6a fe                        \tpushl\t$-0x2\n  403da8: c7 05 54 3c 7a 00 00 00 00 00\tmovl\t$0x0, 0x7a3c54\n  403db2: ff 15 e8 d1 73 00            \tcalll\t*0x73d1e8\n  403db8: 50                           \tpushl\t%eax\n  403db9: ff 15 f4 d1 73 00            \tcalll\t*0x73d1f4\n  403dbf: c3                           \tretl\n  403dc0: 6a fe                        \tpushl\t$-0x2\n  403dc2: c7 05 bc 3c 7a 00 00 00 00 00\tmovl\t$0x0, 0x7a3cbc\n  403dcc: ff 15 e8 d1 73 00            \tcalll\t*0x73d1e8\n  403dd2: 50                           \tpushl\t%eax\n  403dd3: ff 15 f4 d1 73 00            \tcalll\t*0x73d1f4\n  403dd9: c3                           \tretl\n  403dda: 90                           \tnop\n  403ddb: 90                           \tnop\n  403ddc: 90                           \tnop\n  403ddd: 90                           \tnop\n  403dde: 90                           \tnop\n  403ddf: 90                           \tnop\n  403de0: 51                           \tpushl\t%ecx\n  403de1: a1 fc 39 7a 00               \tmovl\t0x7a39fc, %eax\n  403de6: 8b 48 04                     \tmovl\t0x4(%eax), %ecx\n  403de9: 56                           \tpushl\t%esi\n  403dea: 8b 71 04                     \tmovl\t0x4(%ecx), %esi\n  403ded: 85 f6                        \ttestl\t%esi, %esi\n  403def: 74 43                        \tje\t0x403e34 <.text+0x2e34>\n  403df1: 8b 86 bc 04 00 00            \tmovl\t0x4bc(%esi), %eax\n  403df7: 85 c0                        \ttestl\t%eax, %eax\n  403df9: 74 39                        \tje\t0x403e34 <.text+0x2e34>\n  403dfb: 6a 00                        \tpushl\t$0x0\n  403dfd: ff 15 e8 d1 73 00            \tcalll\t*0x73d1e8\n  403e03: 50                           \tpushl\t%eax\n  403e04: ff 15 f4 d1 73 00            \tcalll\t*0x73d1f4\n  403e0a: 8b ce                        \tmovl\t%esi, %ecx\n  403e0c: e8 3f 0e 1f 00               \tcalll\t0x5f4c50 <.text+0x1f3c50>\n  403e11: 83 3d bc 3c 7a 00 01         \tcmpl\t$0x1, 0x7a3cbc\n  403e18: 0f 85 f1 00 00 00            \tjne\t0x403f0f <.text+0x2f0f>\n  403e1e: a1 c0 3c 7a 00               \tmovl\t0x7a3cc0, %eax\n  403e23: 85 c0                        \ttestl\t%eax, %eax\n  403e25: 0f 85 e4 00 00 00            \tjne\t0x403f0f <.text+0x2f0f>\n  403e2b: 5e                           \tpopl\t%esi\n  403e2c: 83 c4 04                     \taddl\t$0x4, %esp\n  403e2f: e9 cc df ff ff               \tjmp\t0x401e00 <.text+0xe00>\n  403e34: ff 0d b8 3c 7a 00            \tdecl\t0x7a3cb8\n  403e3a: 79 0d                        \tjns\t0x403e49 <.text+0x2e49>\n  403e3c: c7 05 b8 3c 7a 00 00 00 00 00\tmovl\t$0x0, 0x7a3cb8\n  403e46: 5e                           \tpopl\t%esi\n  403e47: 59                           \tpopl\t%ecx\n  403e48: c3                           \tretl\n  403e49: 6a 00                        \tpushl\t$0x0\n  403e4b: ff 15 e8 d1 73 00            \tcalll\t*0x73d1e8\n  403e51: 50                           \tpushl\t%eax\n  403e52: ff 15 f4 d1 73 00            \tcalll\t*0x73d1f4\n  403e58: 85 f6                        \ttestl\t%esi, %esi\n  403e5a: 74 07                        \tje\t0x403e63 <.text+0x2e63>\n  403e5c: 8b ce                        \tmovl\t%esi, %ecx\n  403e5e: e8 ed 0d 1f 00               \tcalll\t0x5f4c50 <.text+0x1f3c50>\n  403e63: a1 fc d1 78 00               \tmovl\t0x78d1fc, %eax\n  403e68: 85 c0                        \ttestl\t%eax, %eax\n  403e6a: 74 29                        \tje\t0x403e95 <.text+0x2e95>\n  403e6c: 85 f6                        \ttestl\t%esi, %esi\n  403e6e: c7 05 fc d1 78 00 00 00 00 00\tmovl\t$0x0, 0x78d1fc\n  403e78: 74 1b                        \tje\t0x403e95 <.text+0x2e95>\n  403e7a: 8d 54 24 04                  \tleal\t0x4(%esp), %edx\n  403e7e: 52                           \tpushl\t%edx\n  403e7f: 68 f8 d1 78 00               \tpushl\t$0x78d1f8               # imm = 0x78D1F8\n  403e84: 68 f4 d1 78 00               \tpushl\t$0x78d1f4               # imm = 0x78D1F4\n  403e89: 68 f0 d1 78 00               \tpushl\t$0x78d1f0               # imm = 0x78D1F0\n  403e8e: 8b ce                        \tmovl\t%esi, %ecx\n  403e90: e8 4b ce 1e 00               \tcalll\t0x5f0ce0 <.text+0x1efce0>\n  403e95: 83 3d bc 3c 7a 00 01         \tcmpl\t$0x1, 0x7a3cbc\n  403e9c: 75 71                        \tjne\t0x403f0f <.text+0x2f0f>\n  403e9e: a1 c0 3c 7a 00               \tmovl\t0x7a3cc0, %eax\n  403ea3: 85 c0                        \ttestl\t%eax, %eax\n  403ea5: 75 68                        \tjne\t0x403f0f <.text+0x2f0f>\n  403ea7: 81 3d f0 d1 78 00 80 02 00 00\tcmpl\t$0x280, 0x78d1f0        # imm = 0x280\n  403eb1: 75 1e                        \tjne\t0x403ed1 <.text+0x2ed1>\n  403eb3: 81 3d f4 d1 78 00 e0 01 00 00\tcmpl\t$0x1e0, 0x78d1f4        # imm = 0x1E0\n  403ebd: 75 12                        \tjne\t0x403ed1 <.text+0x2ed1>\n  403ebf: 80 3d f8 d1 78 00 20         \tcmpb\t$0x20, 0x78d1f8",
+    "stderr": "",
+    "success": true,
+    "tool": "C:\\Program Files\\LLVM\\bin\\llvm-objdump.exe",
+    "total_lines": 127
+  },
+  "summary": "objdump disassemble: 127 lines of output.",
+  "confidence": "observed",
+  "authority": "outside-service",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "raw_tool_output",
+      "message": "This is the external tool's own text; its format can change between versions and is not checked by Craft Anything."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 127,
+    "total": 127
+  },
+  "locations": [],
+  "links": []
+}

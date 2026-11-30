@@ -1,0 +1,28 @@
+=== kotor-widescreen --nvidia-status (read-only), 2026-11-25 19:58
+profile for swkotor.exe: true
+threaded optimization: on
+present method: not set (driver default: auto)
+
+=== latest game crash records
+  Date: 2026-11-25T19:52:35.0380000Z
+Faulting application name: swkotor.exe, version: 1.0.3.0, time stamp: 0x00000000
+Faulting module name: nvoglv32.dll, version: 32.0.16.2101, time stamp: 0x6ad5de5f
+Fault offset: 0x0089cd2c
+  Date: 2026-11-25T19:34:31.7440000Z
+Faulting application name: swkotor.exe, version: 1.0.3.0, time stamp: 0x00000000
+Faulting module name: nvoglv32.dll, version: 32.0.16.2101, time stamp: 0x6ad5de5f
+Fault offset: 0x0089cd2c
+  Date: 2026-11-25T05:33:28.7890000Z
+Faulting application name: swkotor.exe, version: 1.0.3.0, time stamp: 0x00000000
+Faulting module name: nvoglv32.dll, version: 32.0.16.2101, time stamp: 0x6ad5de5f
+Fault offset: 0x0089cd2c
+  Date: 2026-11-25T05:13:55.6970000Z
+Faulting application name: swkotor.exe, version: 1.0.3.0, time stamp: 0x00000000
+Faulting module name: nvoglv32.dll, version: 32.0.16.2101, time stamp: 0x6ad5de5f
+Fault offset: 0x005aff0b
+  Date: 2026-11-24T05:31:36.8520000Z
+Faulting module name: CoreMessagingXP.dll, version: 10.0.27200.1024, time stamp: 0x2c84b186
+Fault offset: 0x0000000000093b66
+  Date: 2026-11-24T05:27:42.7180000Z
+Faulting module name: CoreMessagingXP.dll, version: 10.0.27200.1024, time stamp: 0x2c84b186
+Fault offset: 0x0000000000093b66

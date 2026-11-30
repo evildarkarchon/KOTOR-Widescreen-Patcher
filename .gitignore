@@ -1,0 +1,14 @@
+# Rust build artifacts
+target/
+**/*.rs.bk
+*.pdb
+
+# Session and runtime logs
+agent-session.jsonl
+*.log
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

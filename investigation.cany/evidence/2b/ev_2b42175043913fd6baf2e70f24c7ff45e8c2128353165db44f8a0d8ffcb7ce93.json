@@ -1,0 +1,38 @@
+{
+  "id": "ev_2b42175043913fd6baf2e70f24c7ff45e8c2128353165db44f8a0d8ffcb7ce93",
+  "subject": {
+    "kind": "pe",
+    "sha256": "c15ad75714620106477695484a8364bb55ef794c54682e15f715533f4466472d",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_function_find",
+  "params": {
+    "address": "0x61f8d1"
+  },
+  "result": {
+    "address": "0x61f8d1",
+    "entry": "0x61f880",
+    "function": "sub_61f880",
+    "offset": 81
+  },
+  "summary": "0x61f8d1 is inside sub_61f880 (+0x51).",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [],
+  "coverage": {
+    "status": "unknown"
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x61f8d1"
+    }
+  ],
+  "links": []
+}

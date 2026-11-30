@@ -1,0 +1,56 @@
+{
+  "id": "ev_75be4219db2da218ed2ba2caf624a50dc7b0e3c7b031f08aa5d81ab9c9a02d48",
+  "subject": {
+    "kind": "pe",
+    "sha256": "9c10e0450a6eeca417e036e3cde7474fed1f0a92aab018446d156944dea91435",
+    "name": "swkotor.exe.widescreen-backup"
+  },
+  "operation": "native_objdump_run",
+  "params": {
+    "limit": 2000,
+    "offset": 0,
+    "operation": "disassemble",
+    "path": "E:\\Games\\GOG\\Star Wars - KotOR\\swkotor.exe.widescreen-backup",
+    "start_address": "0x44e9d0",
+    "stop_address": "0x44ea10"
+  },
+  "result": {
+    "arguments": [
+      "-d",
+      "--start-address=0x44e9d0",
+      "--stop-address=0x44ea10",
+      "E:\\Games\\GOG\\Star Wars - KotOR\\swkotor.exe.widescreen-backup"
+    ],
+    "duration_ms": 30,
+    "exit_code": 0,
+    "limit": 2000,
+    "offset": 0,
+    "output": "\nE:\\Games\\GOG\\Star Wars - KotOR\\swkotor.exe.widescreen-backup:\tfile format coff-i386\n\nDisassembly of section .text:\n\n00401000 <.text>:\n  44e9d0: 8b e5                        \tmovl\t%ebp, %esp\n  44e9d2: 5d                           \tpopl\t%ebp\n  44e9d3: c2 1c 00                     \tretl\t$0x1c\n  44e9d6: 90                           \tnop\n  44e9d7: 90                           \tnop\n  44e9d8: 90                           \tnop\n  44e9d9: 90                           \tnop\n  44e9da: 90                           \tnop\n  44e9db: 90                           \tnop\n  44e9dc: 90                           \tnop\n  44e9dd: 90                           \tnop\n  44e9de: 90                           \tnop\n  44e9df: 90                           \tnop\n  44e9e0: 8b 81 b4 00 00 00            \tmovl\t0xb4(%ecx), %eax\n  44e9e6: 85 c0                        \ttestl\t%eax, %eax\n  44e9e8: 74 3d                        \tje\t0x44ea27 <.text+0x4da27>\n  44e9ea: 8b 44 24 08                  \tmovl\t0x8(%esp), %eax\n  44e9ee: 85 c0                        \ttestl\t%eax, %eax\n  44e9f0: 8b 54 24 04                  \tmovl\t0x4(%esp), %edx\n  44e9f4: 89 91 a0 00 00 00            \tmovl\t%edx, 0xa0(%ecx)\n  44e9fa: 89 81 a4 00 00 00            \tmovl\t%eax, 0xa4(%ecx)\n  44ea00: 89 15 d4 d1 78 00            \tmovl\t%edx, 0x78d1d4\n  44ea06: a3 d8 d1 78 00               \tmovl\t%eax, 0x78d1d8\n  44ea0b: 75 05                        \tjne\t0x44ea12 <.text+0x4da12>\n  44ea0d: b8 01 00 00 00               \tmovl\t$0x1, %eax",
+    "stderr": "",
+    "success": true,
+    "tool": "C:\\Program Files\\LLVM\\bin\\llvm-objdump.exe",
+    "total_lines": 31
+  },
+  "summary": "objdump disassemble: 31 lines of output.",
+  "confidence": "observed",
+  "authority": "outside-service",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "raw_tool_output",
+      "message": "This is the external tool's own text; its format can change between versions and is not checked by Craft Anything."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 31,
+    "total": 31
+  },
+  "locations": [],
+  "links": []
+}

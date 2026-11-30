@@ -1,0 +1,20 @@
+{
+  "id": "unk_eaff0084f6bef71d",
+  "revision": 2,
+  "question": "At widescreen sizes the HUD uses the 800x600 layout (mipc28x6) and its root is stretched to the screen; are its corner elements anchored to the screen edges or do some stay at 800x600 positions?",
+  "severity": "medium",
+  "domain": "gui",
+  "status": "resolved",
+  "probes": [
+    "Run the patched game at 1920x1080 and screenshot the in-game HUD",
+    "Decode mipc28x6.gui from the game's archives and check element extents"
+  ],
+  "evidence_for": [
+    "ev_6295a48a536ca71abde6f42737fb03b0171c7f763f9ee13af81a25b85d922b19",
+    "ev_83e97d3b84a157d85fab193bab06a08281af12d38a3eade2467a6aeda83dc54e",
+    "ev_7843e24233f1fbc937751a4b39e4e64e5cfc74d74dc47d3c9ca511807d56b273",
+    "ev_91230268e9f8311c326ba5b3fd6088f1dbd0197964d5a0d34ff2b7f9d273cab5"
+  ],
+  "evidence_against": [],
+  "resolution": "Not anchored: HUD files place every control in absolute pixels for one size, and sub_68c100 marks the panel so it isn't centred, so the 800x600 HUD sits top-left at other sizes; 1280x720/800 load no HUD. Comparing mipc28x6 with mipc216x12 gives each control's edge (0/½/1 of the extra size); the tool generates a made-to-fit HUD into Override and a two-site patch of sub_68c100 routes every non-built-in size to it. Seeing it in the running game is tracked separately."
+}

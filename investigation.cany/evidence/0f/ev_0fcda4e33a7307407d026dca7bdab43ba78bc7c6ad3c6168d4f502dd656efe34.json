@@ -1,0 +1,91 @@
+{
+  "id": "ev_0fcda4e33a7307407d026dca7bdab43ba78bc7c6ad3c6168d4f502dd656efe34",
+  "subject": {
+    "kind": "pe",
+    "sha256": "c15ad75714620106477695484a8364bb55ef794c54682e15f715533f4466472d",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_function_callers_list",
+  "params": {
+    "function": "0x5e3c20"
+  },
+  "result": {
+    "address_taken": 0,
+    "callers": [
+      {
+        "caller": "0x5eda00",
+        "name": "sub_5eda00",
+        "site": "0x5f6ae9"
+      },
+      {
+        "caller": "0x5eda10",
+        "name": "sub_5eda10",
+        "site": "0x5f6b23"
+      },
+      {
+        "caller": "0x5f6c60",
+        "name": "sub_5f6c60",
+        "site": "0x5f6de6"
+      },
+      {
+        "caller": "0x5f6e20",
+        "name": "sub_5f6e20",
+        "site": "0x5f6ee3"
+      },
+      {
+        "caller": "0x5f6f20",
+        "name": "sub_5f6f20",
+        "site": "0x5f6f69"
+      },
+      {
+        "caller": "0x5f6f20",
+        "name": "sub_5f6f20",
+        "site": "0x5f714e"
+      },
+      {
+        "caller": "0x602af0",
+        "name": "sub_602af0",
+        "site": "0x602b38"
+      },
+      {
+        "caller": "0x602af0",
+        "name": "sub_602af0",
+        "site": "0x602be6"
+      },
+      {
+        "caller": "0x62f780",
+        "name": "sub_62f780",
+        "site": "0x62f7bf"
+      }
+    ],
+    "entry": "0x5df540",
+    "function": "sub_5df540"
+  },
+  "summary": "sub_5df540 is called from 9 places.",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "direct_calls_only",
+      "message": "callers that reach it through function pointers are not listed (see address_taken)"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 9,
+    "total": 9
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x5df540"
+    }
+  ],
+  "links": []
+}

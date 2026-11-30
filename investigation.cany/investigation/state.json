@@ -1,0 +1,142 @@
+{
+  "revision": 21,
+  "brief": {
+    "question": "How does swkotor.exe (GOG, v1.03) choose, list and validate screen resolutions and aspect ratio, and what exact code/data would a mod change to allow every monitor resolution and correct 16:9?",
+    "purpose": "Modding: build a widescreen/resolution patcher tool for the person's own copy of the game",
+    "targets": [
+      "E:\\Games\\GOG\\Star Wars - KotOR\\swkotor.exe"
+    ],
+    "constraints": [
+      "Never modify the game folder from the investigation; the tool patches only after the person chooses to, with a backup",
+      "Static analysis only (nothing run)"
+    ],
+    "done_when": "Resolution list/validation code, ini keys, projection/FOV and GUI layout constants are located with addresses and documented in MECHANICS.md, and an egui patcher app builds."
+  },
+  "plan": [],
+  "hypotheses": [],
+  "findings": [
+    {
+      "id": "fnd_1",
+      "statement": "sub_5f0c60 (file offset 0x1f0c60) is the only resolution whitelist: it accepts exactly 800x600, 1024x768, 1280x960, 1280x1024 and 1600x1200. sub_5f0ce0 uses it when reading Width/Height from swkotor.ini [Graphics Options] (falls back to 800x600), and the Options→Resolution list (sub_6e0710, via sub_5ee2b0) uses it to filter EnumDisplaySettings modes. Replacing its body with 'mov eax,1; ret 8' (B8 01 00 00 00 C2 08 00) lets every monitor mode through.",
+      "evidence_ids": [
+        "ev_6cd1e39ff68bd8783f97905ccedc6f3d95f47c38c01814a8a1d09f5abf0c62d6",
+        "ev_3d5a9f0adc49e71721b316b9a741c415b5d22f5f4dc5de8553f7312975364b07",
+        "ev_f277992243c8e26212ccaa0676f542ebcf15dfda9b44988724e272381c1242e7",
+        "ev_c4d7fce563ab5e724f2f7db5956afc5a403e1fe2c6044cb223f0b0a5a53742c2",
+        "ev_a6e2f5cd7b19fa54c20f0d906b6fffdcfd82240e648b8cbbbe398b767bab8815"
+      ],
+      "confidence": "observed"
+    },
+    {
+      "id": "fnd_2",
+      "statement": "The 3D camera (sub_45c540 → gluPerspective via sub_45c300) computes aspect = viewport width / viewport height from glGetIntegerv(GL_VIEWPORT) with a fixed vertical FOV, so widescreen gives a wider view (Hor+) without stretching; no projection patch is needed. GUI panels (sub_40ba20) are offset by -(screenW-640)/2, -(screenH-480)/2, i.e. menus are 640x480 boxes centred on any screen.",
+      "evidence_ids": [
+        "ev_2a4f814c3609b3d71bfeae030c066bad9e23c574b1ae23006c13a963a053b5ca",
+        "ev_46a8cf54255e17af7a97473a209716b0cabfa0ba4b0cd0e8acded6295fe37337",
+        "ev_91230268e9f8311c326ba5b3fd6088f1dbd0197964d5a0d34ff2b7f9d273cab5"
+      ],
+      "confidence": "derived"
+    },
+    {
+      "id": "fnd_3",
+      "statement": "Refresh rate: sub_5f0ce0 clamps RefreshRate below 60 up to 60 and, unless AllowHighMonitorFrequency is set in [Graphics Options], resets anything above 85 to 60; the options list likewise hides >85 Hz modes (float 85.0 at 0x752c90). Colour depth is forced to 32. AllowWindowedMode (read in sub_5ed860 into 0x7a3a30) is needed for windowed play. HUD layout is picked by width in sub_68c100 (mipc28x6 default for unknown widths) and tooltips in sub_6277c0 (tooltip6X4 default); font size suffix switches to 'b' at width ≥1280 (sub_40b360).",
+      "evidence_ids": [
+        "ev_3d5a9f0adc49e71721b316b9a741c415b5d22f5f4dc5de8553f7312975364b07",
+        "ev_bbb38f2bb84388c4f4b2846fed9d4bfc962ebabb137bbadb1e228deaf6f79a97",
+        "ev_6788f1bd8dd473188a55e5c7b5401cf71472cb6115359095fb494f92e8213208",
+        "ev_60828e898053afc054d76a38649eec192763d1e34a73a1463dc378f3a0ab3ef6",
+        "ev_d13f2dd50b6c4f1efd92411ab9a354d228cebbed804db059c27f177ad0e38b26",
+        "ev_3969565c73cdbfaf28a0c4351916b26dc382c56c0c9cdca2e2dd77e833197f6b"
+      ],
+      "confidence": "observed"
+    },
+    {
+      "id": "fnd_4",
+      "statement": "HUD layouts are fixed-pixel per size and the HUD panel skips menu centring (sub_68c100 sets panel flag bit 1 at 0x68c57d), so non-built-in sizes show the 800x600 HUD in the top-left corner, and 1280-wide sizes other than 960/1024 tall load no HUD (jne at 0x68c537). A two-site rewrite (0x68c4de, 0x68c529) routes only exact built-in sizes to built-in layouts and every other size to mipc28x6; disassembly of a patched copy confirmed all jump targets.",
+      "evidence_ids": [
+        "ev_6295a48a536ca71abde6f42737fb03b0171c7f763f9ee13af81a25b85d922b19",
+        "ev_83e97d3b84a157d85fab193bab06a08281af12d38a3eade2467a6aeda83dc54e",
+        "ev_7843e24233f1fbc937751a4b39e4e64e5cfc74d74dc47d3c9ca511807d56b273"
+      ],
+      "confidence": "derived"
+    },
+    {
+      "id": "fnd_5",
+      "statement": "Ghidra pseudo-C confirms: the Options list (FUN_006e0710) only offers 32-bit modes whose refresh is 0/1 or above 59 Hz and, without AllowHighMonitorFrequency, at most 85 Hz; the mode switch (FUN_005f1830) opens a window only when AllowWindowedMode is set, the desktop is at least 640x480 and larger than the game in both directions, otherwise full screen. The camera (FUN_0045c540) uses aspect = viewport w/h and switches to orthographic when FOV <= 0.0.",
+      "evidence_ids": [
+        "ev_f5519cfe932e6878d7ed86e10cc59be9d8bd7fea7bc1f9c38ffe7931490e5d2b",
+        "ev_bcab3524fd64bce5e1c183ea2dd1723c07a7e6bcd579ea52afbdb5cbe3d98e4f",
+        "ev_c45576fc4f05c086b839b5c7e06a3ba1fcf3d928e609de9394cbf704f6cf5cb8",
+        "ev_a5f736dfed35a9e8e8d9730447156804a1a25b20f3283597133183c1d8c5154d",
+        "ev_4faab0b5afe1dae8a938d87aa916802ff1416070459ab62c79c1efb60a847934"
+      ],
+      "confidence": "observed"
+    },
+    {
+      "id": "fnd_6",
+      "statement": "The in-game screenshot (action 0x50 → sub_4211a0) uses none of the patched code. It can crash on its own: the no-HUD path (sub_420f20) calls the \"camera\" object without a null check, the TGA writer (sub_45f2a0) fwrites to an unchecked fopen result, and up to four unchecked w×h×3 allocations live at once (44 MB at 2560x1440) in a 2 GB (not Large Address Aware, Characteristics 0x010F) process. Pixel format is GL_RGB (3 bytes), matching the buffer, so there's no size overflow.",
+      "evidence_ids": [
+        "ev_7cfa5cfc7fa52ce231c5f5c293ba181f3c2550df3ecb6095186a7caaccc95317",
+        "ev_6046273e78181967e3339299c88e20e3a323bdc8f67775abcc607f974ec35ef7",
+        "ev_ca75d85796fee042fa7acdce27d0e77df6928c215a211085ac87d90340e13db3",
+        "ev_fd98f5ef36f6d2017aa12cb703849efb2e911fffbe4853d3012c0c9b45095c85",
+        "ev_dbe5d71b757f926fca153c88343af80511c3c5fa5b5118ffb7466fe02e8ccf6d",
+        "ev_813ca0c0fec160f8fccafe4695f4b0c2a5a98016d3f51fabb40cb56d9bca0fb7",
+        "ev_355aab622bc62967c3f205300dbc7ccb1094447bb82716faf0c510972dbf6f41",
+        "ev_3c9df4c7ec83bb521b96013059c1c6598557ee32a9dca7d246c14b50d2a890c1"
+      ],
+      "confidence": "derived"
+    },
+    {
+      "id": "fnd_7",
+      "statement": "Mouse look = [Game Options] Mouse Look (bit 0x2 of [opts+8]) XOR the LeftLookabout/RightLookabout hold (Left/Right Ctrl, actions 0xDB/0xDC → DAT_008338f0), evaluated in FUN_006227e0/0x61f880/0x620530. The keyboard is DirectInput GUID_SysKeyboard at cooperative level 6 (foreground), the mouse GUID_SysMouse at level 0xA (background). None of this reads the screen size or the patched bytes, and the generated HUD differs from the original mipc28x6 only in 111 EXTENT values; LBL_ARROW_MARGIN only bounds off-screen target arrows.",
+      "evidence_ids": [
+        "ev_a56568e08089b71a2e7d9bca4c7c8437173cadfd24a1bfd0e189c2017d675880",
+        "ev_c85ccd586ef17d67de2ccd22a24380d7b64c7424c0bfab2de6ae8b047a4e2bce",
+        "ev_15d0651977e76c218de4b2a29719980322fd8eb558f7bdfca26c780bf57edd2b",
+        "ev_45af0d19c53ebe88f671d5796578df1dd6351a71596a7b29a9cac2fd39e3fe62",
+        "ev_c739026d4995efc93be5d7a721eab6d9916fac4551d49015bfd4819145bdff33",
+        "ev_e5f9f9cfd2660396169287d7fb8c1a89ecc733d299dd6919e295c9355748f3d3",
+        "ev_b378a3099b8884ba59283f9383cd112365cbc1c9d6d96eafe0814418208b6aaa"
+      ],
+      "confidence": "derived"
+    },
+    {
+      "id": "fnd_8",
+      "statement": "Every screen switch (FUN_00403800) destroys and recreates the game window and input object; each movie switches to 640x480 and back (0x403d87, 0x403ea7). On regaining focus the input layer (sub_5e3c20) re-acquires devices and flushes queued keyboard/mouse events (sub_5e3010/sub_5e3080), but never clears the hold flags 0x8338F0 (Ctrl look-about = mouse look), 0x8338F4 (mouse button) and 0x8338F8 (Shift). A release lost across the switch leaves mouse look stuck on. Optional patches were built: release-held-keys (hook 0x5e3ca7 → cave 0x73cf00) and movies-keep-screen; both verified by disassembly of a patched copy.",
+      "evidence_ids": [
+        "ev_2bafbda99acbf3051ca705b86ad46073146292e5ec60c61a2ddb44986ac2262f",
+        "ev_43a424ba4a45698ae018572c4a2e3b901ef59834d15dfd61dab1f8b0d0531ede",
+        "ev_7e3790f0553422fed449c4df898adbb8305e39d38ef4b9b491128da49dad0ebb",
+        "ev_a5a690a705c06d33efcb3db59719176bf1efca7c6b240c6459a8bc68422cbdcd",
+        "ev_42daf000dc9f15eb717cd461ec74ba48bcf92692500ce225e0b8f772112e2b7c",
+        "ev_21b8fc1956ce93bec7bf7eeab531e313ae6d09de62a17d67afa84c43e49504f3",
+        "ev_abed95e1fb099fbe6277a8e997bb45c888e56b69467c49b771d394dcc40df707"
+      ],
+      "confidence": "derived"
+    },
+    {
+      "id": "fnd_9",
+      "statement": "The 19:34 crash reported while clicking a dialogue choice with the key-release experiment on was inside nvoglv32.dll at offset 0x0089cd2c, the same module and offset as the 05:33 crash from before the experiment existed. The 640x480 screen switch sub_403cf0, which rebuilds the window and GL context, is reached from both the movie player (sub_602af0) and the module loader (sub_4ba920 → sub_5edb20), so dialogue choices that start cutscenes or area loads pass through it.",
+      "evidence_ids": [
+        "ev_8be89f98c996189fc4c476f01e2e194f5a2dcff5bea66a3fa2386263789956e5",
+        "ev_b9b52f3aa46ffdeddfef1ba0b6a182450337f7bb38b32f645ca8e065fb76961f",
+        "ev_c5cd202f6dd5044582507541d453c6669c74e206cbb4dadc4fb9ff2c90ed0135",
+        "ev_e88e3de17f0cfc86ab27091a26b62a337a0c73a1e8e3677eebae3ccbe1312db8",
+        "ev_0738fd83fe9d72bda93d3136b2d0e1fce65c990dec575167ed8e3d10af35476e"
+      ],
+      "confidence": "derived"
+    },
+    {
+      "id": "fnd_10",
+      "statement": "All recorded game crashes are inside NVIDIA's OpenGL driver (nvoglv32.dll 32.0.16.2101), four at offset 0x0089cd2c, including one with no experiments on. NVIDIA's built-in profile for swkotor.exe has Threaded optimization ON, and the OpenGL present method is unset (auto). The tool now reads these through NVAPI DRS and offers to set threaded optimization off and the native present method for swkotor.exe, with put-back; only the read path has been run.",
+      "evidence_ids": [
+        "ev_381d3b28d5d7d97a97baed811d8adcdc614868256ea7dbcaa5100c50174ab212",
+        "ev_8be89f98c996189fc4c476f01e2e194f5a2dcff5bea66a3fa2386263789956e5"
+      ],
+      "confidence": "observed"
+    }
+  ],
+  "handoff": "Turn 10 (NVIDIA driver crashes even without experiments): all crashes in nvoglv32.dll, 4 at 0x0089cd2c (incl. 19:52 with no experiments). New src/nvidia.rs: NVAPI DRS via nvapi64.dll nvapi_QueryInterface (ids + struct sizes documented, size asserts), reads/sets for swkotor.exe Threaded optimization (0x20C1221E: 0 auto/1 on/2 off) and present method (0x20D690F8: 0 native/1 DXGI layered/2 auto); make_safe stores previous values in %APPDATA%\\kotor-widescreen\\nvidia-undo.txt (first only), put_back restores (unset → auto), write path reads back to verify. `--nvidia-status` CLI prints read-only status — run here: profile exists, threaded optimization ON, present unset. Write path NOT run (person's driver unchanged). \"NVIDIA driver\" section is now first after the change list. research/nvidia-status.txt holds the reading (ev_381d3b28…). 20 tests; rebuild_check passes. Open: new unk (do the safe NVIDIA settings stop the crash?), unk_f8f30e678e2e1b2b, unk_1d71cf777de0fbff, unk_209ddb7397ba913c. Running tool copies lock target/debug exe — rename aside before builds.",
+  "updated": "2026-11-26T03:59:17Z"
+}

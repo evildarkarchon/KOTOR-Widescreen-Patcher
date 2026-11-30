@@ -1,0 +1,45 @@
+{
+  "id": "ev_4faab0b5afe1dae8a938d87aa916802ff1416070459ab62c79c1efb60a847934",
+  "subject": {
+    "kind": "pe",
+    "sha256": "9c10e0450a6eeca417e036e3cde7474fed1f0a92aab018446d156944dea91435",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_function_pseudocode",
+  "params": {
+    "function": "0x5f0ce0"
+  },
+  "result": {
+    "engine": "ghidra",
+    "entry": "0x5f0ce0",
+    "function": "FUN_005f0ce0",
+    "pseudo_code": "\r\nundefined1 * FUN_005f0ce0(undefined4 *param_1,undefined4 *param_2,char *param_3,uint *param_4)\r\n\r\n{\r\n  undefined4 uVar1;\r\n  int iVar2;\r\n  int extraout_ECX;\r\n  undefined8 uVar3;\r\n  undefined1 *puVar4;\r\n  undefined1 *puVar5;\r\n  undefined1 *puStack_68;\r\n  char *pcStack_64;\r\n  undefined1 *puStack_60;\r\n  undefined1 *puStack_5c;\r\n  undefined1 *puStack_58;\r\n  char *pcStack_54;\r\n  undefined1 local_40 [4];\r\n  undefined1 uStack_3c;\r\n  undefined1 local_38 [8];\r\n  undefined1 local_30 [4];\r\n  undefined1 uStack_2c;\r\n  undefined1 local_28 [8];\r\n  undefined1 local_20 [4];\r\n  undefined1 uStack_1c;\r\n  void *pvStack_14;\r\n  undefined1 *puStack_10;\r\n  undefined4 local_c;\r\n  \r\n  local_c = 0xffffffff;\r\n  puStack_10 = &LAB_00725810;\r\n  pvStack_14 = ExceptionList;\r\n  pcStack_54 = (char *)0x5f0d0e;\r\n  ExceptionList = &pvStack_14;\r\n  FUN_005b3190();\r\n  local_c = 0;\r\n  pcStack_54 = (char *)0x5f0d1f;\r\n  FUN_005e6750();\r\n  pcStack_54 = \"Width\";\r\n  local_c._0_1_ = 1;\r\n  puStack_58 = (undefined1 *)0x5f0d33;\r\n  FUN_005e5a90();\r\n  pcStack_54 = \"Graphics Options\";\r\n  local_c._0_1_ = 2;\r\n  puStack_58 = (undefined1 *)0x5f0d46;\r\n  FUN_005e5a90();\r\n  pcStack_54 = \".\\\\swkotor.ini\";\r\n  local_c._0_1_ = 3;\r\n  puStack_58 = (undefined1 *)0x5f0d59;\r\n  FUN_005e5a90();\r\n  pcStack_54 = local_20;\r\n  puStack_58 = local_28;\r\n  puStack_5c = local_30;\r\n  puStack_60 = local_38;\r\n  local_c = CONCAT31(local_c._1_3_,4);\r\n  pcStack_64 = (char *)0x5f0d7b;\r\n  FUN_005e67c0();\r\n  uStack_1c = 3;\r\n  pcStack_64 = (char *)0x5f0d8d;\r\n  FUN_005e5c20();\r\n  uStack_1c = 2;\r\n  pcStack_64 = (char *)0x5f0d9b;\r\n  FUN_005e5c20();\r\n  uStack_1c = 1;\r\n  pcStack_64 = (char *)0x5f0da8;\r\n  FUN_005e5c20();\r\n  pcStack_64 = (char *)0x5f0db1;\r\n  uVar1 = FUN_005e5630();\r\n  pcStack_64 = \"Height\";\r\n  *param_1 = uVar1;\r\n  puStack_68 = (undefined1 *)0x5f0dc4;\r\n  FUN_005e5a90();\r\n  pcStack_64 = \"Graphics Options\";\r\n  uStack_1c = 5;\r\n  puStack_68 = (undefined1 *)0x5f0dd7;\r\n  FUN_005e5a90();\r\n  pcStack_64 = \".\\\\swkotor.ini\";\r\n  uStack_1c = 6;\r\n  puStack_68 = (undefined1 *)0x5f0dea;\r\n  FUN_005e5a90();\r\n  pcStack_64 = local_40;\r\n  puStack_68 = local_38;\r\n  puVar5 = &stack0xffffffb8;\r\n  uStack_1c = 7;\r\n  FUN_005e67c0(puVar5,local_30);\r\n  uStack_2c = 6;\r\n  FUN_005e5c20();\r\n  uStack_2c = 5;\r\n  FUN_005e5c20();\r\n  uStack_2c = 1;\r\n  FUN_005e5c20();\r\n  uVar1 = FUN_005e5630();\r\n  *param_2 = uVar1;\r\n  *param_3 = ' ';\r\n  FUN_005e5a90(\"AllowHighMonitorFrequency\");\r\n  uStack_2c = 8;\r\n  FUN_005e5a90(\"Graphics Options\");\r\n  uStack_2c = 9;\r\n  FUN_005e5a90(\".\\\\swkotor.ini\");\r\n  puVar4 = local_40;\r\n  uStack_2c = 10;\r\n  iVar2 = FUN_005e67c0(&puStack_58,puVar4,&stack0xffffffb8,&stack0xffffffb0);\r\n  uStack_3c = 9;\r\n  FUN_005e5c20();\r\n  uStack_3c = 8;\r\n  FUN_005e5c20();\r\n  uStack_3c = 1;\r\n  FUN_005e5c20();\r\n  if (iVar2 == 0) {\r\n    *(undefined4 *)(puVar5 + 0x4c0) = 0;\r\n  }\r\n  else {\r\n    iVar2 = FUN_005e5630();\r\n    *(uint *)(puVar5 + 0x4c0) = (uint)(iVar2 != 0);\r\n  }\r\n  FUN_005e5a90(\"RefreshRate\");\r\n  uStack_3c = 0xb;\r\n  FUN_005e5a90(\"Graphics Options\");\r\n  uStack_3c = 0xc;\r\n  FUN_005e5a90(\".\\\\swkotor.ini\");\r\n  uStack_3c = 0xd;\r\n  iVar2 = FUN_005e67c0(&puStack_68,&stack0xffffffb0,&puStack_58,&puStack_60);\r\n  FUN_005e5c20();\r\n  FUN_005e5c20();\r\n  FUN_005e5c20();\r\n  if (iVar2 == 0) {\r\n    *param_4 = DAT_0078d1dc;\r\n  }\r\n  else {\r\n    DAT_0078d1dc = FUN_005e5630();\r\n    *param_4 = DAT_0078d1dc;\r\n  }\r\n  uVar3 = FUN_005f0c60(*param_1,*param_2);\r\n  if ((int)uVar3 == 0) {\r\n    *param_1 = 800;\r\n    *(undefined4 *)((ulonglong)uVar3 >> 0x20) = 600;\r\n  }\r\n  if (*param_3 != ' ') {\r\n    *param_3 = ' ';\r\n  }\r\n  if (*param_4 < 0x3c) {\r\n    *param_4 = 0x3c;\r\n  }\r\n  if ((*(int *)(extraout_ECX + 0x4c0) == 0) && (0x55 < *param_4)) {\r\n    *param_4 = 0x3c;\r\n  }\r\n  FUN_005e67e0();\r\n  FUN_005e5c20();\r\n  ExceptionList = pcStack_54;\r\n  return puVar4;\r\n}\r\n\r\n",
+    "signature": "undefined1 * FUN_005f0ce0(undefined4 *param_1,undefined4 *param_2,char *param_3,uint *param_4);"
+  },
+  "summary": "Pseudo-C for FUN_005f0ce0 from the Deep engine (151 lines).",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "ghidra",
+    "engine_version": "12.1.4",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "deep_engine",
+      "message": "the pseudo-C comes from the external Deep engine (Ghidra), not the original source"
+    }
+  ],
+  "coverage": {
+    "status": "unknown"
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x5f0ce0"
+    }
+  ],
+  "links": [],
+  "carries_target_content": true
+}

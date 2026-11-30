@@ -1,0 +1,159 @@
+{
+  "id": "ev_44576f9df951aca27f121f1c5b195a0750d5791f2541ab5b96f2628ebd10a75d",
+  "subject": {
+    "kind": "pe",
+    "sha256": "9c10e0450a6eeca417e036e3cde7474fed1f0a92aab018446d156944dea91435",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_library_calls_list",
+  "params": {
+    "contains": "glu",
+    "kind": null,
+    "limit": 200,
+    "offset": 0,
+    "path": null
+  },
+  "result": {
+    "bound_modules": [],
+    "format": "pe",
+    "imports": [
+      {
+        "hint": 5,
+        "kind": "normal",
+        "library": "glu32.dll",
+        "name": "gluBuild2DMipmaps",
+        "slot": "0x73d030"
+      },
+      {
+        "hint": 15,
+        "kind": "normal",
+        "library": "glu32.dll",
+        "name": "gluErrorString",
+        "slot": "0x73d028"
+      },
+      {
+        "hint": 32,
+        "kind": "normal",
+        "library": "glu32.dll",
+        "name": "gluPerspective",
+        "slot": "0x73d02c"
+      }
+    ],
+    "libraries": [
+      {
+        "by_ordinal_only": 0,
+        "imports": 20,
+        "kinds": [
+          "normal"
+        ],
+        "name": "binkw32.dll"
+      },
+      {
+        "by_ordinal_only": 0,
+        "imports": 1,
+        "kinds": [
+          "normal"
+        ],
+        "name": "dinput8.dll"
+      },
+      {
+        "by_ordinal_only": 0,
+        "imports": 7,
+        "kinds": [
+          "normal"
+        ],
+        "name": "gdi32.dll"
+      },
+      {
+        "by_ordinal_only": 0,
+        "imports": 3,
+        "kinds": [
+          "normal"
+        ],
+        "name": "glu32.dll"
+      },
+      {
+        "by_ordinal_only": 0,
+        "imports": 5,
+        "kinds": [
+          "normal"
+        ],
+        "name": "imm32.dll"
+      },
+      {
+        "by_ordinal_only": 0,
+        "imports": 113,
+        "kinds": [
+          "normal"
+        ],
+        "name": "kernel32.dll"
+      },
+      {
+        "by_ordinal_only": 0,
+        "imports": 61,
+        "kinds": [
+          "normal"
+        ],
+        "name": "mss32.dll"
+      },
+      {
+        "by_ordinal_only": 0,
+        "imports": 2,
+        "kinds": [
+          "normal"
+        ],
+        "name": "ole32.dll"
+      },
+      {
+        "by_ordinal_only": 0,
+        "imports": 95,
+        "kinds": [
+          "normal"
+        ],
+        "name": "opengl32.dll"
+      },
+      {
+        "by_ordinal_only": 0,
+        "imports": 40,
+        "kinds": [
+          "normal"
+        ],
+        "name": "user32.dll"
+      },
+      {
+        "by_ordinal_only": 0,
+        "imports": 3,
+        "kinds": [
+          "normal"
+        ],
+        "name": "version.dll"
+      }
+    ],
+    "matching": 3,
+    "path": "E:\\Games\\GOG\\Star Wars - KotOR\\swkotor.exe",
+    "total": 350
+  },
+  "summary": "350 imported function(s) from 11 libraries.",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [],
+  "coverage": {
+    "status": "complete",
+    "examined": 3,
+    "total": 3
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "E:\\Games\\GOG\\Star Wars - KotOR\\swkotor.exe"
+    }
+  ],
+  "links": [],
+  "carries_target_content": true
+}

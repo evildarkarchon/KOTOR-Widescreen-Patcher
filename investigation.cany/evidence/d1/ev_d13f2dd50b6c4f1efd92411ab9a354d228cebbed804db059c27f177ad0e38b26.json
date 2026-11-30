@@ -1,0 +1,40 @@
+{
+  "id": "ev_d13f2dd50b6c4f1efd92411ab9a354d228cebbed804db059c27f177ad0e38b26",
+  "subject": {
+    "kind": "pe",
+    "sha256": "9c10e0450a6eeca417e036e3cde7474fed1f0a92aab018446d156944dea91435",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_function_disassemble",
+  "params": {
+    "function": "0x40b360"
+  },
+  "result": {
+    "assembly": "sub_40b360:\n  0x40b360  55                   push ebp\n  0x40b361  8b6c2408             mov ebp, [esp+8]\n  0x40b365  56                   push esi\n  0x40b366  57                   push edi\n  0x40b367  8bfd                 mov edi, ebp\n  0x40b369  be04e07300           mov esi, 0x73e004  ; \"fnt_console\"\n  0x40b36e  b90c000000           mov ecx, 0xc\n  0x40b373  33c0                 xor eax, eax\n  0x40b375  f3a6                 repe cmpsb [esi], [edi]\n  0x40b377  0f849b000000         je 0x40b418\nloc_40b37d:\n  0x40b37d  8bc5                 mov eax, ebp\n  0x40b37f  8d5001               lea edx, [eax+1]\nloc_40b382:\n  0x40b382  8a08                 mov cl, [eax]\n  0x40b384  40                   inc eax\n  0x40b385  84c9                 test cl, cl\n  0x40b387  75f9                 jne 0x40b382\nloc_40b389:\n  0x40b389  8b0dfc397a00         mov ecx, [0x7a39fc]\n  0x40b38f  8b4904               mov ecx, [ecx+4]\n  0x40b392  2bc2                 sub eax, edx\n  0x40b394  53                   push ebx\n  0x40b395  8bd8                 mov ebx, eax\n  0x40b397  e864231e00           call 0x5ed700  ; sub_5ed700\n  0x40b39c  0fb68080000000       movzx eax, byte ptr [eax+0x80]\n  0x40b3a3  48                   dec eax\n  0x40b3a4  7465                 je 0x40b40b\nloc_40b3a6:\n  0x40b3a6  48                   dec eax\n  0x40b3a7  744e                 je 0x40b3f7\nloc_40b3a9:\n  0x40b3a9  a1d4d17800           mov eax, [0x78d1d4]\n  0x40b3ae  3d00050000           cmp eax, 0x500\n  0x40b3b3  7d14                 jge 0x40b3c9\nloc_40b3b5:\n  0x40b3b5  0fb6d3               movzx edx, bl\n  0x40b3b8  5b                   pop ebx\n  0x40b3b9  5f                   pop edi\n  0x40b3ba  8d042a               lea eax, [edx+ebp]\n  0x40b3bd  5e                   pop esi\n  0x40b3be  c60061               mov byte ptr [eax], 0x61\n  0x40b3c1  c6400100             mov byte ptr [eax+1], 0\n  0x40b3c5  5d                   pop ebp\n  0x40b3c6  c20400               ret 4\nloc_40b3c9:\n  0x40b3c9  3dc4090000           cmp eax, 0x9c4\n  0x40b3ce  7d13                 jge 0x40b3e3\nloc_40b3d0:\n  0x40b3d0  0fb6c3               movzx eax, bl\n  0x40b3d3  5b                   pop ebx\n  0x40b3d4  5f                   pop edi\n  0x40b3d5  03c5                 add eax, ebp\n  0x40b3d7  5e                   pop esi\n  0x40b3d8  c60062               mov byte ptr [eax], 0x62\n  0x40b3db  c6400100             mov byte ptr [eax+1], 0\n  0x40b3df  5d                   pop ebp\n  0x40b3e0  c20400               ret 4\nloc_40b3e3:\n  0x40b3e3  0fb6cb               movzx ecx, bl\n  0x40b3e6  5b                   pop ebx\n  0x40b3e7  5f                   pop edi\n  0x40b3e8  8d0429               lea eax, [ecx+ebp]\n  0x40b3eb  5e                   pop esi\n  0x40b3ec  c60062               mov byte ptr [eax], 0x62\n  0x40b3ef  c6400100             mov byte ptr [eax+1], 0\n  0x40b3f3  5d                   pop ebp\n  0x40b3f4  c20400               ret 4\nloc_40b3f7:\n  0x40b3f7  0fb6d3               movzx edx, bl\n  0x40b3fa  5b                   pop ebx\n  0x40b3fb  5f                   pop edi\n  0x40b3fc  8d042a               lea eax, [edx+ebp]\n  0x40b3ff  5e                   pop esi\n  0x40b400  c60062               mov byte ptr [eax], 0x62\n  0x40b403  c6400100             mov byte ptr [eax+1], 0\n  0x40b407  5d                   pop ebp\n  0x40b408  c20400               ret 4\nloc_40b40b:\n  0x40b40b  0fb6c3               movzx eax, bl\n  0x40b40e  03c5                 add eax, ebp\n  0x40b410  c60061               mov byte ptr [eax], 0x61\n  0x40b413  c6400100             mov byte ptr [eax+1], 0\n  0x40b417  5b                   pop ebx\nloc_40b418:\n  0x40b418  5f                   pop edi\n  0x40b419  5e                   pop esi\n  0x40b41a  5d                   pop ebp\n  0x40b41b  c20400               ret 4\n",
+    "entry": "0x40b360",
+    "function": "sub_40b360",
+    "instructions": 77
+  },
+  "summary": "77 instructions of sub_40b360.",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [],
+  "coverage": {
+    "status": "complete",
+    "examined": 77,
+    "total": 77
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x40b360"
+    }
+  ],
+  "links": []
+}

@@ -1,0 +1,55 @@
+{
+  "id": "ev_8060bd1c90250f300370e0f921b7afcdfd3a684b041a3159fd03c57ec05e3cce",
+  "subject": {
+    "kind": "pe",
+    "sha256": "9c10e0450a6eeca417e036e3cde7474fed1f0a92aab018446d156944dea91435",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_strings_browse",
+  "params": {
+    "address": "0x74e818",
+    "limit": 200,
+    "offset": 0,
+    "section": null
+  },
+  "result": {
+    "strings": [
+      {
+        "address": "0x74e818",
+        "encoding": "ascii",
+        "file_offset": 3467288,
+        "references": 1,
+        "section": ".rdata",
+        "text": "AllowHighMonitorFrequency"
+      }
+    ],
+    "total": 1
+  },
+  "summary": "1 strings (showing 1).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "data_sections_only",
+      "message": "strings are read from data sections; text built at run time or stored compressed isn't listed"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x74e818"
+    }
+  ],
+  "links": []
+}

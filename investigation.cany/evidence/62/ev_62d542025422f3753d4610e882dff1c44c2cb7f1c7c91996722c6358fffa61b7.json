@@ -1,0 +1,183 @@
+{
+  "id": "ev_62d542025422f3753d4610e882dff1c44c2cb7f1c7c91996722c6358fffa61b7",
+  "subject": {
+    "kind": "pe",
+    "sha256": "c15ad75714620106477695484a8364bb55ef794c54682e15f715533f4466472d",
+    "name": "swkotor.exe"
+  },
+  "operation": "native_bytes_find",
+  "params": {
+    "encoding": "both",
+    "limit": 100,
+    "offset": 0,
+    "path": null,
+    "pattern": "f6 ?? 08 02",
+    "text": null
+  },
+  "result": {
+    "file_size": 4042752,
+    "limit": 100,
+    "match_cap_reached": false,
+    "matches": [
+      {
+        "address": "0x5f5fd2",
+        "bytes": "f6400802",
+        "file_offset": 2056146,
+        "file_offset_hex": "0x1f5fd2",
+        "length": 4,
+        "matched": "pattern",
+        "section": ".text"
+      },
+      {
+        "address": "0x61f8d1",
+        "bytes": "f6400802",
+        "file_offset": 2226385,
+        "file_offset_hex": "0x21f8d1",
+        "length": 4,
+        "matched": "pattern",
+        "section": ".text"
+      },
+      {
+        "address": "0x620581",
+        "bytes": "f6400802",
+        "file_offset": 2229633,
+        "file_offset_hex": "0x220581",
+        "length": 4,
+        "matched": "pattern",
+        "section": ".text"
+      },
+      {
+        "address": "0x62283d",
+        "bytes": "f6400802",
+        "file_offset": 2238525,
+        "file_offset_hex": "0x22283d",
+        "length": 4,
+        "matched": "pattern",
+        "section": ".text"
+      },
+      {
+        "address": "0x623a42",
+        "bytes": "f6400802",
+        "file_offset": 2243138,
+        "file_offset_hex": "0x223a42",
+        "length": 4,
+        "matched": "pattern",
+        "section": ".text"
+      },
+      {
+        "address": "0x639370",
+        "bytes": "f6400802",
+        "file_offset": 2331504,
+        "file_offset_hex": "0x239370",
+        "length": 4,
+        "matched": "pattern",
+        "section": ".text"
+      },
+      {
+        "address": "0x688a04",
+        "bytes": "f6400802",
+        "file_offset": 2656772,
+        "file_offset_hex": "0x288a04",
+        "length": 4,
+        "matched": "pattern",
+        "section": ".text"
+      },
+      {
+        "address": "0x6d1887",
+        "bytes": "f6400802",
+        "file_offset": 2955399,
+        "file_offset_hex": "0x2d1887",
+        "length": 4,
+        "matched": "pattern",
+        "section": ".text"
+      },
+      {
+        "address": "0x6d20e7",
+        "bytes": "f6400802",
+        "file_offset": 2957543,
+        "file_offset_hex": "0x2d20e7",
+        "length": 4,
+        "matched": "pattern",
+        "section": ".text"
+      },
+      {
+        "address": "0x707958",
+        "bytes": "f6400802",
+        "file_offset": 3176792,
+        "file_offset_hex": "0x307958",
+        "length": 4,
+        "matched": "pattern",
+        "section": ".text"
+      }
+    ],
+    "native_container": "pe",
+    "offset": 0,
+    "path": "E:\\Games\\GOG\\Star Wars - KotOR\\swkotor.exe",
+    "searched_for": [
+      {
+        "kind": "pattern",
+        "length": 4
+      }
+    ],
+    "total_matches": 10
+  },
+  "summary": "10 match(es) for pattern in swkotor.exe; showing 10 from #0.",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "file_bytes_only",
+      "message": "The file's bytes are searched as stored: compressed, encrypted or packed regions and data built at run time are not seen, so no match is not proof of absence."
+    },
+    {
+      "code": "unmapped_regions",
+      "message": "Matches in headers, overlays or debug data that are not loaded into memory have no virtual address."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 10,
+    "total": 10
+  },
+  "locations": [
+    {
+      "kind": "file_offset",
+      "value": "0x1f5fd2"
+    },
+    {
+      "kind": "file_offset",
+      "value": "0x21f8d1"
+    },
+    {
+      "kind": "file_offset",
+      "value": "0x220581"
+    },
+    {
+      "kind": "file_offset",
+      "value": "0x22283d"
+    },
+    {
+      "kind": "file_offset",
+      "value": "0x223a42"
+    },
+    {
+      "kind": "file_offset",
+      "value": "0x239370"
+    },
+    {
+      "kind": "file_offset",
+      "value": "0x288a04"
+    },
+    {
+      "kind": "file_offset",
+      "value": "0x2d1887"
+    }
+  ],
+  "links": []
+}
